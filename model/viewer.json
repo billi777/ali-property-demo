@@ -1,0 +1,6467 @@
+{
+ "camera": {
+  "eye_height_m": 1.5,
+  "fly_max_s": 2.5,
+  "fly_min_s": 1.5,
+  "orbit_fov_deg": 50,
+  "walk_fov_deg": 75,
+  "walk_fov_max_deg": 90,
+  "walk_fov_min_deg": 55,
+  "walk_fov_mobile_deg": 75,
+  "walk_fov_step_deg": 2
+ },
+ "circulation": [
+  [
+   "FF-R01",
+   "FF-R04",
+   "FF-D01"
+  ],
+  [
+   "FF-R02",
+   "FF-R04",
+   "FF-D02"
+  ],
+  [
+   "FF-R04",
+   "FF-R06",
+   "FF-D03"
+  ],
+  [
+   "FF-R04",
+   "FF-R07",
+   "FF-D04"
+  ],
+  [
+   "FF-R03",
+   "FF-R02",
+   "FF-OP01"
+  ],
+  [
+   "GF-R02",
+   "@outside",
+   "GF-D01"
+  ],
+  [
+   "GF-R06",
+   "@outside",
+   "GF-D02"
+  ],
+  [
+   "GF-R01",
+   "GF-R02",
+   "GF-D03"
+  ],
+  [
+   "GF-R04",
+   "GF-R02",
+   "GF-D04"
+  ],
+  [
+   "GF-R02",
+   "GF-R03",
+   "GF-D05"
+  ],
+  [
+   "GF-R02",
+   "FF-R04",
+   "ST01"
+  ],
+  [
+   "FF-R04",
+   "LF-R03",
+   "ST02"
+  ]
+ ],
+ "defaults": {
+  "furniture": "essential",
+  "quality": "desktop",
+  "render_scale": "balanced"
+ },
+ "elements": {
+  "DM01.cheeks": {
+   "kind": "dormer_cheek",
+   "level": "GF",
+   "phase": "new",
+   "zone": "dormer"
+  },
+  "DM01.roof": {
+   "kind": "dormer_roof",
+   "level": "GF",
+   "phase": "new"
+  },
+  "FF-D01.leaf": {
+   "kind": "door_leaf",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-D01.trim": {
+   "kind": "trim",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-D02.leaf": {
+   "kind": "door_leaf",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-D02.trim": {
+   "kind": "trim",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-D03.leaf": {
+   "kind": "door_leaf",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-D03.trim": {
+   "kind": "trim",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-D04.leaf": {
+   "kind": "door_leaf",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-D04.trim": {
+   "kind": "trim",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-R01.ceiling": {
+   "kind": "ceiling",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-R01.floor": {
+   "kind": "floor",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-R01.skirting": {
+   "kind": "skirting",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-R02.ceiling": {
+   "kind": "ceiling",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-R02.floor": {
+   "kind": "floor",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-R02.skirting": {
+   "kind": "skirting",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-R03.ceiling": {
+   "kind": "ceiling",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-R03.floor": {
+   "kind": "floor",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-R03.skirting": {
+   "kind": "skirting",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-R04.ceiling": {
+   "kind": "ceiling",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-R04.floor": {
+   "kind": "floor",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-R04.skirting": {
+   "kind": "skirting",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-R05.ceiling": {
+   "kind": "ceiling",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-R05.floor": {
+   "kind": "floor",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-R05.skirting": {
+   "kind": "skirting",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-R06.ceiling": {
+   "kind": "ceiling",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-R06.floor": {
+   "kind": "floor",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-R06.skirting": {
+   "kind": "skirting",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-R07.ceiling": {
+   "kind": "ceiling",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-R07.floor": {
+   "kind": "floor",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-R07.skirting": {
+   "kind": "skirting",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-V01.guard": {
+   "kind": "balustrade",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-V01.lining": {
+   "kind": "void_lining",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-W01": {
+   "kind": "wall",
+   "level": "FF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "FF-W02": {
+   "kind": "wall",
+   "level": "FF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "FF-W03": {
+   "kind": "wall",
+   "level": "FF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "FF-W04": {
+   "kind": "wall",
+   "level": "FF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "FF-W05": {
+   "kind": "wall",
+   "level": "FF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "FF-W06": {
+   "kind": "wall",
+   "level": "FF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "FF-W07": {
+   "kind": "wall",
+   "level": "FF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "FF-W08": {
+   "kind": "wall",
+   "level": "FF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "FF-W09": {
+   "kind": "wall",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-W10": {
+   "kind": "wall",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-W11": {
+   "kind": "wall",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-W12": {
+   "kind": "wall",
+   "level": "FF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "FF-W13": {
+   "kind": "wall",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN01.frame": {
+   "kind": "window_frame",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN01.glass": {
+   "kind": "glazing",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN01.sill": {
+   "kind": "sill",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN02.frame": {
+   "kind": "window_frame",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN02.glass": {
+   "kind": "glazing",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN02.sill": {
+   "kind": "sill",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN03.frame": {
+   "kind": "window_frame",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN03.glass": {
+   "kind": "glazing",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN03.sill": {
+   "kind": "sill",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN04.frame": {
+   "kind": "window_frame",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN04.glass": {
+   "kind": "glazing",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN04.sill": {
+   "kind": "sill",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN05.frame": {
+   "kind": "window_frame",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN05.glass": {
+   "kind": "glazing",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN05.sill": {
+   "kind": "sill",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN06.frame": {
+   "kind": "window_frame",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN06.glass": {
+   "kind": "glazing",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN06.sill": {
+   "kind": "sill",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN07.frame": {
+   "kind": "window_frame",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN07.glass": {
+   "kind": "glazing",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN07.sill": {
+   "kind": "sill",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN08.frame": {
+   "kind": "window_frame",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN08.glass": {
+   "kind": "glazing",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF-WN08.sill": {
+   "kind": "sill",
+   "level": "FF",
+   "phase": "new"
+  },
+  "FF.slab": {
+   "kind": "slab",
+   "level": "FF",
+   "phase": "new"
+  },
+  "GF-D01.leaf": {
+   "kind": "door_leaf",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-D01.trim": {
+   "kind": "trim",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-D02.leaf": {
+   "kind": "door_leaf",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-D02.trim": {
+   "kind": "trim",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-D03.leaf": {
+   "kind": "door_leaf",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-D03.trim": {
+   "kind": "trim",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-D04.leaf": {
+   "kind": "door_leaf",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-D04.trim": {
+   "kind": "trim",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-D05.leaf": {
+   "kind": "door_leaf",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-D05.trim": {
+   "kind": "trim",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-R01.ceiling": {
+   "kind": "ceiling",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-R01.floor": {
+   "kind": "floor",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-R01.skirting": {
+   "kind": "skirting",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-R02.ceiling": {
+   "kind": "ceiling",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-R02.floor": {
+   "kind": "floor",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-R02.skirting": {
+   "kind": "skirting",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-R03.ceiling": {
+   "kind": "ceiling",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-R03.floor": {
+   "kind": "floor",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-R03.skirting": {
+   "kind": "skirting",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-R04.ceiling": {
+   "kind": "ceiling",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-R04.floor": {
+   "kind": "floor",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-R04.skirting": {
+   "kind": "skirting",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-R05.ceiling": {
+   "kind": "ceiling",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-R05.floor": {
+   "kind": "floor",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-R05.skirting": {
+   "kind": "skirting",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-R06.ceiling": {
+   "kind": "ceiling",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-R06.floor": {
+   "kind": "floor",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-R06.skirting": {
+   "kind": "skirting",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-W01": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "GF-W02": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "GF-W03": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "GF-W04": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "GF-W05": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "GF-W06": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "GF-W07": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "GF-W08": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "GF-W09": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "GF-W10": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "GF-W11": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "GF-W12": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-W13": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-W14": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-W15": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-W16": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-W17": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-W18": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-W19": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-W20": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-W21": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "GF-W22": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "GF-W23": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "GF-WN01.frame": {
+   "kind": "window_frame",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-WN01.glass": {
+   "kind": "glazing",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-WN01.sill": {
+   "kind": "sill",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-WN02.frame": {
+   "kind": "window_frame",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-WN02.glass": {
+   "kind": "glazing",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-WN02.sill": {
+   "kind": "sill",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-WN03.frame": {
+   "kind": "window_frame",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-WN03.glass": {
+   "kind": "glazing",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-WN03.sill": {
+   "kind": "sill",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-WN04.frame": {
+   "kind": "window_frame",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-WN04.glass": {
+   "kind": "glazing",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-WN04.sill": {
+   "kind": "sill",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-WN05.frame": {
+   "kind": "window_frame",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-WN05.glass": {
+   "kind": "glazing",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-WN06.frame": {
+   "kind": "window_frame",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-WN06.glass": {
+   "kind": "glazing",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-WN06.sill": {
+   "kind": "sill",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-WN07.frame": {
+   "kind": "window_frame",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-WN07.glass": {
+   "kind": "glazing",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-WN07.sill": {
+   "kind": "sill",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF.slab": {
+   "kind": "slab",
+   "level": "GF",
+   "phase": "new"
+  },
+  "LF-R01.floor": {
+   "kind": "floor",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-R01.skirting": {
+   "kind": "skirting",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-R02.floor": {
+   "kind": "floor",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-R02.skirting": {
+   "kind": "skirting",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-R03.floor": {
+   "kind": "floor",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-R03.skirting": {
+   "kind": "skirting",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-R04.floor": {
+   "kind": "floor",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-R04.skirting": {
+   "kind": "skirting",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-V01.guard": {
+   "kind": "balustrade",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-V01.lining": {
+   "kind": "void_lining",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-W01": {
+   "kind": "wall",
+   "level": "LF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "LF-W02": {
+   "kind": "wall",
+   "level": "LF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "LF-W03": {
+   "kind": "wall",
+   "level": "LF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "LF-W04": {
+   "kind": "wall",
+   "level": "LF",
+   "phase": "new",
+   "zone": "dormer"
+  },
+  "LF-W05": {
+   "kind": "wall",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-W06": {
+   "kind": "wall",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-W07": {
+   "kind": "wall",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-W08": {
+   "kind": "wall",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-W09": {
+   "kind": "wall",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-W10": {
+   "kind": "wall",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-WN01.frame": {
+   "kind": "window_frame",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-WN01.glass": {
+   "kind": "glazing",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-WN01.sill": {
+   "kind": "sill",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-WN02.frame": {
+   "kind": "window_frame",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-WN02.glass": {
+   "kind": "glazing",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-WN02.sill": {
+   "kind": "sill",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-WN03.frame": {
+   "kind": "window_frame",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-WN03.glass": {
+   "kind": "glazing",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF-WN03.sill": {
+   "kind": "sill",
+   "level": "LF",
+   "phase": "new"
+  },
+  "LF.slab": {
+   "kind": "slab",
+   "level": "LF",
+   "phase": "new"
+  },
+  "RF-BAY": {
+   "kind": "roof",
+   "level": "GF",
+   "phase": "new"
+  },
+  "RF-GFA": {
+   "kind": "roof",
+   "level": "GF",
+   "phase": "new"
+  },
+  "RF-GFA.edge": {
+   "kind": "roof_edge",
+   "level": "GF",
+   "phase": "new"
+  },
+  "RF-GFA.gable.1": {
+   "kind": "gable",
+   "level": "GF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "RF-GFA.rainwater": {
+   "kind": "rainwater",
+   "level": "GF",
+   "phase": "new"
+  },
+  "RF-GFB": {
+   "kind": "roof",
+   "level": "GF",
+   "phase": "new"
+  },
+  "RF-GFB.edge": {
+   "kind": "roof_edge",
+   "level": "GF",
+   "phase": "new"
+  },
+  "RF-GFB.gable.1": {
+   "kind": "gable",
+   "level": "GF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "RF-GFB.gable.3": {
+   "kind": "gable",
+   "level": "GF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "RF-GFB.rainwater": {
+   "kind": "rainwater",
+   "level": "GF",
+   "phase": "new"
+  },
+  "RF-MAIN": {
+   "kind": "roof",
+   "level": "GF",
+   "phase": "new"
+  },
+  "RF-MAIN.edge": {
+   "kind": "roof_edge",
+   "level": "GF",
+   "phase": "new"
+  },
+  "RF-MAIN.gable.3": {
+   "kind": "gable",
+   "level": "GF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "RF-MAIN.rainwater": {
+   "kind": "rainwater",
+   "level": "GF",
+   "phase": "new"
+  },
+  "RF-PORCH": {
+   "kind": "roof",
+   "level": "GF",
+   "phase": "new"
+  },
+  "RF-SIDE": {
+   "kind": "roof",
+   "level": "FF",
+   "phase": "new"
+  },
+  "RF-SIDE.edge": {
+   "kind": "roof_edge",
+   "level": "FF",
+   "phase": "new"
+  },
+  "RF-SIDE.gable.2": {
+   "kind": "gable",
+   "level": "FF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "RF-SIDE.rainwater": {
+   "kind": "rainwater",
+   "level": "FF",
+   "phase": "new"
+  },
+  "RF-WARD": {
+   "kind": "roof",
+   "level": "FF",
+   "phase": "new"
+  },
+  "RF-WARD.edge": {
+   "kind": "roof_edge",
+   "level": "FF",
+   "phase": "new"
+  },
+  "RF-WARD.rainwater": {
+   "kind": "rainwater",
+   "level": "FF",
+   "phase": "new"
+  },
+  "ST01": {
+   "kind": "stair",
+   "level": "GF",
+   "phase": "new"
+  },
+  "ST02": {
+   "kind": "stair",
+   "level": "FF",
+   "phase": "new"
+  }
+ },
+ "engine_version": "0.1.0",
+ "format": "dsg-viewer-manifest/1",
+ "label": "PRELIMINARY",
+ "levels": [
+  {
+   "ffl_m": 0.0,
+   "id": "GF",
+   "name": "Ground floor",
+   "order": 0
+  },
+  {
+   "ffl_m": 2.55,
+   "id": "FF",
+   "name": "First floor",
+   "order": 1
+  },
+  {
+   "ffl_m": 5.1,
+   "id": "LF",
+   "name": "Loft",
+   "order": 2
+  }
+ ],
+ "minimap": {
+  "bounds": [
+   0.0,
+   -11.73,
+   10.19,
+   1.19
+  ],
+  "format": "dsg-minimap/1",
+  "levels": {
+   "FF": {
+    "rooms": [
+     {
+      "id": "FF-R01",
+      "label": [
+       3.47,
+       -1.28
+      ],
+      "polys": [
+       [
+        [
+         2.23,
+         -0.86
+        ],
+        [
+         2.23,
+         -0.28
+        ],
+        [
+         4.71,
+         -0.28
+        ],
+        [
+         4.0,
+         -0.86
+        ]
+       ],
+       [
+        [
+         2.23,
+         -2.29
+        ],
+        [
+         2.23,
+         -0.86
+        ],
+        [
+         4.0,
+         -0.86
+        ]
+       ],
+       [
+        [
+         4.71,
+         -0.28
+        ],
+        [
+         4.71,
+         -0.86
+        ],
+        [
+         4.0,
+         -0.86
+        ]
+       ],
+       [
+        [
+         4.71,
+         -0.86
+        ],
+        [
+         4.71,
+         -2.29
+        ],
+        [
+         2.23,
+         -2.29
+        ],
+        [
+         4.0,
+         -0.86
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "FF-R02",
+      "label": [
+       2.4,
+       -3.71
+      ],
+      "polys": [
+       [
+        [
+         0.38,
+         -5.46
+        ],
+        [
+         0.38,
+         -3.52
+        ],
+        [
+         1.13,
+         -3.52
+        ]
+       ],
+       [
+        [
+         0.38,
+         -3.52
+        ],
+        [
+         0.38,
+         -1.39
+        ],
+        [
+         1.96,
+         -1.39
+        ],
+        [
+         1.13,
+         -3.52
+        ]
+       ],
+       [
+        [
+         0.38,
+         -5.46
+        ],
+        [
+         1.13,
+         -3.52
+        ],
+        [
+         1.41,
+         -3.52
+        ]
+       ],
+       [
+        [
+         1.13,
+         -3.52
+        ],
+        [
+         1.96,
+         -1.39
+        ],
+        [
+         1.96,
+         -2.48
+        ],
+        [
+         1.41,
+         -3.52
+        ]
+       ],
+       [
+        [
+         0.38,
+         -5.46
+        ],
+        [
+         1.41,
+         -3.52
+        ],
+        [
+         1.59,
+         -3.52
+        ]
+       ],
+       [
+        [
+         1.41,
+         -3.52
+        ],
+        [
+         1.96,
+         -2.48
+        ],
+        [
+         2.23,
+         -2.48
+        ],
+        [
+         1.59,
+         -3.52
+        ]
+       ],
+       [
+        [
+         2.23,
+         -2.48
+        ],
+        [
+         2.23,
+         -2.38
+        ],
+        [
+         4.71,
+         -2.38
+        ]
+       ],
+       [
+        [
+         0.38,
+         -5.46
+        ],
+        [
+         1.59,
+         -3.52
+        ],
+        [
+         3.11,
+         -3.52
+        ]
+       ],
+       [
+        [
+         1.59,
+         -3.52
+        ],
+        [
+         2.23,
+         -2.48
+        ],
+        [
+         4.71,
+         -2.38
+        ],
+        [
+         3.11,
+         -3.52
+        ]
+       ],
+       [
+        [
+         4.71,
+         -3.52
+        ],
+        [
+         4.71,
+         -5.46
+        ],
+        [
+         0.38,
+         -5.46
+        ],
+        [
+         3.11,
+         -3.52
+        ]
+       ],
+       [
+        [
+         4.71,
+         -2.38
+        ],
+        [
+         4.71,
+         -3.52
+        ],
+        [
+         3.11,
+         -3.52
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "FF-R03",
+      "label": [
+       1.32,
+       -6.65
+      ],
+      "polys": [
+       [
+        [
+         0.38,
+         -7.57
+        ],
+        [
+         0.38,
+         -5.74
+        ],
+        [
+         2.26,
+         -5.74
+        ]
+       ],
+       [
+        [
+         2.26,
+         -5.74
+        ],
+        [
+         2.26,
+         -7.57
+        ],
+        [
+         0.38,
+         -7.57
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "FF-R04",
+      "label": [
+       5.5,
+       -2.2
+      ],
+      "polys": [
+       [
+        [
+         4.81,
+         -0.86
+        ],
+        [
+         4.81,
+         -0.28
+        ],
+        [
+         6.66,
+         -0.28
+        ],
+        [
+         6.38,
+         -0.86
+        ]
+       ],
+       [
+        [
+         4.81,
+         -4.12
+        ],
+        [
+         4.81,
+         -3.52
+        ],
+        [
+         5.1,
+         -3.52
+        ]
+       ],
+       [
+        [
+         4.81,
+         -3.52
+        ],
+        [
+         4.81,
+         -0.86
+        ],
+        [
+         5.8,
+         -0.86
+        ],
+        [
+         5.8,
+         -2.06
+        ],
+        [
+         5.1,
+         -3.52
+        ]
+       ],
+       [
+        [
+         6.66,
+         -0.28
+        ],
+        [
+         6.66,
+         -0.86
+        ],
+        [
+         6.38,
+         -0.86
+        ]
+       ],
+       [
+        [
+         6.66,
+         -0.86
+        ],
+        [
+         6.66,
+         -4.12
+        ],
+        [
+         6.66,
+         -4.12
+        ],
+        [
+         6.66,
+         -0.86
+        ]
+       ],
+       [
+        [
+         6.66,
+         -4.12
+        ],
+        [
+         4.81,
+         -4.12
+        ],
+        [
+         5.1,
+         -3.52
+        ],
+        [
+         6.66,
+         -3.52
+        ]
+       ],
+       [
+        [
+         5.1,
+         -3.52
+        ],
+        [
+         5.8,
+         -2.06
+        ],
+        [
+         5.8,
+         -3.52
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "FF-R05",
+      "label": [
+       5.74,
+       -4.84
+      ],
+      "polys": [
+       [
+        [
+         6.66,
+         -4.22
+        ],
+        [
+         6.66,
+         -4.22
+        ],
+        [
+         6.66,
+         -4.22
+        ]
+       ],
+       [
+        [
+         4.81,
+         -5.46
+        ],
+        [
+         4.81,
+         -4.22
+        ],
+        [
+         6.66,
+         -4.22
+        ],
+        [
+         6.66,
+         -4.22
+        ]
+       ],
+       [
+        [
+         6.66,
+         -4.22
+        ],
+        [
+         6.66,
+         -5.46
+        ],
+        [
+         6.66,
+         -5.46
+        ],
+        [
+         6.66,
+         -4.22
+        ]
+       ],
+       [
+        [
+         6.66,
+         -5.46
+        ],
+        [
+         4.81,
+         -5.46
+        ],
+        [
+         6.66,
+         -4.22
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "FF-R06",
+      "label": [
+       8.34,
+       -1.3
+      ],
+      "polys": [
+       [
+        [
+         6.76,
+         -0.86
+        ],
+        [
+         6.76,
+         -0.28
+        ],
+        [
+         9.91,
+         -0.28
+        ],
+        [
+         9.02,
+         -0.86
+        ]
+       ],
+       [
+        [
+         6.76,
+         -2.31
+        ],
+        [
+         6.76,
+         -0.86
+        ],
+        [
+         9.02,
+         -0.86
+        ]
+       ],
+       [
+        [
+         9.91,
+         -0.28
+        ],
+        [
+         9.91,
+         -0.86
+        ],
+        [
+         9.02,
+         -0.86
+        ]
+       ],
+       [
+        [
+         9.91,
+         -0.86
+        ],
+        [
+         9.91,
+         -2.31
+        ],
+        [
+         6.76,
+         -2.31
+        ],
+        [
+         9.02,
+         -0.86
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "FF-R07",
+      "label": [
+       8.34,
+       -3.96
+      ],
+      "polys": [
+       [
+        [
+         6.76,
+         -5.46
+        ],
+        [
+         6.76,
+         -2.46
+        ],
+        [
+         9.91,
+         -2.46
+        ]
+       ],
+       [
+        [
+         9.91,
+         -2.46
+        ],
+        [
+         9.91,
+         -5.46
+        ],
+        [
+         6.76,
+         -5.46
+        ]
+       ]
+      ]
+     }
+    ],
+    "stairs": [
+     {
+      "id": "ST02",
+      "rect": [
+       [
+        5.8,
+        -0.98
+       ],
+       [
+        6.67,
+        -0.98
+       ],
+       [
+        6.67,
+        -3.62
+       ],
+       [
+        5.8,
+        -3.62
+       ]
+      ]
+     }
+    ],
+    "walls": [
+     [
+      [
+       1.96,
+       -1.39
+      ],
+      [
+       1.96,
+       -1.01
+      ],
+      [
+       1.61,
+       -1.01
+      ],
+      [
+       0.66,
+       -1.01
+      ],
+      [
+       0.0,
+       -1.01
+      ],
+      [
+       0.38,
+       -1.39
+      ],
+      [
+       0.66,
+       -1.39
+      ],
+      [
+       1.61,
+       -1.39
+      ]
+     ],
+     [
+      [
+       2.23,
+       -0.28
+      ],
+      [
+       1.96,
+       -0.01
+      ],
+      [
+       1.96,
+       -2.48
+      ],
+      [
+       2.23,
+       -2.48
+      ]
+     ],
+     [
+      [
+       9.91,
+       -0.28
+      ],
+      [
+       10.19,
+       -0.01
+      ],
+      [
+       8.92,
+       -0.01
+      ],
+      [
+       7.75,
+       -0.01
+      ],
+      [
+       6.58,
+       -0.01
+      ],
+      [
+       5.42,
+       -0.01
+      ],
+      [
+       3.59,
+       -0.01
+      ],
+      [
+       3.02,
+       -0.01
+      ],
+      [
+       1.96,
+       -0.01
+      ],
+      [
+       2.23,
+       -0.28
+      ],
+      [
+       3.02,
+       -0.28
+      ],
+      [
+       3.59,
+       -0.28
+      ],
+      [
+       5.42,
+       -0.28
+      ],
+      [
+       6.58,
+       -0.28
+      ],
+      [
+       7.75,
+       -0.28
+      ],
+      [
+       8.92,
+       -0.28
+      ]
+     ],
+     [
+      [
+       9.91,
+       -5.74
+      ],
+      [
+       10.19,
+       -5.74
+      ],
+      [
+       10.19,
+       -5.64
+      ],
+      [
+       10.19,
+       -5.64
+      ],
+      [
+       10.19,
+       -5.64
+      ],
+      [
+       10.19,
+       -5.28
+      ],
+      [
+       10.19,
+       -5.28
+      ],
+      [
+       10.19,
+       -5.28
+      ],
+      [
+       10.19,
+       -5.26
+      ],
+      [
+       10.19,
+       -5.26
+      ],
+      [
+       10.19,
+       -5.26
+      ],
+      [
+       10.19,
+       -3.69
+      ],
+      [
+       10.19,
+       -3.69
+      ],
+      [
+       10.19,
+       -3.69
+      ],
+      [
+       10.19,
+       -2.88
+      ],
+      [
+       10.19,
+       -2.88
+      ],
+      [
+       10.19,
+       -2.88
+      ],
+      [
+       10.19,
+       -2.87
+      ],
+      [
+       10.19,
+       -2.87
+      ],
+      [
+       10.19,
+       -2.87
+      ],
+      [
+       10.19,
+       -2.86
+      ],
+      [
+       10.19,
+       -2.86
+      ],
+      [
+       10.19,
+       -2.86
+      ],
+      [
+       10.19,
+       -0.01
+      ],
+      [
+       9.91,
+       -0.28
+      ],
+      [
+       9.91,
+       -2.86
+      ],
+      [
+       9.91,
+       -2.86
+      ],
+      [
+       9.91,
+       -2.86
+      ],
+      [
+       9.91,
+       -2.87
+      ],
+      [
+       9.91,
+       -2.87
+      ],
+      [
+       9.91,
+       -2.87
+      ],
+      [
+       9.91,
+       -2.88
+      ],
+      [
+       9.91,
+       -2.88
+      ],
+      [
+       9.91,
+       -2.88
+      ],
+      [
+       9.91,
+       -3.69
+      ],
+      [
+       9.91,
+       -3.69
+      ],
+      [
+       9.91,
+       -3.69
+      ],
+      [
+       9.91,
+       -5.26
+      ],
+      [
+       9.91,
+       -5.26
+      ],
+      [
+       9.91,
+       -5.26
+      ],
+      [
+       9.91,
+       -5.28
+      ],
+      [
+       9.91,
+       -5.28
+      ],
+      [
+       9.91,
+       -5.28
+      ],
+      [
+       9.91,
+       -5.64
+      ],
+      [
+       9.91,
+       -5.64
+      ],
+      [
+       9.91,
+       -5.64
+      ]
+     ],
+     [
+      [
+       0.38,
+       -1.39
+      ],
+      [
+       0.0,
+       -1.01
+      ],
+      [
+       0.0,
+       -7.93
+      ],
+      [
+       0.38,
+       -7.57
+      ]
+     ],
+     [
+      [
+       1.2,
+       -5.73
+      ],
+      [
+       1.2,
+       -5.46
+      ],
+      [
+       0.38,
+       -5.46
+      ],
+      [
+       0.38,
+       -5.73
+      ]
+     ],
+     [
+      [
+       9.91,
+       -5.73
+      ],
+      [
+       9.91,
+       -5.46
+      ],
+      [
+       8.97,
+       -5.46
+      ],
+      [
+       7.23,
+       -5.46
+      ],
+      [
+       6.41,
+       -5.46
+      ],
+      [
+       5.64,
+       -5.46
+      ],
+      [
+       4.51,
+       -5.46
+      ],
+      [
+       2.71,
+       -5.46
+      ],
+      [
+       1.96,
+       -5.46
+      ],
+      [
+       1.96,
+       -5.73
+      ],
+      [
+       2.71,
+       -5.73
+      ],
+      [
+       4.51,
+       -5.73
+      ],
+      [
+       5.64,
+       -5.73
+      ],
+      [
+       6.41,
+       -5.73
+      ],
+      [
+       7.23,
+       -5.73
+      ],
+      [
+       8.97,
+       -5.73
+      ]
+     ],
+     [
+      [
+       2.26,
+       -7.57
+      ],
+      [
+       2.63,
+       -7.93
+      ],
+      [
+       2.63,
+       -5.73
+      ],
+      [
+       2.26,
+       -5.73
+      ]
+     ],
+     [
+      [
+       0.38,
+       -7.57
+      ],
+      [
+       0.0,
+       -7.93
+      ],
+      [
+       0.92,
+       -7.93
+      ],
+      [
+       1.72,
+       -7.93
+      ],
+      [
+       2.63,
+       -7.93
+      ],
+      [
+       2.26,
+       -7.57
+      ],
+      [
+       1.72,
+       -7.57
+      ],
+      [
+       0.92,
+       -7.57
+      ]
+     ],
+     [
+      [
+       4.7,
+       -0.34
+      ],
+      [
+       4.8,
+       -0.34
+      ],
+      [
+       4.8,
+       -0.28
+      ],
+      [
+       4.7,
+       -0.28
+      ]
+     ],
+     [
+      [
+       4.7,
+       -2.38
+      ],
+      [
+       4.8,
+       -2.38
+      ],
+      [
+       4.8,
+       -1.1
+      ],
+      [
+       4.7,
+       -1.1
+      ]
+     ],
+     [
+      [
+       4.7,
+       -5.46
+      ],
+      [
+       4.8,
+       -5.46
+      ],
+      [
+       4.8,
+       -3.15
+      ],
+      [
+       4.7,
+       -3.15
+      ]
+     ],
+     [
+      [
+       4.7,
+       -2.38
+      ],
+      [
+       4.7,
+       -2.29
+      ],
+      [
+       2.23,
+       -2.29
+      ],
+      [
+       2.23,
+       -2.38
+      ]
+     ],
+     [
+      [
+       6.66,
+       -4.22
+      ],
+      [
+       6.66,
+       -4.12
+      ],
+      [
+       4.8,
+       -4.12
+      ],
+      [
+       4.8,
+       -4.22
+      ]
+     ],
+     [
+      [
+       6.66,
+       -0.34
+      ],
+      [
+       6.77,
+       -0.34
+      ],
+      [
+       6.77,
+       -0.28
+      ],
+      [
+       6.66,
+       -0.28
+      ]
+     ],
+     [
+      [
+       6.66,
+       -3.35
+      ],
+      [
+       6.77,
+       -3.35
+      ],
+      [
+       6.77,
+       -1.1
+      ],
+      [
+       6.66,
+       -1.1
+      ]
+     ],
+     [
+      [
+       6.66,
+       -4.86
+      ],
+      [
+       6.77,
+       -4.86
+      ],
+      [
+       6.77,
+       -4.12
+      ],
+      [
+       6.66,
+       -4.12
+      ]
+     ],
+     [
+      [
+       9.91,
+       -2.46
+      ],
+      [
+       9.91,
+       -2.31
+      ],
+      [
+       6.77,
+       -2.31
+      ],
+      [
+       6.77,
+       -2.46
+      ]
+     ]
+    ]
+   },
+   "GF": {
+    "rooms": [
+     {
+      "id": "GF-R01",
+      "label": [
+       3.46,
+       -0.88
+      ],
+      "polys": [
+       [
+        [
+         2.23,
+         -1.48
+        ],
+        [
+         2.23,
+         -0.28
+        ],
+        [
+         4.7,
+         -0.28
+        ]
+       ],
+       [
+        [
+         4.7,
+         -0.28
+        ],
+        [
+         4.7,
+         -1.48
+        ],
+        [
+         2.23,
+         -1.48
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "GF-R02",
+      "label": [
+       5.74,
+       -2.87
+      ],
+      "polys": [
+       [
+        [
+         4.81,
+         -5.46
+        ],
+        [
+         4.81,
+         -0.28
+        ],
+        [
+         6.66,
+         -0.28
+        ]
+       ],
+       [
+        [
+         6.66,
+         -0.28
+        ],
+        [
+         6.66,
+         -5.46
+        ],
+        [
+         4.81,
+         -5.46
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "GF-R03",
+      "label": [
+       8.33,
+       -2.87
+      ],
+      "polys": [
+       [
+        [
+         6.76,
+         -5.46
+        ],
+        [
+         6.76,
+         -0.28
+        ],
+        [
+         9.91,
+         -0.28
+        ]
+       ],
+       [
+        [
+         9.91,
+         -0.28
+        ],
+        [
+         9.91,
+         -5.46
+        ],
+        [
+         6.76,
+         -5.46
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "GF-R04",
+      "label": [
+       2.5,
+       -2.79
+      ],
+      "polys": [
+       [
+        [
+         0.38,
+         -4.08
+        ],
+        [
+         0.38,
+         -1.36
+        ],
+        [
+         1.96,
+         -1.36
+        ]
+       ],
+       [
+        [
+         0.38,
+         -4.08
+        ],
+        [
+         1.96,
+         -1.36
+        ],
+        [
+         1.96,
+         -1.58
+        ]
+       ],
+       [
+        [
+         0.38,
+         -4.08
+        ],
+        [
+         1.96,
+         -1.58
+        ],
+        [
+         4.7,
+         -1.58
+        ]
+       ],
+       [
+        [
+         4.7,
+         -1.58
+        ],
+        [
+         4.7,
+         -4.08
+        ],
+        [
+         0.38,
+         -4.08
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "GF-R05",
+      "label": [
+       2.54,
+       -4.82
+      ],
+      "polys": [
+       [
+        [
+         0.38,
+         -5.46
+        ],
+        [
+         0.38,
+         -4.18
+        ],
+        [
+         4.7,
+         -4.18
+        ]
+       ],
+       [
+        [
+         4.7,
+         -4.18
+        ],
+        [
+         4.7,
+         -5.46
+        ],
+        [
+         0.38,
+         -5.46
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "GF-R06",
+      "label": [
+       4.98,
+       -8.55
+      ],
+      "polys": [
+       [
+        [
+         0.38,
+         -11.36
+        ],
+        [
+         0.38,
+         -5.74
+        ],
+        [
+         9.57,
+         -5.74
+        ]
+       ],
+       [
+        [
+         9.57,
+         -5.74
+        ],
+        [
+         9.57,
+         -11.36
+        ],
+        [
+         0.38,
+         -11.36
+        ]
+       ]
+      ]
+     }
+    ],
+    "stairs": [
+     {
+      "id": "ST01",
+      "rect": [
+       [
+        5.8,
+        -0.66
+       ],
+       [
+        6.66,
+        -0.66
+       ],
+       [
+        6.66,
+        -3.52
+       ],
+       [
+        5.8,
+        -3.52
+       ]
+      ]
+     }
+    ],
+    "walls": [
+     [
+      [
+       1.96,
+       -1.36
+      ],
+      [
+       1.96,
+       -0.99
+      ],
+      [
+       1.61,
+       -0.99
+      ],
+      [
+       0.66,
+       -0.99
+      ],
+      [
+       0.0,
+       -0.99
+      ],
+      [
+       0.38,
+       -1.36
+      ],
+      [
+       0.66,
+       -1.36
+      ],
+      [
+       1.61,
+       -1.36
+      ]
+     ],
+     [
+      [
+       2.23,
+       -0.28
+      ],
+      [
+       1.96,
+       -0.01
+      ],
+      [
+       1.96,
+       -1.58
+      ],
+      [
+       2.23,
+       -1.58
+      ]
+     ],
+     [
+      [
+       4.69,
+       -0.28
+      ],
+      [
+       4.75,
+       -0.01
+      ],
+      [
+       4.61,
+       -0.01
+      ],
+      [
+       4.3,
+       -0.01
+      ],
+      [
+       3.17,
+       -0.01
+      ],
+      [
+       1.96,
+       -0.01
+      ],
+      [
+       2.23,
+       -0.28
+      ],
+      [
+       3.17,
+       -0.28
+      ],
+      [
+       4.3,
+       -0.28
+      ]
+     ],
+     [
+      [
+       4.9,
+       -0.28
+      ],
+      [
+       4.9,
+       -0.01
+      ],
+      [
+       4.89,
+       -0.01
+      ],
+      [
+       4.75,
+       -0.01
+      ],
+      [
+       4.81,
+       -0.28
+      ]
+     ],
+     [
+      [
+       6.66,
+       -0.28
+      ],
+      [
+       6.71,
+       -0.01
+      ],
+      [
+       6.64,
+       -0.01
+      ],
+      [
+       6.63,
+       -0.01
+      ],
+      [
+       6.63,
+       -0.28
+      ]
+     ],
+     [
+      [
+       7.2,
+       -0.28
+      ],
+      [
+       7.01,
+       -0.01
+      ],
+      [
+       6.78,
+       -0.01
+      ],
+      [
+       6.71,
+       -0.01
+      ],
+      [
+       6.76,
+       -0.28
+      ]
+     ],
+     [
+      [
+       7.59,
+       0.39
+      ],
+      [
+       7.42,
+       0.69
+      ],
+      [
+       7.34,
+       0.54
+      ],
+      [
+       7.01,
+       -0.01
+      ],
+      [
+       7.2,
+       -0.28
+      ],
+      [
+       7.27,
+       -0.16
+      ]
+     ],
+     [
+      [
+       9.09,
+       0.39
+      ],
+      [
+       9.26,
+       0.69
+      ],
+      [
+       9.09,
+       0.69
+      ],
+      [
+       7.59,
+       0.69
+      ],
+      [
+       7.42,
+       0.69
+      ],
+      [
+       7.59,
+       0.39
+      ]
+     ],
+     [
+      [
+       9.48,
+       -0.28
+      ],
+      [
+       9.67,
+       -0.01
+      ],
+      [
+       9.35,
+       0.54
+      ],
+      [
+       9.26,
+       0.69
+      ],
+      [
+       9.09,
+       0.39
+      ],
+      [
+       9.41,
+       -0.16
+      ]
+     ],
+     [
+      [
+       9.91,
+       -0.28
+      ],
+      [
+       10.18,
+       -0.01
+      ],
+      [
+       9.67,
+       -0.01
+      ],
+      [
+       9.48,
+       -0.28
+      ]
+     ],
+     [
+      [
+       9.91,
+       -5.74
+      ],
+      [
+       10.18,
+       -5.74
+      ],
+      [
+       10.18,
+       -0.01
+      ],
+      [
+       9.91,
+       -0.28
+      ]
+     ],
+     [
+      [
+       9.57,
+       -11.36
+      ],
+      [
+       9.9,
+       -11.73
+      ],
+      [
+       9.9,
+       -5.74
+      ],
+      [
+       9.57,
+       -5.74
+      ]
+     ],
+     [
+      [
+       8.94,
+       -11.36
+      ],
+      [
+       8.94,
+       -11.73
+      ],
+      [
+       9.9,
+       -11.73
+      ],
+      [
+       9.57,
+       -11.36
+      ]
+     ],
+     [
+      [
+       0.38,
+       -11.36
+      ],
+      [
+       0.0,
+       -11.73
+      ],
+      [
+       1.83,
+       -11.73
+      ],
+      [
+       3.83,
+       -11.73
+      ],
+      [
+       5.41,
+       -11.73
+      ],
+      [
+       5.41,
+       -11.36
+      ],
+      [
+       3.83,
+       -11.36
+      ],
+      [
+       1.83,
+       -11.36
+      ]
+     ],
+     [
+      [
+       0.38,
+       -1.36
+      ],
+      [
+       0.0,
+       -0.99
+      ],
+      [
+       0.0,
+       -7.93
+      ],
+      [
+       0.38,
+       -7.93
+      ]
+     ],
+     [
+      [
+       0.38,
+       -7.93
+      ],
+      [
+       0.0,
+       -7.93
+      ],
+      [
+       0.0,
+       -11.73
+      ],
+      [
+       0.38,
+       -11.36
+      ]
+     ],
+     [
+      [
+       4.89,
+       1.19
+      ],
+      [
+       4.61,
+       1.19
+      ],
+      [
+       4.61,
+       -0.01
+      ],
+      [
+       4.89,
+       -0.01
+      ]
+     ],
+     [
+      [
+       6.78,
+       1.19
+      ],
+      [
+       6.64,
+       1.19
+      ],
+      [
+       6.64,
+       -0.01
+      ],
+      [
+       6.78,
+       -0.01
+      ]
+     ],
+     [
+      [
+       1.04,
+       -5.74
+      ],
+      [
+       1.04,
+       -5.46
+      ],
+      [
+       0.38,
+       -5.46
+      ],
+      [
+       0.38,
+       -5.74
+      ]
+     ],
+     [
+      [
+       4.81,
+       -5.74
+      ],
+      [
+       4.69,
+       -5.46
+      ],
+      [
+       4.04,
+       -5.46
+      ],
+      [
+       4.04,
+       -5.74
+      ]
+     ],
+     [
+      [
+       9.91,
+       -5.74
+      ],
+      [
+       9.91,
+       -5.46
+      ],
+      [
+       8.93,
+       -5.46
+      ],
+      [
+       7.26,
+       -5.46
+      ],
+      [
+       6.76,
+       -5.46
+      ],
+      [
+       6.66,
+       -5.74
+      ],
+      [
+       7.26,
+       -5.74
+      ],
+      [
+       8.93,
+       -5.74
+      ]
+     ],
+     [
+      [
+       4.69,
+       -0.34
+      ],
+      [
+       4.81,
+       -0.34
+      ],
+      [
+       4.81,
+       -0.28
+      ],
+      [
+       4.75,
+       -0.01
+      ],
+      [
+       4.69,
+       -0.28
+      ]
+     ],
+     [
+      [
+       4.69,
+       -3.21
+      ],
+      [
+       4.81,
+       -3.21
+      ],
+      [
+       4.81,
+       -1.04
+      ],
+      [
+       4.69,
+       -1.04
+      ]
+     ],
+     [
+      [
+       4.69,
+       -5.46
+      ],
+      [
+       4.81,
+       -5.74
+      ],
+      [
+       4.81,
+       -3.91
+      ],
+      [
+       4.69,
+       -3.91
+      ]
+     ],
+     [
+      [
+       4.69,
+       -1.58
+      ],
+      [
+       4.69,
+       -1.48
+      ],
+      [
+       2.23,
+       -1.48
+      ],
+      [
+       2.23,
+       -1.58
+      ]
+     ],
+     [
+      [
+       4.69,
+       -4.18
+      ],
+      [
+       4.69,
+       -4.08
+      ],
+      [
+       0.38,
+       -4.08
+      ],
+      [
+       0.38,
+       -4.18
+      ]
+     ],
+     [
+      [
+       6.66,
+       -3.99
+      ],
+      [
+       6.76,
+       -3.99
+      ],
+      [
+       6.76,
+       -0.28
+      ],
+      [
+       6.71,
+       -0.01
+      ],
+      [
+       6.66,
+       -0.28
+      ]
+     ],
+     [
+      [
+       6.66,
+       -5.74
+      ],
+      [
+       6.76,
+       -5.46
+      ],
+      [
+       6.76,
+       -5.42
+      ],
+      [
+       6.66,
+       -5.42
+      ]
+     ]
+    ]
+   },
+   "LF": {
+    "rooms": [
+     {
+      "id": "LF-R01",
+      "label": [
+       3.87,
+       -3.12
+      ],
+      "polys": [
+       [
+        [
+         2.23,
+         -5.18
+        ],
+        [
+         2.23,
+         -3.56
+        ],
+        [
+         3.69,
+         -3.56
+        ]
+       ],
+       [
+        [
+         2.23,
+         -3.56
+        ],
+        [
+         2.23,
+         -1.33
+        ],
+        [
+         5.71,
+         -1.33
+        ],
+        [
+         3.69,
+         -3.56
+        ]
+       ],
+       [
+        [
+         5.71,
+         -3.56
+        ],
+        [
+         5.71,
+         -4.27
+        ],
+        [
+         4.51,
+         -4.27
+        ],
+        [
+         4.8,
+         -3.56
+        ]
+       ],
+       [
+        [
+         5.71,
+         -1.33
+        ],
+        [
+         5.71,
+         -3.56
+        ],
+        [
+         4.8,
+         -3.56
+        ]
+       ],
+       [
+        [
+         2.23,
+         -5.18
+        ],
+        [
+         3.69,
+         -3.56
+        ],
+        [
+         4.8,
+         -3.56
+        ],
+        [
+         4.51,
+         -4.27
+        ]
+       ],
+       [
+        [
+         3.69,
+         -3.56
+        ],
+        [
+         5.71,
+         -1.33
+        ],
+        [
+         4.8,
+         -3.56
+        ]
+       ],
+       [
+        [
+         4.51,
+         -4.27
+        ],
+        [
+         4.51,
+         -5.18
+        ],
+        [
+         2.23,
+         -5.18
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "LF-R02",
+      "label": [
+       8.38,
+       -3.21
+      ],
+      "polys": [
+       [
+        [
+         6.76,
+         -4.27
+        ],
+        [
+         6.76,
+         -1.33
+        ],
+        [
+         9.91,
+         -1.33
+        ]
+       ],
+       [
+        [
+         9.91,
+         -1.33
+        ],
+        [
+         9.91,
+         -5.18
+        ],
+        [
+         7.16,
+         -5.18
+        ]
+       ],
+       [
+        [
+         9.91,
+         -1.33
+        ],
+        [
+         7.16,
+         -5.18
+        ],
+        [
+         7.16,
+         -4.27
+        ]
+       ],
+       [
+        [
+         9.91,
+         -1.33
+        ],
+        [
+         7.16,
+         -4.27
+        ],
+        [
+         6.76,
+         -4.27
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "LF-R03",
+      "label": [
+       6.23,
+       -3.91
+      ],
+      "polys": [
+       [
+        [
+         5.8,
+         -4.27
+        ],
+        [
+         5.8,
+         -3.56
+        ],
+        [
+         6.59,
+         -3.56
+        ]
+       ],
+       [
+        [
+         6.67,
+         -3.56
+        ],
+        [
+         6.67,
+         -4.27
+        ],
+        [
+         5.8,
+         -4.27
+        ],
+        [
+         6.59,
+         -3.56
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "LF-R04",
+      "label": [
+       5.84,
+       -4.77
+      ],
+      "polys": [
+       [
+        [
+         6.67,
+         -4.37
+        ],
+        [
+         7.06,
+         -4.37
+        ],
+        [
+         6.67,
+         -4.5
+        ]
+       ],
+       [
+        [
+         4.62,
+         -5.18
+        ],
+        [
+         4.62,
+         -4.37
+        ],
+        [
+         6.67,
+         -4.37
+        ],
+        [
+         6.67,
+         -4.5
+        ]
+       ],
+       [
+        [
+         7.06,
+         -4.37
+        ],
+        [
+         7.06,
+         -5.18
+        ],
+        [
+         6.67,
+         -5.18
+        ],
+        [
+         6.67,
+         -4.5
+        ]
+       ],
+       [
+        [
+         6.67,
+         -5.18
+        ],
+        [
+         4.62,
+         -5.18
+        ],
+        [
+         6.67,
+         -4.5
+        ]
+       ]
+      ]
+     }
+    ],
+    "stairs": [],
+    "walls": [
+     [
+      [
+       2.23,
+       -1.19
+      ],
+      [
+       1.96,
+       -1.19
+      ],
+      [
+       1.96,
+       -2.86
+      ],
+      [
+       1.96,
+       -2.86
+      ],
+      [
+       1.96,
+       -2.86
+      ],
+      [
+       1.96,
+       -2.87
+      ],
+      [
+       1.96,
+       -2.87
+      ],
+      [
+       1.96,
+       -2.87
+      ],
+      [
+       1.96,
+       -2.88
+      ],
+      [
+       1.96,
+       -2.88
+      ],
+      [
+       1.96,
+       -2.88
+      ],
+      [
+       1.96,
+       -3.69
+      ],
+      [
+       1.96,
+       -3.69
+      ],
+      [
+       1.96,
+       -3.69
+      ],
+      [
+       1.96,
+       -5.26
+      ],
+      [
+       1.96,
+       -5.26
+      ],
+      [
+       1.96,
+       -5.26
+      ],
+      [
+       1.96,
+       -5.28
+      ],
+      [
+       2.23,
+       -5.18
+      ],
+      [
+       2.23,
+       -3.69
+      ],
+      [
+       2.23,
+       -3.69
+      ],
+      [
+       2.23,
+       -3.69
+      ],
+      [
+       2.23,
+       -2.88
+      ],
+      [
+       2.23,
+       -2.88
+      ],
+      [
+       2.23,
+       -2.88
+      ],
+      [
+       2.23,
+       -2.87
+      ],
+      [
+       2.23,
+       -2.87
+      ],
+      [
+       2.23,
+       -2.87
+      ],
+      [
+       2.23,
+       -2.86
+      ],
+      [
+       2.23,
+       -2.86
+      ],
+      [
+       2.23,
+       -2.86
+      ]
+     ],
+     [
+      [
+       9.91,
+       -5.18
+      ],
+      [
+       10.18,
+       -5.28
+      ],
+      [
+       10.18,
+       -5.26
+      ],
+      [
+       10.18,
+       -5.26
+      ],
+      [
+       10.18,
+       -5.26
+      ],
+      [
+       10.18,
+       -3.69
+      ],
+      [
+       10.18,
+       -3.69
+      ],
+      [
+       10.18,
+       -3.69
+      ],
+      [
+       10.18,
+       -2.88
+      ],
+      [
+       10.18,
+       -2.88
+      ],
+      [
+       10.18,
+       -2.88
+      ],
+      [
+       10.18,
+       -2.87
+      ],
+      [
+       10.18,
+       -2.87
+      ],
+      [
+       10.18,
+       -2.87
+      ],
+      [
+       10.18,
+       -2.86
+      ],
+      [
+       10.18,
+       -2.86
+      ],
+      [
+       10.18,
+       -2.86
+      ],
+      [
+       10.18,
+       -1.19
+      ],
+      [
+       9.91,
+       -1.19
+      ],
+      [
+       9.91,
+       -2.86
+      ],
+      [
+       9.91,
+       -2.86
+      ],
+      [
+       9.91,
+       -2.86
+      ],
+      [
+       9.91,
+       -2.87
+      ],
+      [
+       9.91,
+       -2.87
+      ],
+      [
+       9.91,
+       -2.87
+      ],
+      [
+       9.91,
+       -2.88
+      ],
+      [
+       9.91,
+       -2.88
+      ],
+      [
+       9.91,
+       -2.88
+      ],
+      [
+       9.91,
+       -3.69
+      ],
+      [
+       9.91,
+       -3.69
+      ],
+      [
+       9.91,
+       -3.69
+      ]
+     ],
+     [
+      [
+       9.91,
+       -1.33
+      ],
+      [
+       9.91,
+       -1.23
+      ],
+      [
+       2.23,
+       -1.23
+      ],
+      [
+       2.23,
+       -1.33
+      ]
+     ],
+     [
+      [
+       2.23,
+       -5.18
+      ],
+      [
+       1.96,
+       -5.28
+      ],
+      [
+       2.71,
+       -5.28
+      ],
+      [
+       4.51,
+       -5.28
+      ],
+      [
+       5.62,
+       -5.28
+      ],
+      [
+       6.42,
+       -5.28
+      ],
+      [
+       7.21,
+       -5.28
+      ],
+      [
+       8.98,
+       -5.28
+      ],
+      [
+       10.18,
+       -5.28
+      ],
+      [
+       9.91,
+       -5.18
+      ],
+      [
+       8.98,
+       -5.18
+      ],
+      [
+       7.21,
+       -5.18
+      ],
+      [
+       6.42,
+       -5.18
+      ],
+      [
+       5.62,
+       -5.18
+      ],
+      [
+       4.51,
+       -5.18
+      ],
+      [
+       2.71,
+       -5.18
+      ]
+     ],
+     [
+      [
+       5.71,
+       -3.5
+      ],
+      [
+       5.8,
+       -3.5
+      ],
+      [
+       5.8,
+       -2.88
+      ],
+      [
+       5.8,
+       -2.88
+      ],
+      [
+       5.8,
+       -2.88
+      ],
+      [
+       5.8,
+       -2.87
+      ],
+      [
+       5.8,
+       -2.87
+      ],
+      [
+       5.8,
+       -2.87
+      ],
+      [
+       5.8,
+       -2.86
+      ],
+      [
+       5.8,
+       -2.86
+      ],
+      [
+       5.8,
+       -2.86
+      ],
+      [
+       5.8,
+       -1.33
+      ],
+      [
+       5.71,
+       -1.33
+      ],
+      [
+       5.71,
+       -2.86
+      ],
+      [
+       5.71,
+       -2.86
+      ],
+      [
+       5.71,
+       -2.86
+      ],
+      [
+       5.71,
+       -2.87
+      ],
+      [
+       5.71,
+       -2.87
+      ],
+      [
+       5.71,
+       -2.87
+      ],
+      [
+       5.71,
+       -2.88
+      ],
+      [
+       5.71,
+       -2.88
+      ],
+      [
+       5.71,
+       -2.88
+      ]
+     ],
+     [
+      [
+       6.67,
+       -3.5
+      ],
+      [
+       6.76,
+       -3.5
+      ],
+      [
+       6.76,
+       -2.88
+      ],
+      [
+       6.76,
+       -2.88
+      ],
+      [
+       6.76,
+       -2.88
+      ],
+      [
+       6.76,
+       -2.87
+      ],
+      [
+       6.76,
+       -2.87
+      ],
+      [
+       6.76,
+       -2.87
+      ],
+      [
+       6.76,
+       -2.86
+      ],
+      [
+       6.76,
+       -2.86
+      ],
+      [
+       6.76,
+       -2.86
+      ],
+      [
+       6.76,
+       -1.33
+      ],
+      [
+       6.67,
+       -1.33
+      ],
+      [
+       6.67,
+       -2.86
+      ],
+      [
+       6.67,
+       -2.86
+      ],
+      [
+       6.67,
+       -2.86
+      ],
+      [
+       6.67,
+       -2.87
+      ],
+      [
+       6.67,
+       -2.87
+      ],
+      [
+       6.67,
+       -2.87
+      ],
+      [
+       6.67,
+       -2.88
+      ],
+      [
+       6.67,
+       -2.88
+      ],
+      [
+       6.67,
+       -2.88
+      ]
+     ],
+     [
+      [
+       5.82,
+       -4.37
+      ],
+      [
+       5.82,
+       -4.27
+      ],
+      [
+       4.51,
+       -4.27
+      ],
+      [
+       4.62,
+       -4.37
+      ]
+     ],
+     [
+      [
+       7.06,
+       -4.37
+      ],
+      [
+       7.16,
+       -4.27
+      ],
+      [
+       6.51,
+       -4.27
+      ],
+      [
+       6.51,
+       -4.37
+      ]
+     ],
+     [
+      [
+       4.51,
+       -5.18
+      ],
+      [
+       4.62,
+       -5.18
+      ],
+      [
+       4.62,
+       -4.37
+      ],
+      [
+       4.51,
+       -4.27
+      ]
+     ],
+     [
+      [
+       7.06,
+       -5.18
+      ],
+      [
+       7.16,
+       -5.18
+      ],
+      [
+       7.16,
+       -4.27
+      ],
+      [
+       7.06,
+       -4.37
+      ]
+     ]
+    ]
+   }
+  }
+ },
+ "model": {
+  "file": "model.glb",
+  "mapping": "glTF (x, y, z) = plan (X, Z, -Y)",
+  "sha256": "12eb6c1000e6d346044def2a603a7669d19476152c8eb65957af5957fef458ff",
+  "units": "m",
+  "up_axis": "Y"
+ },
+ "openings": [
+  {
+   "center": [
+    5.766,
+    0.0,
+    -0.143
+   ],
+   "id": "GF-D01",
+   "level": "GF",
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "thickness_m": 0.274,
+   "type": "door",
+   "width_m": 1.736
+  },
+  {
+   "center": [
+    4.752,
+    0.0,
+    -0.686
+   ],
+   "id": "GF-D03",
+   "level": "GF",
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "thickness_m": 0.115,
+   "type": "door",
+   "width_m": 0.7
+  },
+  {
+   "center": [
+    4.752,
+    0.0,
+    -3.561
+   ],
+   "id": "GF-D04",
+   "level": "GF",
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "thickness_m": 0.115,
+   "type": "door",
+   "width_m": 0.7
+  },
+  {
+   "center": [
+    6.712,
+    0.0,
+    -4.7045
+   ],
+   "id": "GF-D05",
+   "level": "GF",
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "thickness_m": 0.105,
+   "type": "door",
+   "width_m": 1.431
+  },
+  {
+   "center": [
+    7.174,
+    0.0,
+    -11.545
+   ],
+   "id": "GF-D02",
+   "level": "GF",
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "thickness_m": 0.37,
+   "type": "door",
+   "width_m": 3.528
+  },
+  {
+   "center": [
+    4.752,
+    2.55,
+    -0.7175
+   ],
+   "id": "FF-D01",
+   "level": "FF",
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "thickness_m": 0.095,
+   "type": "door",
+   "width_m": 0.765
+  },
+  {
+   "center": [
+    4.752,
+    2.55,
+    -2.7675
+   ],
+   "id": "FF-D02",
+   "level": "FF",
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "thickness_m": 0.095,
+   "type": "door",
+   "width_m": 0.765
+  },
+  {
+   "center": [
+    6.712,
+    2.55,
+    -0.7175
+   ],
+   "id": "FF-D03",
+   "level": "FF",
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "thickness_m": 0.11,
+   "type": "door",
+   "width_m": 0.765
+  },
+  {
+   "center": [
+    6.712,
+    2.55,
+    -3.7375
+   ],
+   "id": "FF-D04",
+   "level": "FF",
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "thickness_m": 0.11,
+   "type": "door",
+   "width_m": 0.765
+  },
+  {
+   "center": [
+    1.5775,
+    2.55,
+    -5.597
+   ],
+   "id": "FF-OP01",
+   "level": "FF",
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "thickness_m": 0.274,
+   "type": "opening",
+   "width_m": 0.765
+  }
+ ],
+ "profile": "uk-residential-preliminary",
+ "property": {
+  "id": "cousin-property",
+  "name": "Property #2"
+ },
+ "readiness": {
+  "level": "L2",
+  "tiers": {
+   "detail": "L2",
+   "openings": "L2",
+   "shell": "L2"
+  }
+ },
+ "register": {
+  "assumed": [
+   {
+    "needs": null,
+    "note": "Stairwell opening not drawn separately. The FF sheet starts the loft flight at Y 985; the edge is set at 860 so that the 2000 mm headroom rule holds over the 2nd nosing with the placeholder storey heights",
+    "path": "voids/FF-V01/polygon"
+   },
+   {
+    "needs": null,
+    "note": "Loft stairwell edge: the loft sheet outline starts at Y 1330; set at 1190 so that the 2000 mm headroom rule holds over the 2nd nosing with the placeholder storey heights",
+    "path": "voids/LF-V01/polygon"
+   }
+  ],
+  "counts": {
+   "assumed": 2,
+   "omitted": 3,
+   "placeholders": 36,
+   "unknown": 7
+  },
+  "omitted": [
+   {
+    "element": "RL01",
+    "reason": "rooflights are represented but not yet compiled"
+   },
+   {
+    "element": "RL02",
+    "reason": "rooflights are represented but not yet compiled"
+   },
+   {
+    "element": "RL03",
+    "reason": "rooflights are represented but not yet compiled"
+   }
+  ],
+  "placeholders": [
+   {
+    "key": "level.ceiling_height",
+    "path": "levels/FF/ceiling_height",
+    "value": 2350
+   },
+   {
+    "key": "level.floor_zone",
+    "path": "levels/FF/floor_zone",
+    "value": 200
+   },
+   {
+    "key": "level.ceiling_height",
+    "path": "levels/GF/ceiling_height",
+    "value": 2350
+   },
+   {
+    "key": "level.ceiling_height",
+    "path": "levels/LF/ceiling_height",
+    "value": 2350
+   },
+   {
+    "key": "level.floor_zone",
+    "path": "levels/LF/floor_zone",
+    "value": 200
+   },
+   {
+    "key": "opening.head.door",
+    "path": "openings/FF-D01/head",
+    "value": 2040
+   },
+   {
+    "key": "opening.head.door",
+    "path": "openings/FF-D02/head",
+    "value": 2040
+   },
+   {
+    "key": "opening.head.door",
+    "path": "openings/FF-D03/head",
+    "value": 2040
+   },
+   {
+    "key": "opening.head.door",
+    "path": "openings/FF-D04/head",
+    "value": 2040
+   },
+   {
+    "key": "opening.head.door",
+    "path": "openings/GF-D01/head",
+    "value": 2040
+   },
+   {
+    "key": "opening.head.door",
+    "path": "openings/GF-D02/head",
+    "value": 2040
+   },
+   {
+    "key": "opening.head.door",
+    "path": "openings/GF-D03/head",
+    "value": 2040
+   },
+   {
+    "key": "opening.head.door",
+    "path": "openings/GF-D04/head",
+    "value": 2040
+   },
+   {
+    "key": "opening.head.door",
+    "path": "openings/GF-D05/head",
+    "value": 2040
+   },
+   {
+    "key": "opening.head.window",
+    "path": "openings/GF-WN01/head",
+    "value": 2100
+   },
+   {
+    "key": "opening.sill.window",
+    "path": "openings/GF-WN01/sill",
+    "value": 900
+   },
+   {
+    "key": "opening.head.window",
+    "path": "openings/GF-WN02/head",
+    "value": 2100
+   },
+   {
+    "key": "opening.sill.window",
+    "path": "openings/GF-WN02/sill",
+    "value": 900
+   },
+   {
+    "key": "opening.head.window",
+    "path": "openings/GF-WN03/head",
+    "value": 2100
+   },
+   {
+    "key": "opening.sill.window",
+    "path": "openings/GF-WN03/sill",
+    "value": 900
+   },
+   {
+    "key": "opening.head.window",
+    "path": "openings/GF-WN04/head",
+    "value": 2100
+   },
+   {
+    "key": "opening.sill.window",
+    "path": "openings/GF-WN04/sill",
+    "value": 900
+   },
+   {
+    "key": "opening.head.window",
+    "path": "openings/GF-WN05/head",
+    "value": 2100
+   },
+   {
+    "key": "opening.sill.window",
+    "path": "openings/GF-WN05/sill",
+    "value": 900
+   },
+   {
+    "key": "roof.flat_top",
+    "path": "roofs/RF-BAY/flat/top",
+    "value": 2700
+   },
+   {
+    "key": "roof.flat_top",
+    "path": "roofs/RF-PORCH/flat/top",
+    "value": 2700
+   },
+   {
+    "key": "roof.base_height",
+    "path": "roofs/RF-SIDE/base/height",
+    "value": 2450
+   },
+   {
+    "key": "roof.pitch",
+    "path": "roofs/RF-SIDE/edges/0/pitch",
+    "value": 35
+   },
+   {
+    "key": "roof.pitch",
+    "path": "roofs/RF-SIDE/edges/3/pitch",
+    "value": 35
+   },
+   {
+    "key": "roof.base_height",
+    "path": "roofs/RF-WARD/base/height",
+    "value": 2450
+   },
+   {
+    "key": "roof.pitch",
+    "path": "roofs/RF-WARD/edges/0/pitch",
+    "value": 35
+   },
+   {
+    "key": "roof.pitch",
+    "path": "roofs/RF-WARD/edges/1/pitch",
+    "value": 35
+   },
+   {
+    "key": "roof.pitch",
+    "path": "roofs/RF-WARD/edges/2/pitch",
+    "value": 35
+   },
+   {
+    "key": "wall.thickness.external",
+    "path": "walls/GF-W04/thickness",
+    "value": 300
+   },
+   {
+    "key": "wall.thickness.external",
+    "path": "walls/GF-W05/thickness",
+    "value": 300
+   },
+   {
+    "key": "wall.thickness.external",
+    "path": "walls/GF-W06/thickness",
+    "value": 300
+   }
+  ],
+  "unknown": [
+   {
+    "needs": "P2-FFL",
+    "path": "levels/FF/ffl"
+   },
+   {
+    "needs": "P2-FFL",
+    "path": "levels/LF/ffl"
+   },
+   {
+    "needs": "P2-FLAT",
+    "path": "roofs/RF-BAY/base/height"
+   },
+   {
+    "needs": "P2-FLAT",
+    "path": "roofs/RF-PORCH/base/height"
+   },
+   {
+    "needs": "P2-GROUND",
+    "path": "site/ground_level"
+   },
+   {
+    "needs": "P2-RISE",
+    "path": "stairs/ST01/risers"
+   },
+   {
+    "needs": "P2-RISE2",
+    "path": "stairs/ST02/risers"
+   }
+  ]
+ },
+ "rooms": [
+  {
+   "area_m2": 2.96,
+   "id": "GF-R01",
+   "level": "GF",
+   "name": "WC",
+   "spawn": [
+    4.0945,
+    0.0,
+    -0.686
+   ],
+   "spawn_dir": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "spawn_kind": "entrance"
+  },
+  {
+   "area_m2": 9.59,
+   "id": "GF-R02",
+   "level": "GF",
+   "name": "Hall",
+   "spawn": [
+    5.4095,
+    0.0,
+    -0.686
+   ],
+   "spawn_dir": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "spawn_kind": "entrance"
+  },
+  {
+   "area_m2": 16.27,
+   "id": "GF-R03",
+   "level": "GF",
+   "name": "Reception 1",
+   "spawn": [
+    7.3645,
+    0.0,
+    -4.7045
+   ],
+   "spawn_dir": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "spawn_kind": "entrance"
+  },
+  {
+   "area_m2": 11.15,
+   "id": "GF-R04",
+   "level": "GF",
+   "name": "Reception 2",
+   "spawn": [
+    4.0945,
+    0.0,
+    -3.561
+   ],
+   "spawn_dir": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "spawn_kind": "entrance"
+  },
+  {
+   "area_m2": 5.52,
+   "id": "GF-R05",
+   "level": "GF",
+   "name": "Utility",
+   "spawn": [
+    2.48,
+    0.0,
+    -4.78
+   ],
+   "spawn_dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "spawn_kind": "interior"
+  },
+  {
+   "area_m2": 51.69,
+   "id": "GF-R06",
+   "level": "GF",
+   "name": "Kitchen / dining / family",
+   "spawn": [
+    7.174,
+    0.0,
+    -10.76
+   ],
+   "spawn_dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "spawn_kind": "entrance"
+  },
+  {
+   "area_m2": 4.96,
+   "id": "FF-R01",
+   "level": "FF",
+   "name": "Family bathroom",
+   "spawn": [
+    4.1045,
+    2.55,
+    -0.7175
+   ],
+   "spawn_dir": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "spawn_kind": "entrance"
+  },
+  {
+   "area_m2": 14.88,
+   "id": "FF-R02",
+   "level": "FF",
+   "name": "Master bedroom",
+   "spawn": [
+    4.1045,
+    2.55,
+    -2.7675
+   ],
+   "spawn_dir": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "spawn_kind": "entrance"
+  },
+  {
+   "area_m2": 3.44,
+   "id": "FF-R03",
+   "level": "FF",
+   "name": "Wardrobe",
+   "spawn": [
+    1.5775,
+    2.55,
+    -6.334
+   ],
+   "spawn_dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "spawn_kind": "entrance"
+  },
+  {
+   "area_m2": 4.84,
+   "id": "FF-R04",
+   "level": "FF",
+   "name": "Landing",
+   "spawn": [
+    5.3995,
+    2.55,
+    -0.7175
+   ],
+   "spawn_dir": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "spawn_kind": "entrance"
+  },
+  {
+   "area_m2": 2.29,
+   "id": "FF-R05",
+   "level": "FF",
+   "name": "Cupboard",
+   "spawn": [
+    5.709,
+    2.55,
+    -4.82
+   ],
+   "spawn_dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "spawn_kind": "interior"
+  },
+  {
+   "area_m2": 6.38,
+   "id": "FF-R06",
+   "level": "FF",
+   "name": "Bedroom 2",
+   "spawn": [
+    7.367,
+    2.55,
+    -0.7175
+   ],
+   "spawn_dir": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "spawn_kind": "entrance"
+  },
+  {
+   "area_m2": 9.45,
+   "id": "FF-R07",
+   "level": "FF",
+   "name": "Bedroom 3",
+   "spawn": [
+    7.367,
+    2.55,
+    -3.7375
+   ],
+   "spawn_dir": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "spawn_kind": "entrance"
+  },
+  {
+   "area_m2": 12.31,
+   "id": "LF-R01",
+   "level": "LF",
+   "name": "Loft bedroom 4",
+   "spawn": [
+    3.88,
+    5.1,
+    -3.43
+   ],
+   "spawn_dir": [
+    0.853281834,
+    0.0,
+    -0.521450009
+   ],
+   "spawn_kind": "interior"
+  },
+  {
+   "area_m2": 11.76,
+   "id": "LF-R02",
+   "level": "LF",
+   "name": "Loft bedroom 5",
+   "spawn": [
+    7.965,
+    5.1,
+    -3.58
+   ],
+   "spawn_dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "spawn_kind": "interior"
+  },
+  {
+   "area_m2": 0.61,
+   "id": "LF-R03",
+   "level": "LF",
+   "name": "Loft landing",
+   "spawn": [
+    6.255,
+    5.1,
+    -3.95
+   ],
+   "spawn_dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "spawn_kind": "interior"
+  },
+  {
+   "area_m2": 2.0,
+   "id": "LF-R04",
+   "level": "LF",
+   "name": "Loft WC / shower",
+   "spawn": [
+    5.815,
+    5.1,
+    -4.815
+   ],
+   "spawn_dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "spawn_kind": "interior"
+  }
+ ],
+ "stairs": [
+  {
+   "end": [
+    6.23,
+    2.55,
+    -3.52
+   ],
+   "end_dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "from_level": "GF",
+   "id": "ST01",
+   "start": [
+    6.23,
+    0.0,
+    -0.66
+   ],
+   "start_dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "to_level": "FF"
+  },
+  {
+   "end": [
+    6.235,
+    5.1,
+    -3.625
+   ],
+   "end_dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "from_level": "FF",
+   "id": "ST02",
+   "start": [
+    6.235,
+    2.55,
+    -0.985
+   ],
+   "start_dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "to_level": "LF"
+  }
+ ],
+ "state": "proposed",
+ "state_label": "Proposed scheme (architect's drawings)",
+ "visual": {
+  "cameras": {},
+  "exterior_zones": {
+   "dormer": "brick_original_red",
+   "extension": "brick_original_red"
+  },
+  "external": {
+   "files": [
+    "assets/materials/acg_bricks085/color.jpg",
+    "assets/materials/acg_bricks085/color_512.jpg",
+    "assets/materials/acg_bricks085/normal.jpg",
+    "assets/materials/acg_bricks085/normal_512.jpg",
+    "assets/materials/acg_bricks085/roughness.jpg",
+    "assets/materials/acg_bricks085/roughness_512.jpg",
+    "assets/materials/acg_bricks094/color.jpg",
+    "assets/materials/acg_bricks094/color_512.jpg",
+    "assets/materials/acg_bricks094/normal.jpg",
+    "assets/materials/acg_bricks094/normal_512.jpg",
+    "assets/materials/acg_bricks094/roughness.jpg",
+    "assets/materials/acg_bricks094/roughness_512.jpg",
+    "assets/materials/acg_carpet016/color.jpg",
+    "assets/materials/acg_carpet016/color_512.jpg",
+    "assets/materials/acg_carpet016/normal.jpg",
+    "assets/materials/acg_carpet016/normal_512.jpg",
+    "assets/materials/acg_carpet016/roughness.jpg",
+    "assets/materials/acg_carpet016/roughness_512.jpg",
+    "assets/materials/acg_plaster001/color.jpg",
+    "assets/materials/acg_plaster001/color_512.jpg",
+    "assets/materials/acg_plaster001/normal.jpg",
+    "assets/materials/acg_plaster001/normal_512.jpg",
+    "assets/materials/acg_plaster001/roughness.jpg",
+    "assets/materials/acg_plaster001/roughness_512.jpg",
+    "assets/materials/acg_woodfloor051/color.jpg",
+    "assets/materials/acg_woodfloor051/color_512.jpg",
+    "assets/materials/acg_woodfloor051/normal.jpg",
+    "assets/materials/acg_woodfloor051/normal_512.jpg",
+    "assets/materials/acg_woodfloor051/roughness.jpg",
+    "assets/materials/acg_woodfloor051/roughness_512.jpg"
+   ],
+   "missing": {},
+   "used": {
+    "brick.uk_red.01": {
+     "asset": "acg_bricks085",
+     "kind": "material"
+    },
+    "brick.warm_red_brown.01": {
+     "asset": "acg_bricks094",
+     "kind": "material"
+    },
+    "carpet.light_neutral.01": {
+     "asset": "acg_carpet016",
+     "kind": "material"
+    },
+    "render.greige.01": {
+     "asset": "acg_plaster001",
+     "kind": "material"
+    },
+    "render.warm_offwhite.01": {
+     "asset": "acg_plaster001",
+     "kind": "material"
+    },
+    "render.white.01": {
+     "asset": "acg_plaster001",
+     "kind": "material"
+    },
+    "wood.oak_natural.01": {
+     "asset": "acg_woodfloor051",
+     "kind": "material"
+    }
+   }
+  },
+  "finishes": {
+   "brick_original_red": {
+    "color": "#a4503a",
+    "external": {
+     "asset": "acg_bricks085",
+     "available": true,
+     "maps": {
+      "color": "assets/materials/acg_bricks085/color.jpg",
+      "normal": "assets/materials/acg_bricks085/normal.jpg",
+      "roughness": "assets/materials/acg_bricks085/roughness.jpg"
+     },
+     "maps_mobile": {
+      "color": "assets/materials/acg_bricks085/color_512.jpg",
+      "normal": "assets/materials/acg_bricks085/normal_512.jpg",
+      "roughness": "assets/materials/acg_bricks085/roughness_512.jpg"
+     },
+     "normal": 0.9,
+     "role": "brick.uk_red.01",
+     "size_m": [
+      2.1,
+      1.05
+     ],
+     "size_note": "14 courses in the map: 1.05 m repeat gives 75 mm courses (65 mm brick + 10 mm joint); publisher states 2.4 x 1.2 m (85.7 mm courses), scaled uniformly",
+     "size_source": [
+      2.4,
+      1.2
+     ],
+     "size_status": "fitted"
+    },
+    "family": "brick",
+    "label": "Original Red Brick",
+    "mapping": "world_box",
+    "normal": 1.0,
+    "pattern": {
+     "brick_mm": [
+      215,
+      65
+     ],
+     "joint": "#d8d0c3",
+     "joint_mm": 10,
+     "scale_m": [
+      1.8,
+      1.8
+     ],
+     "type": "brick",
+     "variation": 0.12
+    },
+    "quality": {
+     "desktop": 1024,
+     "mobile": 512
+    },
+    "roughness": 0.88
+   },
+   "brick_warm_red_brown": {
+    "color": "#8c4b37",
+    "external": {
+     "asset": "acg_bricks094",
+     "available": true,
+     "maps": {
+      "color": "assets/materials/acg_bricks094/color.jpg",
+      "normal": "assets/materials/acg_bricks094/normal.jpg",
+      "roughness": "assets/materials/acg_bricks094/roughness.jpg"
+     },
+     "maps_mobile": {
+      "color": "assets/materials/acg_bricks094/color_512.jpg",
+      "normal": "assets/materials/acg_bricks094/normal_512.jpg",
+      "roughness": "assets/materials/acg_bricks094/roughness_512.jpg"
+     },
+     "normal": 0.9,
+     "role": "brick.warm_red_brown.01",
+     "size_m": [
+      2.7,
+      1.35
+     ],
+     "size_note": "18 courses in the map: 1.35 m repeat gives 75 mm courses; publisher states 1.8 x 0.9 m (50 mm courses), scaled uniformly",
+     "size_source": [
+      1.8,
+      0.9
+     ],
+     "size_status": "fitted"
+    },
+    "family": "brick",
+    "label": "Warm Red/Brown Brick",
+    "mapping": "world_box",
+    "normal": 1.0,
+    "pattern": {
+     "brick_mm": [
+      215,
+      65
+     ],
+     "joint": "#cbbfae",
+     "joint_mm": 10,
+     "scale_m": [
+      1.8,
+      1.8
+     ],
+     "type": "brick",
+     "variation": 0.16
+    },
+    "quality": {
+     "desktop": 1024,
+     "mobile": 512
+    },
+    "roughness": 0.88
+   },
+   "carpet_light": {
+    "color": "#cdc4b6",
+    "external": {
+     "asset": "acg_carpet016",
+     "available": true,
+     "maps": {
+      "color": "assets/materials/acg_carpet016/color.jpg",
+      "normal": "assets/materials/acg_carpet016/normal.jpg",
+      "roughness": "assets/materials/acg_carpet016/roughness.jpg"
+     },
+     "maps_mobile": {
+      "color": "assets/materials/acg_carpet016/color_512.jpg",
+      "normal": "assets/materials/acg_carpet016/normal_512.jpg",
+      "roughness": "assets/materials/acg_carpet016/roughness_512.jpg"
+     },
+     "normal": 0.6,
+     "recolour": true,
+     "role": "carpet.light_neutral.01",
+     "size_m": [
+      1.7,
+      1.7
+     ],
+     "size_status": "reported"
+    },
+    "family": "carpet",
+    "label": "Light Carpet",
+    "mapping": "world_box",
+    "normal": 0.5,
+    "pattern": {
+     "scale_m": [
+      0.6,
+      0.6
+     ],
+     "type": "carpet"
+    },
+    "quality": {
+     "desktop": 1024,
+     "mobile": 512
+    },
+    "roughness": 1.0
+   },
+   "ceiling_white": {
+    "color": "#f6f5f1",
+    "external": {
+     "asset": "acg_plaster001",
+     "available": true,
+     "maps": {
+      "color": "assets/materials/acg_plaster001/color.jpg",
+      "normal": "assets/materials/acg_plaster001/normal.jpg",
+      "roughness": "assets/materials/acg_plaster001/roughness.jpg"
+     },
+     "maps_mobile": {
+      "color": "assets/materials/acg_plaster001/color_512.jpg",
+      "normal": "assets/materials/acg_plaster001/normal_512.jpg",
+      "roughness": "assets/materials/acg_plaster001/roughness_512.jpg"
+     },
+     "normal": 0.12,
+     "recolour": true,
+     "role": "render.white.01",
+     "size_m": [
+      3.0,
+      3.0
+     ],
+     "size_note": "plaster map spread to 3 m so its cloudy variation never reads as a repeat on room walls",
+     "size_source": [
+      2.0,
+      2.0
+     ],
+     "size_status": "fitted"
+    },
+    "family": "paint",
+    "label": "Neutral white ceiling",
+    "roughness": 0.95
+   },
+   "concrete_structure": {
+    "color": "#8a857c",
+    "family": "concrete",
+    "label": "Structural slab",
+    "roughness": 0.9
+   },
+   "door_external_dark": {
+    "color": "#2e3437",
+    "family": "door",
+    "label": "Dark external door",
+    "roughness": 0.5
+   },
+   "door_white_painted": {
+    "color": "#f2f0ea",
+    "family": "door",
+    "label": "White painted timber door",
+    "roughness": 0.55
+   },
+   "fallback": {
+    "color": "#c8c8c8",
+    "family": "fallback",
+    "label": "Unassigned (fallback)",
+    "roughness": 0.9
+   },
+   "frame_anthracite": {
+    "color": "#383e42",
+    "family": "frame",
+    "label": "Anthracite window frame",
+    "roughness": 0.45
+   },
+   "frame_white": {
+    "color": "#f3f3f1",
+    "family": "frame",
+    "label": "White window frame",
+    "roughness": 0.45
+   },
+   "glass_clear": {
+    "color": "#dbe9ee",
+    "family": "glass",
+    "label": "Clear architectural glass",
+    "opacity": 0.14,
+    "roughness": 0.04
+   },
+   "glass_internal": {
+    "color": "#e3edf0",
+    "family": "glass",
+    "label": "Clear internal glass",
+    "opacity": 0.12,
+    "roughness": 0.04
+   },
+   "ground_lawn": {
+    "color": "#93a878",
+    "family": "ground",
+    "label": "Lawn",
+    "mapping": "world_box",
+    "normal": 0.4,
+    "pattern": {
+     "scale_m": [
+      2.0,
+      2.0
+     ],
+     "type": "grass"
+    },
+    "quality": {
+     "desktop": 512,
+     "mobile": 512
+    },
+    "roughness": 1.0
+   },
+   "metal_black": {
+    "color": "#1d1d1f",
+    "family": "metal",
+    "label": "Black metal",
+    "metalness": 0.6,
+    "roughness": 0.4
+   },
+   "metal_brushed": {
+    "color": "#b9bcbf",
+    "family": "metal",
+    "label": "Brushed steel",
+    "metalness": 0.9,
+    "roughness": 0.35
+   },
+   "metal_dark_grey": {
+    "color": "#34383c",
+    "family": "metal",
+    "label": "Dark grey rainwater goods",
+    "metalness": 0.2,
+    "roughness": 0.5
+   },
+   "oak_herringbone": {
+    "color": "#c49c6c",
+    "external": {
+     "asset": "acg_woodfloor051",
+     "available": true,
+     "maps": {
+      "color": "assets/materials/acg_woodfloor051/color.jpg",
+      "normal": "assets/materials/acg_woodfloor051/normal.jpg",
+      "roughness": "assets/materials/acg_woodfloor051/roughness.jpg"
+     },
+     "maps_mobile": {
+      "color": "assets/materials/acg_woodfloor051/color_512.jpg",
+      "normal": "assets/materials/acg_woodfloor051/normal_512.jpg",
+      "roughness": "assets/materials/acg_woodfloor051/roughness_512.jpg"
+     },
+     "role": "wood.oak_natural.01",
+     "size_m": [
+      1.8,
+      1.8
+     ],
+     "size_note": "publisher scale; 86 mm strips fill the exact 70 x 280 mm procedural blocks",
+     "size_source": [
+      1.8,
+      1.8
+     ],
+     "size_status": "fitted",
+     "use": "fill"
+    },
+    "family": "timber",
+    "label": "Herringbone Oak",
+    "mapping": "world_box",
+    "normal": 0.8,
+    "pattern": {
+     "block_mm": [
+      70,
+      280
+     ],
+     "scale_m": [
+      1.583919,
+      1.583919
+     ],
+     "type": "herringbone",
+     "variation": 0.1
+    },
+    "quality": {
+     "desktop": 1024,
+     "mobile": 512
+    },
+    "roughness": 0.55
+   },
+   "oak_natural": {
+    "color": "#c39a69",
+    "external": {
+     "asset": "acg_woodfloor051",
+     "available": true,
+     "grain": "u",
+     "maps": {
+      "color": "assets/materials/acg_woodfloor051/color.jpg",
+      "normal": "assets/materials/acg_woodfloor051/normal.jpg",
+      "roughness": "assets/materials/acg_woodfloor051/roughness.jpg"
+     },
+     "maps_mobile": {
+      "color": "assets/materials/acg_woodfloor051/color_512.jpg",
+      "normal": "assets/materials/acg_woodfloor051/normal_512.jpg",
+      "roughness": "assets/materials/acg_woodfloor051/roughness_512.jpg"
+     },
+     "normal": 0.6,
+     "role": "wood.oak_natural.01",
+     "size_m": [
+      2.7,
+      2.7
+     ],
+     "size_note": "21 strips in the map (86 mm at the stated 1.8 m): 1.5x gives ~130 mm planks, a typical engineered-oak board; uniform scale",
+     "size_source": [
+      1.8,
+      1.8
+     ],
+     "size_status": "fitted"
+    },
+    "family": "timber",
+    "label": "Natural Oak",
+    "mapping": "world_box",
+    "normal": 0.8,
+    "pattern": {
+     "plank_mm": [
+      180,
+      1800
+     ],
+     "scale_m": [
+      2.16,
+      3.6
+     ],
+     "type": "planks",
+     "variation": 0.1
+    },
+    "quality": {
+     "desktop": 1024,
+     "mobile": 512
+    },
+    "roughness": 0.55
+   },
+   "paint_light_warm_grey": {
+    "color": "#d8d5cf",
+    "external": {
+     "asset": "acg_plaster001",
+     "available": true,
+     "maps": {
+      "color": "assets/materials/acg_plaster001/color.jpg",
+      "normal": "assets/materials/acg_plaster001/normal.jpg",
+      "roughness": "assets/materials/acg_plaster001/roughness.jpg"
+     },
+     "maps_mobile": {
+      "color": "assets/materials/acg_plaster001/color_512.jpg",
+      "normal": "assets/materials/acg_plaster001/normal_512.jpg",
+      "roughness": "assets/materials/acg_plaster001/roughness_512.jpg"
+     },
+     "normal": 0.12,
+     "recolour": true,
+     "role": "render.white.01",
+     "size_m": [
+      3.0,
+      3.0
+     ],
+     "size_note": "plaster map spread to 3 m so its cloudy variation never reads as a repeat on room walls",
+     "size_source": [
+      2.0,
+      2.0
+     ],
+     "size_status": "fitted"
+    },
+    "family": "paint",
+    "label": "Light Warm Grey",
+    "roughness": 0.92
+   },
+   "paint_neutral_white": {
+    "color": "#f2f2ef",
+    "external": {
+     "asset": "acg_plaster001",
+     "available": true,
+     "maps": {
+      "color": "assets/materials/acg_plaster001/color.jpg",
+      "normal": "assets/materials/acg_plaster001/normal.jpg",
+      "roughness": "assets/materials/acg_plaster001/roughness.jpg"
+     },
+     "maps_mobile": {
+      "color": "assets/materials/acg_plaster001/color_512.jpg",
+      "normal": "assets/materials/acg_plaster001/normal_512.jpg",
+      "roughness": "assets/materials/acg_plaster001/roughness_512.jpg"
+     },
+     "normal": 0.12,
+     "recolour": true,
+     "role": "render.white.01",
+     "size_m": [
+      3.0,
+      3.0
+     ],
+     "size_note": "plaster map spread to 3 m so its cloudy variation never reads as a repeat on room walls",
+     "size_source": [
+      2.0,
+      2.0
+     ],
+     "size_status": "fitted"
+    },
+    "family": "paint",
+    "label": "Neutral White",
+    "roughness": 0.92
+   },
+   "paint_pale_sage": {
+    "color": "#d6dccd",
+    "external": {
+     "asset": "acg_plaster001",
+     "available": true,
+     "maps": {
+      "color": "assets/materials/acg_plaster001/color.jpg",
+      "normal": "assets/materials/acg_plaster001/normal.jpg",
+      "roughness": "assets/materials/acg_plaster001/roughness.jpg"
+     },
+     "maps_mobile": {
+      "color": "assets/materials/acg_plaster001/color_512.jpg",
+      "normal": "assets/materials/acg_plaster001/normal_512.jpg",
+      "roughness": "assets/materials/acg_plaster001/roughness_512.jpg"
+     },
+     "normal": 0.12,
+     "recolour": true,
+     "role": "render.white.01",
+     "size_m": [
+      3.0,
+      3.0
+     ],
+     "size_note": "plaster map spread to 3 m so its cloudy variation never reads as a repeat on room walls",
+     "size_source": [
+      2.0,
+      2.0
+     ],
+     "size_status": "fitted"
+    },
+    "family": "paint",
+    "label": "Pale Sage",
+    "roughness": 0.92
+   },
+   "paint_soft_greige": {
+    "color": "#ddd5c8",
+    "external": {
+     "asset": "acg_plaster001",
+     "available": true,
+     "maps": {
+      "color": "assets/materials/acg_plaster001/color.jpg",
+      "normal": "assets/materials/acg_plaster001/normal.jpg",
+      "roughness": "assets/materials/acg_plaster001/roughness.jpg"
+     },
+     "maps_mobile": {
+      "color": "assets/materials/acg_plaster001/color_512.jpg",
+      "normal": "assets/materials/acg_plaster001/normal_512.jpg",
+      "roughness": "assets/materials/acg_plaster001/roughness_512.jpg"
+     },
+     "normal": 0.12,
+     "recolour": true,
+     "role": "render.white.01",
+     "size_m": [
+      3.0,
+      3.0
+     ],
+     "size_note": "plaster map spread to 3 m so its cloudy variation never reads as a repeat on room walls",
+     "size_source": [
+      2.0,
+      2.0
+     ],
+     "size_status": "fitted"
+    },
+    "family": "paint",
+    "label": "Soft Greige",
+    "roughness": 0.92
+   },
+   "paint_warm_white": {
+    "color": "#efe9de",
+    "external": {
+     "asset": "acg_plaster001",
+     "available": true,
+     "maps": {
+      "color": "assets/materials/acg_plaster001/color.jpg",
+      "normal": "assets/materials/acg_plaster001/normal.jpg",
+      "roughness": "assets/materials/acg_plaster001/roughness.jpg"
+     },
+     "maps_mobile": {
+      "color": "assets/materials/acg_plaster001/color_512.jpg",
+      "normal": "assets/materials/acg_plaster001/normal_512.jpg",
+      "roughness": "assets/materials/acg_plaster001/roughness_512.jpg"
+     },
+     "normal": 0.12,
+     "recolour": true,
+     "role": "render.white.01",
+     "size_m": [
+      3.0,
+      3.0
+     ],
+     "size_note": "plaster map spread to 3 m so its cloudy variation never reads as a repeat on room walls",
+     "size_source": [
+      2.0,
+      2.0
+     ],
+     "size_status": "fitted"
+    },
+    "family": "paint",
+    "label": "Warm White",
+    "roughness": 0.92
+   },
+   "render_light_grey": {
+    "color": "#cfd1cf",
+    "external": {
+     "asset": "acg_plaster001",
+     "available": true,
+     "maps": {
+      "color": "assets/materials/acg_plaster001/color.jpg",
+      "normal": "assets/materials/acg_plaster001/normal.jpg",
+      "roughness": "assets/materials/acg_plaster001/roughness.jpg"
+     },
+     "maps_mobile": {
+      "color": "assets/materials/acg_plaster001/color_512.jpg",
+      "normal": "assets/materials/acg_plaster001/normal_512.jpg",
+      "roughness": "assets/materials/acg_plaster001/roughness_512.jpg"
+     },
+     "normal": 0.35,
+     "recolour": true,
+     "role": "render.white.01",
+     "size_m": [
+      2.0,
+      2.0
+     ],
+     "size_status": "assumed"
+    },
+    "family": "render",
+    "label": "Light Grey Render",
+    "mapping": "world_box",
+    "normal": 0.35,
+    "pattern": {
+     "scale_m": [
+      1.0,
+      1.0
+     ],
+     "type": "render"
+    },
+    "quality": {
+     "desktop": 1024,
+     "mobile": 512
+    },
+    "roughness": 0.93
+   },
+   "render_stone_greige": {
+    "color": "#cfc5b5",
+    "external": {
+     "asset": "acg_plaster001",
+     "available": true,
+     "maps": {
+      "color": "assets/materials/acg_plaster001/color.jpg",
+      "normal": "assets/materials/acg_plaster001/normal.jpg",
+      "roughness": "assets/materials/acg_plaster001/roughness.jpg"
+     },
+     "maps_mobile": {
+      "color": "assets/materials/acg_plaster001/color_512.jpg",
+      "normal": "assets/materials/acg_plaster001/normal_512.jpg",
+      "roughness": "assets/materials/acg_plaster001/roughness_512.jpg"
+     },
+     "normal": 0.35,
+     "recolour": true,
+     "role": "render.greige.01",
+     "size_m": [
+      2.0,
+      2.0
+     ],
+     "size_status": "assumed"
+    },
+    "family": "render",
+    "label": "Stone/Greige Render",
+    "mapping": "world_box",
+    "normal": 0.35,
+    "pattern": {
+     "scale_m": [
+      1.0,
+      1.0
+     ],
+     "type": "render"
+    },
+    "quality": {
+     "desktop": 1024,
+     "mobile": 512
+    },
+    "roughness": 0.93
+   },
+   "render_warm_off_white": {
+    "color": "#ece3d3",
+    "external": {
+     "asset": "acg_plaster001",
+     "available": true,
+     "maps": {
+      "color": "assets/materials/acg_plaster001/color.jpg",
+      "normal": "assets/materials/acg_plaster001/normal.jpg",
+      "roughness": "assets/materials/acg_plaster001/roughness.jpg"
+     },
+     "maps_mobile": {
+      "color": "assets/materials/acg_plaster001/color_512.jpg",
+      "normal": "assets/materials/acg_plaster001/normal_512.jpg",
+      "roughness": "assets/materials/acg_plaster001/roughness_512.jpg"
+     },
+     "normal": 0.35,
+     "recolour": true,
+     "role": "render.warm_offwhite.01",
+     "size_m": [
+      2.0,
+      2.0
+     ],
+     "size_status": "assumed"
+    },
+    "family": "render",
+    "label": "Warm Off-White Render",
+    "mapping": "world_box",
+    "normal": 0.35,
+    "pattern": {
+     "scale_m": [
+      1.0,
+      1.0
+     ],
+     "type": "render"
+    },
+    "quality": {
+     "desktop": 1024,
+     "mobile": 512
+    },
+    "roughness": 0.93
+   },
+   "render_white": {
+    "color": "#f1efe9",
+    "external": {
+     "asset": "acg_plaster001",
+     "available": true,
+     "maps": {
+      "color": "assets/materials/acg_plaster001/color.jpg",
+      "normal": "assets/materials/acg_plaster001/normal.jpg",
+      "roughness": "assets/materials/acg_plaster001/roughness.jpg"
+     },
+     "maps_mobile": {
+      "color": "assets/materials/acg_plaster001/color_512.jpg",
+      "normal": "assets/materials/acg_plaster001/normal_512.jpg",
+      "roughness": "assets/materials/acg_plaster001/roughness_512.jpg"
+     },
+     "normal": 0.35,
+     "recolour": true,
+     "role": "render.white.01",
+     "size_m": [
+      2.0,
+      2.0
+     ],
+     "size_status": "assumed"
+    },
+    "family": "render",
+    "label": "White Render",
+    "mapping": "world_box",
+    "normal": 0.35,
+    "pattern": {
+     "scale_m": [
+      1.0,
+      1.0
+     ],
+     "type": "render"
+    },
+    "quality": {
+     "desktop": 1024,
+     "mobile": 512
+    },
+    "roughness": 0.93
+   },
+   "roof_ridge_dark": {
+    "color": "#3d4247",
+    "family": "roof",
+    "label": "Dark ridge tile",
+    "roughness": 0.75
+   },
+   "roof_slate_dark": {
+    "color": "#4a4f55",
+    "family": "roof",
+    "label": "Dark Grey Slate",
+    "mapping": "world_box",
+    "normal": 1.0,
+    "pattern": {
+     "scale_m": [
+      2.0,
+      2.1
+     ],
+     "slate_mm": [
+      250,
+      210
+     ],
+     "type": "slate",
+     "variation": 0.06
+    },
+    "quality": {
+     "desktop": 1024,
+     "mobile": 512
+    },
+    "roughness": 0.8
+   },
+   "roof_trim_dark": {
+    "color": "#3b3f43",
+    "family": "roof",
+    "label": "Dark grey roofline (fascia/soffit/verge)",
+    "roughness": 0.6
+   },
+   "screed_practical": {
+    "color": "#a29d95",
+    "family": "concrete",
+    "label": "Sealed screed (practical)",
+    "mapping": "world_box",
+    "normal": 0.2,
+    "pattern": {
+     "scale_m": [
+      1.5,
+      1.5
+     ],
+     "type": "render"
+    },
+    "quality": {
+     "desktop": 1024,
+     "mobile": 512
+    },
+    "roughness": 0.75
+   },
+   "tile_dark_porcelain": {
+    "color": "#4a4a4b",
+    "family": "tile",
+    "label": "Dark Porcelain Tile (existing)",
+    "mapping": "world_box",
+    "normal": 0.6,
+    "pattern": {
+     "align": "room_centre",
+     "joint": "#3a3a3b",
+     "joint_mm": 3,
+     "rotation_deg": 0,
+     "scale_m": [
+      1.206,
+      1.206
+     ],
+     "tile_mm": [
+      600,
+      600
+     ],
+     "type": "tiles",
+     "variation": 0.025
+    },
+    "quality": {
+     "desktop": 1024,
+     "mobile": 512
+    },
+    "roughness": 0.32
+   },
+   "tile_greige_porcelain_600x1200": {
+    "color": "#c9c0b3",
+    "family": "tile",
+    "label": "Greige Porcelain 600 x 1200",
+    "mapping": "world_box",
+    "normal": 0.6,
+    "pattern": {
+     "align": "room_centre",
+     "joint": "#b7aea1",
+     "joint_mm": 2,
+     "rotation_deg": 0,
+     "scale_m": [
+      1.204,
+      1.202
+     ],
+     "tile_mm": [
+      600,
+      1200
+     ],
+     "type": "tiles",
+     "variation": 0.025
+    },
+    "quality": {
+     "desktop": 1024,
+     "mobile": 512
+    },
+    "roughness": 0.32
+   },
+   "tile_light_porcelain": {
+    "color": "#e5e2dc",
+    "family": "tile",
+    "label": "Light Porcelain Tile (existing)",
+    "mapping": "world_box",
+    "normal": 0.6,
+    "pattern": {
+     "align": "room_centre",
+     "joint": "#cfc9c0",
+     "joint_mm": 3,
+     "rotation_deg": 0,
+     "scale_m": [
+      1.206,
+      1.206
+     ],
+     "tile_mm": [
+      600,
+      600
+     ],
+     "type": "tiles",
+     "variation": 0.025
+    },
+    "quality": {
+     "desktop": 1024,
+     "mobile": 512
+    },
+    "roughness": 0.32
+   },
+   "tile_light_porcelain_600": {
+    "color": "#e6e3dd",
+    "family": "tile",
+    "label": "Light Porcelain 600 x 600",
+    "mapping": "world_box",
+    "normal": 0.6,
+    "pattern": {
+     "align": "room_centre",
+     "joint": "#d3cdc4",
+     "joint_mm": 2,
+     "rotation_deg": 0,
+     "scale_m": [
+      1.204,
+      1.204
+     ],
+     "tile_mm": [
+      600,
+      600
+     ],
+     "type": "tiles",
+     "variation": 0.025
+    },
+    "quality": {
+     "desktop": 1024,
+     "mobile": 512
+    },
+    "roughness": 0.3
+   },
+   "trim_white_painted": {
+    "color": "#f3f2ee",
+    "family": "paint",
+    "label": "White painted trim",
+    "roughness": 0.5
+   },
+   "walnut": {
+    "color": "#6b4a35",
+    "family": "timber",
+    "label": "Walnut",
+    "mapping": "world_box",
+    "normal": 0.8,
+    "pattern": {
+     "plank_mm": [
+      180,
+      1800
+     ],
+     "scale_m": [
+      2.16,
+      3.6
+     ],
+     "type": "planks",
+     "variation": 0.12
+    },
+    "quality": {
+     "desktop": 1024,
+     "mobile": 512
+    },
+    "roughness": 0.5
+   }
+  },
+  "floor_category": {
+   "FF-R01": "floor_tile",
+   "FF-R02": "floor_carpet",
+   "FF-R03": "floor",
+   "FF-R04": "floor_timber",
+   "FF-R05": "floor",
+   "FF-R06": "floor_carpet",
+   "FF-R07": "floor_carpet",
+   "GF-R01": "floor_tile",
+   "GF-R02": "floor_timber",
+   "GF-R03": "floor_timber",
+   "GF-R04": "floor_timber",
+   "GF-R05": "floor_tile",
+   "GF-R06": "floor_timber",
+   "LF-R01": "floor_carpet",
+   "LF-R02": "floor_carpet",
+   "LF-R03": "floor_timber",
+   "LF-R04": "floor_tile"
+  },
+  "floor_layout": {
+   "FF-R01": {
+    "axis": "x",
+    "bbox": [
+     2.235,
+     -2.285,
+     4.715,
+     -0.285
+    ],
+    "tiles": {
+     "tile_dark_porcelain": {
+      "min_cut_mm": 336,
+      "origin": [
+       3.7765,
+       -1.285
+      ]
+     },
+     "tile_greige_porcelain_600x1200": {
+      "min_cut_mm": 337,
+      "origin": [
+       3.776,
+       -1.285
+      ]
+     },
+     "tile_light_porcelain": {
+      "min_cut_mm": 336,
+      "origin": [
+       3.7765,
+       -1.285
+      ]
+     }
+    }
+   },
+   "FF-R02": {
+    "axis": "x",
+    "bbox": [
+     0.38,
+     -5.459,
+     4.715,
+     -1.385
+    ],
+    "tiles": {}
+   },
+   "FF-R03": {
+    "axis": "x",
+    "bbox": [
+     0.38,
+     -7.565,
+     2.26,
+     -5.735
+    ],
+    "tiles": {}
+   },
+   "FF-R04": {
+    "axis": "z",
+    "bbox": [
+     4.809,
+     -4.12,
+     6.66,
+     -0.285
+    ],
+    "tiles": {
+     "tile_greige_porcelain_600x1200": {
+      "min_cut_mm": 324,
+      "origin": [
+       5.7345,
+       -2.2025
+      ]
+     },
+     "tile_light_porcelain_600": {
+      "min_cut_mm": 324,
+      "origin": [
+       5.7345,
+       -1.9015
+      ]
+     }
+    }
+   },
+   "FF-R05": {
+    "axis": "x",
+    "bbox": [
+     4.809,
+     -5.459,
+     6.66,
+     -4.22
+    ],
+    "tiles": {}
+   },
+   "FF-R06": {
+    "axis": "x",
+    "bbox": [
+     6.765,
+     -2.315,
+     9.91,
+     -0.285
+    ],
+    "tiles": {}
+   },
+   "FF-R07": {
+    "axis": "x",
+    "bbox": [
+     6.765,
+     -5.459,
+     9.91,
+     -2.455
+    ],
+    "tiles": {}
+   },
+   "GF-R01": {
+    "axis": "x",
+    "bbox": [
+     2.23,
+     -1.48,
+     4.695,
+     -0.28
+    ],
+    "tiles": {
+     "tile_dark_porcelain": {
+      "min_cut_mm": 328,
+      "origin": [
+       3.764,
+       -0.88
+      ]
+     },
+     "tile_greige_porcelain_600x1200": {
+      "min_cut_mm": 330,
+      "origin": [
+       3.7635,
+       -0.279
+      ]
+     },
+     "tile_light_porcelain": {
+      "min_cut_mm": 328,
+      "origin": [
+       3.764,
+       -0.88
+      ]
+     }
+    }
+   },
+   "GF-R02": {
+    "axis": "z",
+    "bbox": [
+     4.809,
+     -5.459,
+     6.66,
+     -0.28
+    ],
+    "tiles": {
+     "tile_greige_porcelain_600x1200": {
+      "min_cut_mm": 324,
+      "origin": [
+       5.7345,
+       -2.2685
+      ]
+     },
+     "tile_light_porcelain_600": {
+      "min_cut_mm": 324,
+      "origin": [
+       5.7345,
+       -2.5685
+      ]
+     }
+    }
+   },
+   "GF-R03": {
+    "axis": "z",
+    "bbox": [
+     6.765,
+     -5.459,
+     9.906,
+     -0.28
+    ],
+    "tiles": {
+     "tile_greige_porcelain_600x1200": {
+      "min_cut_mm": 367,
+      "origin": [
+       8.3355,
+       -2.2685
+      ]
+     },
+     "tile_light_porcelain_600": {
+      "min_cut_mm": 367,
+      "origin": [
+       8.3355,
+       -2.5685
+      ]
+     }
+    }
+   },
+   "GF-R04": {
+    "axis": "x",
+    "bbox": [
+     0.38,
+     -4.085,
+     4.695,
+     -1.365
+    ],
+    "tiles": {
+     "tile_greige_porcelain_600x1200": {
+      "min_cut_mm": 352,
+      "origin": [
+       2.5375,
+       -2.124
+      ]
+     },
+     "tile_light_porcelain_600": {
+      "min_cut_mm": 352,
+      "origin": [
+       2.5375,
+       -2.424
+      ]
+     }
+    }
+   },
+   "GF-R05": {
+    "axis": "x",
+    "bbox": [
+     0.38,
+     -5.459,
+     4.695,
+     -4.18
+    ],
+    "tiles": {
+     "tile_dark_porcelain": {
+      "min_cut_mm": 338,
+      "origin": [
+       2.5375,
+       -4.518
+      ]
+     },
+     "tile_greige_porcelain_600x1200": {
+      "min_cut_mm": 352,
+      "origin": [
+       2.5375,
+       -4.8195
+      ]
+     },
+     "tile_light_porcelain": {
+      "min_cut_mm": 338,
+      "origin": [
+       2.5375,
+       -4.518
+      ]
+     }
+    }
+   },
+   "GF-R06": {
+    "axis": "x",
+    "bbox": [
+     0.38,
+     -11.36,
+     9.57,
+     -5.735
+    ],
+    "tiles": {
+     "tile_greige_porcelain_600x1200": {
+      "min_cut_mm": 381,
+      "origin": [
+       4.975,
+       -7.9465
+      ]
+     },
+     "tile_light_porcelain_600": {
+      "min_cut_mm": 381,
+      "origin": [
+       4.975,
+       -8.5475
+      ]
+     }
+    }
+   },
+   "LF-R01": {
+    "axis": "z",
+    "bbox": [
+     2.23,
+     -5.185,
+     5.705,
+     -1.33
+    ],
+    "tiles": {}
+   },
+   "LF-R02": {
+    "axis": "z",
+    "bbox": [
+     6.765,
+     -5.185,
+     9.91,
+     -1.33
+    ],
+    "tiles": {}
+   },
+   "LF-R03": {
+    "axis": "x",
+    "bbox": [
+     5.805,
+     -4.27,
+     6.665,
+     -3.565
+    ],
+    "tiles": {
+     "tile_greige_porcelain_600x1200": {
+      "min_cut_mm": 430,
+      "origin": [
+       6.235,
+       -3.3165
+      ]
+     },
+     "tile_light_porcelain_600": {
+      "min_cut_mm": 352,
+      "origin": [
+       6.235,
+       -3.9175
+      ]
+     }
+    }
+   },
+   "LF-R04": {
+    "axis": "x",
+    "bbox": [
+     4.615,
+     -5.185,
+     7.06,
+     -4.365
+    ],
+    "tiles": {
+     "tile_dark_porcelain": {
+      "min_cut_mm": 318,
+      "origin": [
+       6.139,
+       -4.775
+      ]
+     },
+     "tile_greige_porcelain_600x1200": {
+      "min_cut_mm": 319,
+      "origin": [
+       6.1385,
+       -4.174
+      ]
+     },
+     "tile_light_porcelain": {
+      "min_cut_mm": 318,
+      "origin": [
+       6.139,
+       -4.775
+      ]
+     }
+    }
+   }
+  },
+  "floors": {
+   "FF-R01": "tile_light_porcelain",
+   "FF-R02": "carpet_light",
+   "FF-R03": "screed_practical",
+   "FF-R04": "oak_natural",
+   "FF-R05": "screed_practical",
+   "FF-R06": "carpet_light",
+   "FF-R07": "carpet_light",
+   "GF-R01": "tile_light_porcelain",
+   "GF-R02": "oak_natural",
+   "GF-R03": "oak_natural",
+   "GF-R04": "oak_natural",
+   "GF-R05": "tile_light_porcelain",
+   "GF-R06": "oak_natural",
+   "LF-R01": "carpet_light",
+   "LF-R02": "carpet_light",
+   "LF-R03": "oak_natural",
+   "LF-R04": "tile_light_porcelain"
+  },
+  "format": "dsg-visual/2",
+  "furniture": {
+   "acknowledged": [],
+   "assets": {},
+   "clearances": [],
+   "collision": "none (furniture is visual only in this version; spawn points are kept clear)",
+   "default_mode": "off",
+   "exclusions": [],
+   "groups": [
+    "essential",
+    "furnished",
+    "styled"
+   ],
+   "issues": [],
+   "items": [],
+   "joinery": [],
+   "kitchens": [],
+   "mobile_default": "off",
+   "modes": [
+    "off",
+    "essential",
+    "furnished",
+    "styled"
+   ],
+   "rooms": {}
+  },
+  "options": [
+   {
+    "choices": [
+     "oak_natural",
+     "walnut",
+     "oak_herringbone",
+     "tile_light_porcelain_600",
+     "tile_greige_porcelain_600x1200"
+    ],
+    "id": "floor_finish",
+    "label": "Floor finish (living areas)",
+    "target": {
+     "floor_family": "timber"
+    }
+   },
+   {
+    "choices": [
+     "tile_light_porcelain",
+     "tile_dark_porcelain",
+     "tile_greige_porcelain_600x1200"
+    ],
+    "id": "wet_floor_finish",
+    "label": "Floor finish (bathrooms / utility)",
+    "target": {
+     "floor_family": "tile"
+    }
+   },
+   {
+    "choices": [
+     "paint_warm_white",
+     "paint_neutral_white",
+     "paint_soft_greige",
+     "paint_pale_sage",
+     "paint_light_warm_grey"
+    ],
+    "id": "wall_colour",
+    "label": "Interior walls",
+    "target": {
+     "surface": "interior_wall"
+    }
+   },
+   {
+    "choices": [
+     "brick_original_red",
+     "brick_warm_red_brown",
+     "render_white",
+     "render_warm_off_white",
+     "render_stone_greige",
+     "render_light_grey"
+    ],
+    "id": "exterior",
+    "label": "Exterior",
+    "target": {
+     "exterior": "all"
+    }
+   },
+   {
+    "choices": [
+     "frame_white",
+     "frame_anthracite"
+    ],
+    "id": "frames",
+    "label": "Window frames",
+    "target": {
+     "surface": "window_frame"
+    }
+   },
+   {
+    "choices": [
+     "mobile",
+     "desktop"
+    ],
+    "id": "quality",
+    "label": "Quality",
+    "target": {
+     "quality": "mode"
+    }
+   }
+  ],
+  "site": {
+   "ground": "ground_lawn",
+   "surfaces": []
+  },
+  "skirting": true,
+  "status": "PRELIMINARY visualisation defaults: neutral presentation choices for architectural review, not approved finishes or interior design, and not architectural facts",
+  "surfaces": {
+   "ceiling": "ceiling_white",
+   "exterior_wall": "brick_original_red",
+   "external_door": "door_external_dark",
+   "floor": "oak_natural",
+   "glass": "glass_clear",
+   "interior_wall": "paint_warm_white",
+   "internal_door": "door_white_painted",
+   "internal_glass": "glass_internal",
+   "ironmongery": "metal_brushed",
+   "metal": "metal_black",
+   "rainwater": "metal_dark_grey",
+   "roof_ridge": "roof_ridge_dark",
+   "roof_tile": "roof_slate_dark",
+   "roof_trim": "roof_trim_dark",
+   "sill": "trim_white_painted",
+   "skirting": "trim_white_painted",
+   "stair_structure": "metal_black",
+   "stair_tread": "oak_natural",
+   "structure": "concrete_structure",
+   "trim": "trim_white_painted",
+   "window_frame": "frame_white"
+  },
+  "underside": {
+   "exterior_wall": "interior_wall",
+   "roof_tile": "ceiling"
+  }
+ },
+ "walk_start": {
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "distance_m": 2.0,
+  "opening": "GF-D01",
+  "position": [
+   5.766,
+   0.0,
+   1.994
+  ],
+  "source": "config"
+ }
+}
