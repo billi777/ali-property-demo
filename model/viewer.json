@@ -73,9 +73,16 @@
   ]
  ],
  "defaults": {
-  "furniture": "essential",
-  "quality": "desktop",
-  "render_scale": "balanced"
+  "choices": {
+   "exterior": "render_light_grey",
+   "floor_finish": "oak_herringbone",
+   "frames": "frame_anthracite",
+   "wall_colour": "paint_warm_white",
+   "wet_floor_finish": "tile_dark_porcelain"
+  },
+  "furniture": "styled",
+  "quality": "mobile",
+  "render_scale": "performance"
  },
  "elements": {
   "DM01.cheeks": {
@@ -4957,11 +4964,29 @@
  "visual": {
   "cameras": {},
   "exterior_zones": {
-   "dormer": "brick_original_red",
-   "extension": "brick_original_red"
+   "dormer": "render_light_grey",
+   "extension": "render_light_grey"
   },
   "external": {
    "files": [
+    "assets/furniture/ph_modern_arm_chair_01/desktop.glb",
+    "assets/furniture/ph_modern_arm_chair_01/mobile.glb",
+    "assets/furniture/ph_modern_coffee_table_01/desktop.glb",
+    "assets/furniture/ph_modern_coffee_table_01/mobile.glb",
+    "assets/furniture/ph_painted_wooden_table/desktop.glb",
+    "assets/furniture/ph_painted_wooden_table/mobile.glb",
+    "assets/furniture/ph_potted_plant_04/desktop.glb",
+    "assets/furniture/ph_potted_plant_04/mobile.glb",
+    "assets/furniture/q_bathtub/desktop.glb",
+    "assets/furniture/q_bathtub/mobile.glb",
+    "assets/furniture/q_chair_a/desktop.glb",
+    "assets/furniture/q_chair_a/mobile.glb",
+    "assets/furniture/q_houseplant_monstera/desktop.glb",
+    "assets/furniture/q_houseplant_monstera/mobile.glb",
+    "assets/furniture/q_light_ceiling_single/desktop.glb",
+    "assets/furniture/q_light_ceiling_single/mobile.glb",
+    "assets/furniture/q_toilet/desktop.glb",
+    "assets/furniture/q_toilet/mobile.glb",
     "assets/materials/acg_bricks085/color.jpg",
     "assets/materials/acg_bricks085/color_512.jpg",
     "assets/materials/acg_bricks085/normal.jpg",
@@ -4995,6 +5020,18 @@
    ],
    "missing": {},
    "used": {
+    "armchair.modern.01": {
+     "asset": "ph_modern_arm_chair_01",
+     "kind": "model"
+    },
+    "bathroom.bath.01": {
+     "asset": "q_bathtub",
+     "kind": "model"
+    },
+    "bathroom.toilet.01": {
+     "asset": "q_toilet",
+     "kind": "model"
+    },
     "brick.uk_red.01": {
      "asset": "acg_bricks085",
      "kind": "material"
@@ -5006,6 +5043,30 @@
     "carpet.light_neutral.01": {
      "asset": "acg_carpet016",
      "kind": "material"
+    },
+    "coffee_table.01": {
+     "asset": "ph_modern_coffee_table_01",
+     "kind": "model"
+    },
+    "dining_chair.01": {
+     "asset": "q_chair_a",
+     "kind": "model"
+    },
+    "dining_table.rectangular.01": {
+     "asset": "ph_painted_wooden_table",
+     "kind": "model"
+    },
+    "pendant.01": {
+     "asset": "q_light_ceiling_single",
+     "kind": "model"
+    },
+    "plant.01": {
+     "asset": "q_houseplant_monstera",
+     "kind": "model"
+    },
+    "plant.table.01": {
+     "asset": "ph_potted_plant_04",
+     "kind": "model"
     },
     "render.greige.01": {
      "asset": "acg_plaster001",
@@ -5026,6 +5087,50 @@
    }
   },
   "finishes": {
+   "appliance_dark": {
+    "color": "#2a2c2e",
+    "family": "appliance",
+    "label": "Dark appliance",
+    "metalness": 0.3,
+    "roughness": 0.35
+   },
+   "appliance_stainless": {
+    "color": "#b4b7b9",
+    "family": "appliance",
+    "label": "Stainless steel appliance",
+    "metalness": 0.95,
+    "roughness": 0.32
+   },
+   "art_canvas_cream": {
+    "color": "#ebe4d6",
+    "family": "art",
+    "label": "Artwork ground (cream)",
+    "roughness": 0.85
+   },
+   "art_ochre": {
+    "color": "#bd8a45",
+    "family": "art",
+    "label": "Artwork ochre",
+    "roughness": 0.8
+   },
+   "art_slate": {
+    "color": "#56636d",
+    "family": "art",
+    "label": "Artwork slate",
+    "roughness": 0.8
+   },
+   "art_terracotta": {
+    "color": "#b0674d",
+    "family": "art",
+    "label": "Artwork terracotta",
+    "roughness": 0.8
+   },
+   "book_spines": {
+    "color": "#6f675d",
+    "family": "decor",
+    "label": "Book covers (muted)",
+    "roughness": 0.75
+   },
    "brick_original_red": {
     "color": "#a4503a",
     "external": {
@@ -5130,6 +5235,18 @@
     },
     "roughness": 0.88
    },
+   "cabinet_sage_matt": {
+    "color": "#9aa58f",
+    "family": "cabinet",
+    "label": "Sage matt cabinet",
+    "roughness": 0.6
+   },
+   "cabinet_white_matt": {
+    "color": "#eeede9",
+    "family": "cabinet",
+    "label": "White matt cabinet",
+    "roughness": 0.6
+   },
    "carpet_light": {
     "color": "#cdc4b6",
     "external": {
@@ -5204,6 +5321,24 @@
     "label": "Neutral white ceiling",
     "roughness": 0.95
    },
+   "ceramic_glaze_cream": {
+    "color": "#e8e1d3",
+    "family": "ceramic",
+    "label": "Cream glazed ceramic",
+    "roughness": 0.3
+   },
+   "ceramic_matte_stone": {
+    "color": "#a8a094",
+    "family": "ceramic",
+    "label": "Matt stone ceramic",
+    "roughness": 0.75
+   },
+   "ceramic_white": {
+    "color": "#f4f4f2",
+    "family": "ceramic",
+    "label": "White sanitary ceramic",
+    "roughness": 0.15
+   },
    "concrete_structure": {
     "color": "#8a857c",
     "family": "concrete",
@@ -5222,11 +5357,89 @@
     "label": "White painted timber door",
     "roughness": 0.55
    },
+   "fabric_cushion_rust": {
+    "color": "#9a5a43",
+    "family": "fabric",
+    "label": "Rust cushion (velvet)",
+    "roughness": 0.85,
+    "sheen": 0.8
+   },
+   "fabric_cushion_sage": {
+    "color": "#8d977f",
+    "family": "fabric",
+    "label": "Sage cushion (linen)",
+    "mapping": "world_box",
+    "normal": 0.4,
+    "pattern": {
+     "scale_m": [
+      0.08,
+      0.08
+     ],
+     "type": "carpet"
+    },
+    "quality": {
+     "desktop": 512,
+     "mobile": 512
+    },
+    "roughness": 0.92,
+    "sheen": 0.4
+   },
+   "fabric_light_grey": {
+    "color": "#b9b7b2",
+    "family": "fabric",
+    "label": "Light grey fabric",
+    "mapping": "world_box",
+    "normal": 0.3,
+    "pattern": {
+     "scale_m": [
+      0.3,
+      0.3
+     ],
+     "type": "carpet"
+    },
+    "quality": {
+     "desktop": 512,
+     "mobile": 512
+    },
+    "roughness": 0.95
+   },
+   "fabric_oatmeal": {
+    "color": "#d3c6b0",
+    "family": "fabric",
+    "label": "Oatmeal fabric",
+    "roughness": 0.95
+   },
+   "fabric_sofa_stone": {
+    "color": "#b5ada2",
+    "family": "fabric",
+    "label": "Stone woven upholstery",
+    "mapping": "world_box",
+    "normal": 0.45,
+    "pattern": {
+     "scale_m": [
+      0.12,
+      0.12
+     ],
+     "type": "carpet"
+    },
+    "quality": {
+     "desktop": 512,
+     "mobile": 512
+    },
+    "roughness": 0.9,
+    "sheen": 0.5
+   },
    "fallback": {
     "color": "#c8c8c8",
     "family": "fallback",
     "label": "Unassigned (fallback)",
     "roughness": 0.9
+   },
+   "foliage_green": {
+    "color": "#4f6b35",
+    "family": "plant",
+    "label": "Foliage green",
+    "roughness": 0.7
    },
    "frame_anthracite": {
     "color": "#383e42",
@@ -5254,6 +5467,19 @@
     "opacity": 0.12,
     "roughness": 0.04
    },
+   "glass_oven_black": {
+    "color": "#121416",
+    "family": "appliance",
+    "label": "Black oven glass",
+    "metalness": 0.2,
+    "roughness": 0.06
+   },
+   "glass_splashback": {
+    "color": "#c9c6bf",
+    "label": "Back-painted glass splashback, warm grey",
+    "metalness": 0.0,
+    "roughness": 0.05
+   },
    "ground_lawn": {
     "color": "#93a878",
     "family": "ground",
@@ -5273,6 +5499,52 @@
     },
     "roughness": 1.0
    },
+   "lamp_shade_warm": {
+    "color": "#efe2c8",
+    "family": "fabric",
+    "label": "Warm lamp shade",
+    "roughness": 0.9
+   },
+   "led_strip_warm": {
+    "color": "#fff1d6",
+    "emissive": "#ffd9a0",
+    "emissive_strength": 2.5,
+    "label": "LED strip, warm white 2700 K (emissive)",
+    "roughness": 0.4
+   },
+   "linen_curtain": {
+    "color": "#e6dfd2",
+    "family": "fabric",
+    "label": "Light linen curtain",
+    "roughness": 0.95,
+    "sheen": 0.3
+   },
+   "linen_natural": {
+    "color": "#d8ccb6",
+    "family": "fabric",
+    "label": "Natural linen",
+    "mapping": "world_box",
+    "normal": 0.35,
+    "pattern": {
+     "scale_m": [
+      0.08,
+      0.08
+     ],
+     "type": "carpet"
+    },
+    "quality": {
+     "desktop": 512,
+     "mobile": 512
+    },
+    "roughness": 0.93,
+    "sheen": 0.35
+   },
+   "linen_white": {
+    "color": "#f1efea",
+    "family": "fabric",
+    "label": "White bed linen",
+    "roughness": 0.9
+   },
    "metal_black": {
     "color": "#1d1d1f",
     "family": "metal",
@@ -5280,12 +5552,26 @@
     "metalness": 0.6,
     "roughness": 0.4
    },
+   "metal_brass": {
+    "color": "#ae8a55",
+    "family": "metal",
+    "label": "Brushed brass",
+    "metalness": 1.0,
+    "roughness": 0.35
+   },
    "metal_brushed": {
     "color": "#b9bcbf",
     "family": "metal",
     "label": "Brushed steel",
     "metalness": 0.9,
     "roughness": 0.35
+   },
+   "metal_chrome": {
+    "color": "#d4d7da",
+    "family": "metal",
+    "label": "Polished chrome",
+    "metalness": 1.0,
+    "roughness": 0.12
    },
    "metal_dark_grey": {
     "color": "#34383c",
@@ -5760,6 +6046,53 @@
     "label": "Dark grey roofline (fascia/soffit/verge)",
     "roughness": 0.6
    },
+   "rug_wool_natural": {
+    "color": "#c4b8a4",
+    "external": {
+     "asset": "acg_carpet016",
+     "available": true,
+     "maps": {
+      "color": "assets/materials/acg_carpet016/color.jpg",
+      "normal": "assets/materials/acg_carpet016/normal.jpg",
+      "roughness": "assets/materials/acg_carpet016/roughness.jpg"
+     },
+     "maps_mobile": {
+      "color": "assets/materials/acg_carpet016/color_512.jpg",
+      "normal": "assets/materials/acg_carpet016/normal_512.jpg",
+      "roughness": "assets/materials/acg_carpet016/roughness_512.jpg"
+     },
+     "normal": 0.9,
+     "recolour": true,
+     "role": "carpet.light_neutral.01",
+     "size_m": [
+      0.85,
+      0.85
+     ],
+     "size_note": "half the publisher's 1.7 m: a finer rug pile than a fitted carpet",
+     "size_source": [
+      1.7,
+      1.7
+     ],
+     "size_status": "fitted"
+    },
+    "family": "fabric",
+    "label": "Natural wool rug",
+    "mapping": "world_box",
+    "normal": 0.6,
+    "pattern": {
+     "scale_m": [
+      0.5,
+      0.5
+     ],
+     "type": "carpet"
+    },
+    "quality": {
+     "desktop": 512,
+     "mobile": 512
+    },
+    "roughness": 1.0,
+    "sheen": 0.4
+   },
    "screed_practical": {
     "color": "#a29d95",
     "family": "concrete",
@@ -5778,6 +6111,25 @@
      "mobile": 512
     },
     "roughness": 0.75
+   },
+   "screen_black": {
+    "color": "#111214",
+    "family": "appliance",
+    "label": "Black screen",
+    "roughness": 0.2
+   },
+   "screen_glossy": {
+    "color": "#08090a",
+    "family": "appliance",
+    "label": "TV screen (off, glossy)",
+    "metalness": 0.1,
+    "roughness": 0.08
+   },
+   "soil_dark": {
+    "color": "#3a2d22",
+    "family": "plant",
+    "label": "Potting soil",
+    "roughness": 1.0
    },
    "tile_dark_porcelain": {
     "color": "#4a4a4b",
@@ -5891,6 +6243,57 @@
     },
     "roughness": 0.3
    },
+   "timber_oak_furniture": {
+    "color": "#b68c5e",
+    "external": {
+     "asset": "acg_woodfloor051",
+     "available": true,
+     "grain": "u",
+     "maps": {
+      "color": "assets/materials/acg_woodfloor051/color.jpg",
+      "normal": "assets/materials/acg_woodfloor051/normal.jpg",
+      "roughness": "assets/materials/acg_woodfloor051/roughness.jpg"
+     },
+     "maps_mobile": {
+      "color": "assets/materials/acg_woodfloor051/color_512.jpg",
+      "normal": "assets/materials/acg_woodfloor051/normal_512.jpg",
+      "roughness": "assets/materials/acg_woodfloor051/roughness_512.jpg"
+     },
+     "normal": 0.4,
+     "role": "wood.oak_natural.01",
+     "size_m": [
+      1.8,
+      1.8
+     ],
+     "size_note": "publisher scale (86 mm strips read as veneer on furniture)",
+     "size_source": [
+      1.8,
+      1.8
+     ],
+     "size_status": "fitted"
+    },
+    "family": "furniture_timber",
+    "label": "Oak (furniture)",
+    "mapping": "world_box",
+    "normal": 0.3,
+    "pattern": {
+     "plank_mm": [
+      120,
+      900
+     ],
+     "scale_m": [
+      0.96,
+      1.8
+     ],
+     "type": "planks",
+     "variation": 0.05
+    },
+    "quality": {
+     "desktop": 512,
+     "mobile": 512
+    },
+    "roughness": 0.6
+   },
    "trim_white_painted": {
     "color": "#f3f2ee",
     "family": "paint",
@@ -5920,6 +6323,32 @@
      "mobile": 512
     },
     "roughness": 0.5
+   },
+   "wool_throw_oat": {
+    "color": "#c9bba3",
+    "family": "fabric",
+    "label": "Oat wool throw",
+    "mapping": "world_box",
+    "normal": 0.6,
+    "pattern": {
+     "scale_m": [
+      0.1,
+      0.1
+     ],
+     "type": "carpet"
+    },
+    "quality": {
+     "desktop": 512,
+     "mobile": 512
+    },
+    "roughness": 0.95,
+    "sheen": 0.5
+   },
+   "worktop_quartz_white": {
+    "color": "#ecebe7",
+    "family": "worktop",
+    "label": "White quartz worktop",
+    "roughness": 0.25
    }
   },
   "floor_category": {
@@ -6292,31 +6721,4154 @@
    }
   },
   "floors": {
-   "FF-R01": "tile_light_porcelain",
+   "FF-R01": "tile_dark_porcelain",
    "FF-R02": "carpet_light",
    "FF-R03": "screed_practical",
-   "FF-R04": "oak_natural",
+   "FF-R04": "oak_herringbone",
    "FF-R05": "screed_practical",
    "FF-R06": "carpet_light",
    "FF-R07": "carpet_light",
-   "GF-R01": "tile_light_porcelain",
-   "GF-R02": "oak_natural",
-   "GF-R03": "oak_natural",
-   "GF-R04": "oak_natural",
-   "GF-R05": "tile_light_porcelain",
-   "GF-R06": "oak_natural",
+   "GF-R01": "tile_dark_porcelain",
+   "GF-R02": "oak_herringbone",
+   "GF-R03": "oak_herringbone",
+   "GF-R04": "oak_herringbone",
+   "GF-R05": "tile_dark_porcelain",
+   "GF-R06": "oak_herringbone",
    "LF-R01": "carpet_light",
    "LF-R02": "carpet_light",
-   "LF-R03": "oak_natural",
-   "LF-R04": "tile_light_porcelain"
+   "LF-R03": "oak_herringbone",
+   "LF-R04": "tile_dark_porcelain"
   },
   "format": "dsg-visual/2",
   "furniture": {
    "acknowledged": [],
-   "assets": {},
+   "assets": {
+    "armchair": {
+     "category": "living",
+     "dims": [
+      850,
+      850,
+      800
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "armchair",
+     "label": "Armchair",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "fabric_light_grey",
+       "shape": "box",
+       "size": [
+        850,
+        850,
+        420
+       ]
+      },
+      {
+       "at": [
+        0,
+        310,
+        420
+       ],
+       "material": "fabric_light_grey",
+       "shape": "box",
+       "size": [
+        850,
+        230,
+        380
+       ]
+      },
+      {
+       "at": [
+        -370,
+        0,
+        420
+       ],
+       "material": "fabric_light_grey",
+       "shape": "box",
+       "size": [
+        110,
+        850,
+        200
+       ]
+      },
+      {
+       "at": [
+        370,
+        0,
+        420
+       ],
+       "material": "fabric_light_grey",
+       "shape": "box",
+       "size": [
+        110,
+        850,
+        200
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "artwork_large": {
+     "category": "decor",
+     "dims": [
+      1200,
+      40,
+      850
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "artwork_large",
+     "label": "Framed artwork 1200 x 850 (abstract)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        1200,
+        36,
+        850
+       ]
+      },
+      {
+       "at": [
+        0,
+        -6,
+        30
+       ],
+       "material": "art_canvas_cream",
+       "shape": "box",
+       "size": [
+        1140,
+        26,
+        790
+       ]
+      },
+      {
+       "at": [
+        -190,
+        -20,
+        150
+       ],
+       "material": "art_ochre",
+       "shape": "box",
+       "size": [
+        520,
+        2,
+        520
+       ]
+      },
+      {
+       "at": [
+        250,
+        -21,
+        400
+       ],
+       "material": "art_slate",
+       "shape": "box",
+       "size": [
+        360,
+        2,
+        300
+       ]
+      },
+      {
+       "at": [
+        150,
+        -22,
+        170
+       ],
+       "material": "art_terracotta",
+       "shape": "box",
+       "size": [
+        280,
+        2,
+        170
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "basin_compact": {
+     "category": "bathroom",
+     "dims": [
+      500,
+      390,
+      1000
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "basin_compact",
+     "label": "Compact basin on a floating vanity",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        250
+       ],
+       "material": "timber_oak_furniture",
+       "radius": 8,
+       "shape": "rounded_box",
+       "size": [
+        480,
+        360,
+        470
+       ]
+      },
+      {
+       "at": [
+        0,
+        -10,
+        720
+       ],
+       "material": "ceramic_white",
+       "radius": 25,
+       "shape": "rounded_box",
+       "size": [
+        500,
+        390,
+        130
+       ]
+      },
+      {
+       "at": [
+        0,
+        130,
+        850
+       ],
+       "material": "metal_chrome",
+       "shape": "cylinder",
+       "size": [
+        28,
+        28,
+        150
+       ]
+      },
+      {
+       "at": [
+        0,
+        75,
+        975
+       ],
+       "axis": "y",
+       "material": "metal_chrome",
+       "shape": "cylinder",
+       "size": [
+        24,
+        110,
+        24
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "bath": {
+     "category": "bathroom",
+     "dims": [
+      1700,
+      750,
+      560
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "bath",
+     "label": "Bath",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "ceramic_white",
+       "shape": "box",
+       "size": [
+        1700,
+        750,
+        560
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "bed_double": {
+     "category": "bedroom",
+     "dims": [
+      1500,
+      2050,
+      1000
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "bed_double",
+     "label": "Double bed",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "fabric_oatmeal",
+       "shape": "box",
+       "size": [
+        1500,
+        2050,
+        300
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        300
+       ],
+       "material": "linen_white",
+       "shape": "box",
+       "size": [
+        1450,
+        1950,
+        230
+       ]
+      },
+      {
+       "at": [
+        0,
+        990,
+        0
+       ],
+       "material": "fabric_oatmeal",
+       "shape": "box",
+       "size": [
+        1500,
+        70,
+        1000
+       ]
+      },
+      {
+       "at": [
+        -350,
+        800,
+        530
+       ],
+       "material": "linen_white",
+       "shape": "box",
+       "size": [
+        600,
+        350,
+        120
+       ]
+      },
+      {
+       "at": [
+        350,
+        800,
+        530
+       ],
+       "material": "linen_white",
+       "shape": "box",
+       "size": [
+        600,
+        350,
+        120
+       ]
+      },
+      {
+       "at": [
+        0,
+        -300,
+        530
+       ],
+       "material": "fabric_light_grey",
+       "shape": "box",
+       "size": [
+        1480,
+        1300,
+        30
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "bed_double_upholstered": {
+     "category": "bedroom",
+     "dims": [
+      1560,
+      2050,
+      1050
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "bed_double_upholstered",
+     "label": "Double bed, upholstered headboard, layered bedding",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        990,
+        0
+       ],
+       "material": "fabric_oatmeal",
+       "radius": 45,
+       "shape": "rounded_box",
+       "size": [
+        1620,
+        120,
+        1050
+       ]
+      },
+      {
+       "at": [
+        -480,
+        925,
+        330
+       ],
+       "material": "fabric_light_grey",
+       "radius": 18,
+       "shape": "rounded_box",
+       "size": [
+        300,
+        40,
+        640
+       ]
+      },
+      {
+       "at": [
+        0,
+        925,
+        330
+       ],
+       "material": "fabric_light_grey",
+       "radius": 18,
+       "shape": "rounded_box",
+       "size": [
+        300,
+        40,
+        640
+       ]
+      },
+      {
+       "at": [
+        480,
+        925,
+        330
+       ],
+       "material": "fabric_light_grey",
+       "radius": 18,
+       "shape": "rounded_box",
+       "size": [
+        300,
+        40,
+        640
+       ]
+      },
+      {
+       "at": [
+        0,
+        -25,
+        70
+       ],
+       "material": "fabric_oatmeal",
+       "radius": 40,
+       "shape": "rounded_box",
+       "size": [
+        1540,
+        1980,
+        230
+       ]
+      },
+      {
+       "at": [
+        -700,
+        -905,
+        0
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        60,
+        60,
+        70
+       ]
+      },
+      {
+       "at": [
+        700,
+        -905,
+        0
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        60,
+        60,
+        70
+       ]
+      },
+      {
+       "at": [
+        0,
+        -30,
+        300
+       ],
+       "material": "linen_white",
+       "radius": 55,
+       "shape": "rounded_box",
+       "size": [
+        1480,
+        1920,
+        200
+       ]
+      },
+      {
+       "at": [
+        0,
+        -260,
+        480
+       ],
+       "material": "linen_white",
+       "radius": 34.0,
+       "shape": "rounded_box",
+       "size": [
+        1520,
+        1500,
+        70
+       ]
+      },
+      {
+       "at": [
+        0,
+        -790,
+        420
+       ],
+       "material": "linen_white",
+       "radius": 50,
+       "shape": "rounded_box",
+       "size": [
+        1560,
+        260,
+        120
+       ]
+      },
+      {
+       "at": [
+        0,
+        -560,
+        545
+       ],
+       "material": "wool_throw_oat",
+       "radius": 14,
+       "shape": "rounded_box",
+       "size": [
+        1500,
+        420,
+        36
+       ]
+      },
+      {
+       "at": [
+        -380,
+        760,
+        500
+       ],
+       "material": "linen_white",
+       "radius": 70,
+       "shape": "rounded_box",
+       "size": [
+        640,
+        170,
+        400
+       ]
+      },
+      {
+       "at": [
+        380,
+        760,
+        500
+       ],
+       "material": "linen_white",
+       "radius": 70,
+       "shape": "rounded_box",
+       "size": [
+        640,
+        170,
+        400
+       ]
+      },
+      {
+       "at": [
+        -380,
+        640,
+        590
+       ],
+       "material": "linen_natural",
+       "radius": 65,
+       "shape": "rounded_box",
+       "size": [
+        560,
+        150,
+        360
+       ]
+      },
+      {
+       "at": [
+        380,
+        640,
+        590
+       ],
+       "material": "linen_natural",
+       "radius": 65,
+       "shape": "rounded_box",
+       "size": [
+        560,
+        150,
+        360
+       ]
+      },
+      {
+       "at": [
+        -170,
+        560,
+        640
+       ],
+       "material": "fabric_cushion_sage",
+       "radius": 50,
+       "shape": "rounded_box",
+       "size": [
+        400,
+        110,
+        300
+       ]
+      },
+      {
+       "at": [
+        170,
+        560,
+        640
+       ],
+       "material": "fabric_oatmeal",
+       "radius": 50,
+       "shape": "rounded_box",
+       "size": [
+        400,
+        110,
+        300
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "bed_single": {
+     "category": "bedroom",
+     "dims": [
+      950,
+      2050,
+      900
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "bed_single",
+     "label": "Single bed",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "fabric_oatmeal",
+       "shape": "box",
+       "size": [
+        950,
+        2050,
+        300
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        300
+       ],
+       "material": "linen_white",
+       "shape": "box",
+       "size": [
+        900,
+        1950,
+        220
+       ]
+      },
+      {
+       "at": [
+        0,
+        990,
+        0
+       ],
+       "material": "fabric_oatmeal",
+       "shape": "box",
+       "size": [
+        950,
+        70,
+        900
+       ]
+      },
+      {
+       "at": [
+        0,
+        800,
+        520
+       ],
+       "material": "linen_white",
+       "shape": "box",
+       "size": [
+        600,
+        330,
+        110
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "bedside_table": {
+     "category": "bedroom",
+     "dims": [
+      450,
+      400,
+      550
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "bedside_table",
+     "label": "Bedside table",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        450,
+        400,
+        550
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "cabinet_low": {
+     "category": "storage",
+     "dims": [
+      800,
+      400,
+      800
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "cabinet_low",
+     "label": "Low cabinet",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        800,
+        400,
+        800
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "ceiling_light": {
+     "category": "lighting",
+     "dims": [
+      350,
+      350,
+      80
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "ceiling_light",
+     "label": "Ceiling light",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": "ceiling",
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        2270
+       ],
+       "material": "lamp_shade_warm",
+       "shape": "cylinder",
+       "size": [
+        340,
+        340,
+        60
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "chest_drawers": {
+     "category": "storage",
+     "dims": [
+      900,
+      450,
+      850
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "chest_drawers",
+     "label": "Chest of drawers",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        900,
+        450,
+        850
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "coffee_table": {
+     "category": "living",
+     "dims": [
+      1100,
+      600,
+      400
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "coffee_table",
+     "label": "Coffee table",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        360
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        1100,
+        600,
+        40
+       ]
+      },
+      {
+       "at": [
+        -500,
+        -250,
+        0
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        50,
+        50,
+        360
+       ]
+      },
+      {
+       "at": [
+        500,
+        -250,
+        0
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        50,
+        50,
+        360
+       ]
+      },
+      {
+       "at": [
+        -500,
+        250,
+        0
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        50,
+        50,
+        360
+       ]
+      },
+      {
+       "at": [
+        500,
+        250,
+        0
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        50,
+        50,
+        360
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "cooker_hood": {
+     "category": "kitchen",
+     "dims": [
+      600,
+      500,
+      2350
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "cooker_hood",
+     "label": "Chimney cooker hood",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        1560
+       ],
+       "material": "appliance_stainless",
+       "shape": "box",
+       "size": [
+        598,
+        500,
+        55
+       ]
+      },
+      {
+       "at": [
+        0,
+        125,
+        1615
+       ],
+       "material": "appliance_stainless",
+       "shape": "box",
+       "size": [
+        260,
+        250,
+        735
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "curtain_pair": {
+     "category": "decor",
+     "dims": [
+      2400,
+      140,
+      2300
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "curtain_pair",
+     "label": "Curtain pair on a slim pole",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        2262
+       ],
+       "axis": "x",
+       "material": "metal_black",
+       "shape": "cylinder",
+       "size": [
+        2500,
+        26,
+        26
+       ]
+      },
+      {
+       "at": [
+        -975,
+        0,
+        15
+       ],
+       "folds": 7,
+       "material": "linen_curtain",
+       "shape": "pleated",
+       "size": [
+        450,
+        120,
+        2240
+       ]
+      },
+      {
+       "at": [
+        975,
+        0,
+        15
+       ],
+       "folds": 7,
+       "material": "linen_curtain",
+       "shape": "pleated",
+       "size": [
+        450,
+        120,
+        2240
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "cushions_sofa_3": {
+     "category": "decor",
+     "dims": [
+      2140,
+      920,
+      940
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "cushions_sofa_3",
+     "label": "Scatter cushions + throw (3-seat)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        -770,
+        60,
+        545
+       ],
+       "material": "fabric_cushion_rust",
+       "radius": 70,
+       "shape": "rounded_box",
+       "size": [
+        450,
+        150,
+        450
+       ]
+      },
+      {
+       "at": [
+        -380,
+        60,
+        545
+       ],
+       "material": "linen_natural",
+       "radius": 70,
+       "shape": "rounded_box",
+       "size": [
+        420,
+        150,
+        420
+       ]
+      },
+      {
+       "at": [
+        760,
+        60,
+        545
+       ],
+       "material": "fabric_cushion_sage",
+       "radius": 70,
+       "shape": "rounded_box",
+       "size": [
+        450,
+        150,
+        450
+       ]
+      },
+      {
+       "at": [
+        985.0,
+        -40,
+        628
+       ],
+       "material": "wool_throw_oat",
+       "radius": 12,
+       "shape": "rounded_box",
+       "size": [
+        200,
+        560,
+        26
+       ]
+      },
+      {
+       "at": [
+        1088.0,
+        -40,
+        330
+       ],
+       "material": "wool_throw_oat",
+       "radius": 12,
+       "shape": "rounded_box",
+       "size": [
+        26,
+        560,
+        318
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "cushions_sofa_3_plain": {
+     "category": "decor",
+     "dims": [
+      2140,
+      920,
+      940
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "cushions_sofa_3_plain",
+     "label": "Scatter cushions (3-seat, no throw)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        -770,
+        60,
+        545
+       ],
+       "material": "linen_natural",
+       "radius": 70,
+       "shape": "rounded_box",
+       "size": [
+        450,
+        150,
+        450
+       ]
+      },
+      {
+       "at": [
+        770,
+        60,
+        545
+       ],
+       "material": "fabric_cushion_sage",
+       "radius": 70,
+       "shape": "rounded_box",
+       "size": [
+        450,
+        150,
+        450
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "decor_books": {
+     "category": "decor",
+     "dims": [
+      280,
+      220,
+      90
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "decor_books",
+     "label": "Book stack",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "art_slate",
+       "radius": 3,
+       "shape": "rounded_box",
+       "size": [
+        280,
+        220,
+        34
+       ]
+      },
+      {
+       "at": [
+        10,
+        0,
+        34
+       ],
+       "material": "book_spines",
+       "radius": 3,
+       "shape": "rounded_box",
+       "size": [
+        250,
+        190,
+        28
+       ]
+      },
+      {
+       "at": [
+        -5,
+        0,
+        62
+       ],
+       "material": "art_canvas_cream",
+       "radius": 3,
+       "shape": "rounded_box",
+       "size": [
+        230,
+        180,
+        26
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "decor_coffee_table": {
+     "category": "decor",
+     "dims": [
+      600,
+      360,
+      160
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "decor_coffee_table",
+     "label": "Coffee-table styling (books, bowl)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        -130,
+        20,
+        0
+       ],
+       "material": "book_spines",
+       "radius": 3,
+       "shape": "rounded_box",
+       "size": [
+        300,
+        230,
+        32
+       ]
+      },
+      {
+       "at": [
+        -140,
+        25,
+        32
+       ],
+       "material": "art_canvas_cream",
+       "radius": 3,
+       "shape": "rounded_box",
+       "size": [
+        260,
+        200,
+        26
+       ]
+      },
+      {
+       "at": [
+        170,
+        -20,
+        0
+       ],
+       "material": "ceramic_glaze_cream",
+       "shape": "cylinder",
+       "size": [
+        240,
+        240,
+        75
+       ],
+       "taper": 1.5
+      }
+     ],
+     "under_stair": null
+    },
+    "dining_chair": {
+     "category": "dining",
+     "dims": [
+      450,
+      500,
+      850
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "dining_chair",
+     "label": "Dining chair",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        430
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        450,
+        450,
+        40
+       ]
+      },
+      {
+       "at": [
+        0,
+        210,
+        470
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        450,
+        30,
+        380
+       ]
+      },
+      {
+       "at": [
+        -190,
+        -190,
+        0
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        35,
+        35,
+        430
+       ]
+      },
+      {
+       "at": [
+        190,
+        -190,
+        0
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        35,
+        35,
+        430
+       ]
+      },
+      {
+       "at": [
+        -190,
+        190,
+        0
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        35,
+        35,
+        430
+       ]
+      },
+      {
+       "at": [
+        190,
+        190,
+        0
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        35,
+        35,
+        430
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "dining_table": {
+     "category": "dining",
+     "dims": [
+      1800,
+      900,
+      750
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "dining_table",
+     "label": "Dining table (6)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        710
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        1800,
+        900,
+        40
+       ]
+      },
+      {
+       "at": [
+        -820,
+        -380,
+        0
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        60,
+        60,
+        710
+       ]
+      },
+      {
+       "at": [
+        820,
+        -380,
+        0
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        60,
+        60,
+        710
+       ]
+      },
+      {
+       "at": [
+        -820,
+        380,
+        0
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        60,
+        60,
+        710
+       ]
+      },
+      {
+       "at": [
+        820,
+        380,
+        0
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        60,
+        60,
+        710
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "floor_lamp": {
+     "category": "lighting",
+     "dims": [
+      400,
+      400,
+      1560
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "floor_lamp",
+     "label": "Floor lamp (linen drum shade)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "metal_black",
+       "shape": "cylinder",
+       "size": [
+        320,
+        320,
+        22
+       ],
+       "taper": 0.9
+      },
+      {
+       "at": [
+        0,
+        0,
+        22
+       ],
+       "material": "metal_brass",
+       "shape": "cylinder",
+       "size": [
+        22,
+        22,
+        1250
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        1265
+       ],
+       "material": "lamp_shade_warm",
+       "shape": "cylinder",
+       "size": [
+        400,
+        400,
+        290
+       ],
+       "taper": 0.86
+      }
+     ],
+     "under_stair": null
+    },
+    "foliage_fallback": {
+     "category": "decor",
+     "dims": [
+      700,
+      600,
+      650
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "foliage_fallback",
+     "label": "Foliage (fallback for a plant model)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        60
+       ],
+       "material": "foliage_green",
+       "radius": 200,
+       "shape": "rounded_box",
+       "size": [
+        640,
+        540,
+        560
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "fridge_freezer_american": {
+     "category": "kitchen",
+     "dims": [
+      913,
+      726,
+      1808
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "fridge_freezer_american",
+     "label": "American fridge freezer (4-door, dispenser) - procedural stand-in for a specific appliance model",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        20,
+        40
+       ],
+       "material": "appliance_stainless",
+       "radius": 12,
+       "shape": "rounded_box",
+       "size": [
+        913,
+        686,
+        1768
+       ]
+      },
+      {
+       "at": [
+        0,
+        -10,
+        0
+       ],
+       "material": "appliance_dark",
+       "shape": "box",
+       "size": [
+        880,
+        600,
+        40
+       ]
+      },
+      {
+       "at": [
+        -229,
+        -334,
+        900
+       ],
+       "material": "appliance_stainless",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        451,
+        22,
+        900
+       ]
+      },
+      {
+       "at": [
+        -229,
+        -334,
+        48
+       ],
+       "material": "appliance_stainless",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        451,
+        22,
+        838
+       ]
+      },
+      {
+       "at": [
+        -24,
+        -357,
+        1060
+       ],
+       "material": "metal_brushed",
+       "radius": 8,
+       "shape": "rounded_box",
+       "size": [
+        20,
+        26,
+        620
+       ]
+      },
+      {
+       "at": [
+        -24,
+        -357,
+        300
+       ],
+       "material": "metal_brushed",
+       "radius": 8,
+       "shape": "rounded_box",
+       "size": [
+        20,
+        26,
+        460
+       ]
+      },
+      {
+       "at": [
+        229,
+        -334,
+        900
+       ],
+       "material": "appliance_stainless",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        451,
+        22,
+        900
+       ]
+      },
+      {
+       "at": [
+        229,
+        -334,
+        48
+       ],
+       "material": "appliance_stainless",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        451,
+        22,
+        838
+       ]
+      },
+      {
+       "at": [
+        24,
+        -357,
+        1060
+       ],
+       "material": "metal_brushed",
+       "radius": 8,
+       "shape": "rounded_box",
+       "size": [
+        20,
+        26,
+        620
+       ]
+      },
+      {
+       "at": [
+        24,
+        -357,
+        300
+       ],
+       "material": "metal_brushed",
+       "radius": 8,
+       "shape": "rounded_box",
+       "size": [
+        20,
+        26,
+        460
+       ]
+      },
+      {
+       "at": [
+        -250,
+        -346,
+        1180
+       ],
+       "material": "glass_oven_black",
+       "shape": "box",
+       "size": [
+        230,
+        4,
+        360
+       ]
+      },
+      {
+       "at": [
+        -250,
+        -350,
+        1250
+       ],
+       "material": "metal_chrome",
+       "shape": "box",
+       "size": [
+        80,
+        6,
+        40
+       ]
+      },
+      {
+       "at": [
+        -250,
+        -347,
+        1470
+       ],
+       "material": "screen_black",
+       "shape": "box",
+       "size": [
+        150,
+        3,
+        50
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "kitchen_appliance_space": {
+     "category": "kitchen",
+     "dims": [
+      600,
+      620,
+      1
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "kitchen_appliance_space",
+     "label": "Appliance space (freestanding appliance, no cabinet)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "appliance_dark",
+       "shape": "box",
+       "size": [
+        600,
+        620,
+        1
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "kitchen_base_cabinet": {
+     "category": "kitchen",
+     "dims": [
+      600,
+      620,
+      870
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "kitchen_base_cabinet",
+     "label": "Base cabinet (single door)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        45,
+        0
+       ],
+       "material": "appliance_dark",
+       "shape": "box",
+       "size": [
+        600,
+        530,
+        150
+       ]
+      },
+      {
+       "at": [
+        0,
+        20,
+        150
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        600,
+        580,
+        720
+       ]
+      },
+      {
+       "at": [
+        0,
+        -280,
+        153
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        596,
+        20,
+        714
+       ]
+      },
+      {
+       "at": [
+        0,
+        -298,
+        800
+       ],
+       "material": "metal_brushed",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        160,
+        16,
+        14
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "kitchen_corner_base": {
+     "category": "kitchen",
+     "dims": [
+      1000,
+      620,
+      870
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "kitchen_corner_base",
+     "label": "Blind corner base cabinet",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        45,
+        0
+       ],
+       "material": "appliance_dark",
+       "shape": "box",
+       "size": [
+        1000,
+        530,
+        150
+       ]
+      },
+      {
+       "at": [
+        0,
+        20,
+        150
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        1000,
+        580,
+        720
+       ]
+      },
+      {
+       "at": [
+        0,
+        -280,
+        153
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        996,
+        20,
+        714
+       ]
+      },
+      {
+       "at": [
+        0,
+        -298,
+        800
+       ],
+       "material": "metal_brushed",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        160,
+        16,
+        14
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "kitchen_dishwasher_integrated": {
+     "category": "kitchen",
+     "dims": [
+      600,
+      620,
+      870
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "kitchen_dishwasher_integrated",
+     "label": "Integrated dishwasher (cabinet door front)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        45,
+        0
+       ],
+       "material": "appliance_dark",
+       "shape": "box",
+       "size": [
+        600,
+        530,
+        150
+       ]
+      },
+      {
+       "at": [
+        0,
+        20,
+        150
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        600,
+        580,
+        720
+       ]
+      },
+      {
+       "at": [
+        0,
+        -280,
+        153
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        596,
+        20,
+        714
+       ]
+      },
+      {
+       "at": [
+        0,
+        -298,
+        800
+       ],
+       "material": "metal_brushed",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        160,
+        16,
+        14
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "kitchen_drawer_cabinet": {
+     "category": "kitchen",
+     "dims": [
+      600,
+      620,
+      870
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "kitchen_drawer_cabinet",
+     "label": "Base cabinet (three drawers)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        45,
+        0
+       ],
+       "material": "appliance_dark",
+       "shape": "box",
+       "size": [
+        600,
+        530,
+        150
+       ]
+      },
+      {
+       "at": [
+        0,
+        20,
+        150
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        600,
+        580,
+        720
+       ]
+      },
+      {
+       "at": [
+        0,
+        -280,
+        712
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        596,
+        20,
+        155
+       ]
+      },
+      {
+       "at": [
+        0,
+        -280,
+        433
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        596,
+        20,
+        275
+       ]
+      },
+      {
+       "at": [
+        0,
+        -280,
+        153
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        596,
+        20,
+        276
+       ]
+      },
+      {
+       "at": [
+        0,
+        -298,
+        800
+       ],
+       "material": "metal_brushed",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        160,
+        16,
+        14
+       ]
+      },
+      {
+       "at": [
+        0,
+        -298,
+        590
+       ],
+       "material": "metal_brushed",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        160,
+        16,
+        14
+       ]
+      },
+      {
+       "at": [
+        0,
+        -298,
+        310
+       ],
+       "material": "metal_brushed",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        160,
+        16,
+        14
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "kitchen_end_panel": {
+     "category": "kitchen",
+     "dims": [
+      20,
+      620,
+      910
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "kitchen_end_panel",
+     "label": "End panel (full worktop height)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        20,
+        620,
+        910
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "kitchen_hob_cabinet": {
+     "category": "kitchen",
+     "dims": [
+      600,
+      620,
+      870
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "kitchen_hob_cabinet",
+     "label": "Hob base cabinet (two deep pan drawers)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        45,
+        0
+       ],
+       "material": "appliance_dark",
+       "shape": "box",
+       "size": [
+        600,
+        530,
+        150
+       ]
+      },
+      {
+       "at": [
+        0,
+        20,
+        150
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        600,
+        580,
+        720
+       ]
+      },
+      {
+       "at": [
+        0,
+        -280,
+        528
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        596,
+        20,
+        339
+       ]
+      },
+      {
+       "at": [
+        0,
+        -280,
+        153
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        596,
+        20,
+        371
+       ]
+      },
+      {
+       "at": [
+        0,
+        -298,
+        800
+       ],
+       "material": "metal_brushed",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        160,
+        16,
+        14
+       ]
+      },
+      {
+       "at": [
+        0,
+        -298,
+        470
+       ],
+       "material": "metal_brushed",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        160,
+        16,
+        14
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "kitchen_hob_induction": {
+     "category": "kitchen",
+     "dims": [
+      600,
+      520,
+      920
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "kitchen_hob_induction",
+     "label": "Induction hob",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        910
+       ],
+       "material": "glass_oven_black",
+       "shape": "box",
+       "size": [
+        590,
+        520,
+        6
+       ]
+      },
+      {
+       "at": [
+        -150,
+        -110,
+        915
+       ],
+       "material": "metal_dark_grey",
+       "shape": "cylinder",
+       "size": [
+        190,
+        190,
+        2
+       ]
+      },
+      {
+       "at": [
+        150,
+        -110,
+        915
+       ],
+       "material": "metal_dark_grey",
+       "shape": "cylinder",
+       "size": [
+        160,
+        160,
+        2
+       ]
+      },
+      {
+       "at": [
+        -150,
+        120,
+        915
+       ],
+       "material": "metal_dark_grey",
+       "shape": "cylinder",
+       "size": [
+        160,
+        160,
+        2
+       ]
+      },
+      {
+       "at": [
+        150,
+        120,
+        915
+       ],
+       "material": "metal_dark_grey",
+       "shape": "cylinder",
+       "size": [
+        190,
+        190,
+        2
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "kitchen_led_strip": {
+     "category": "kitchen",
+     "dims": [
+      600,
+      620,
+      1450
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "kitchen_led_strip",
+     "label": "LED strip under a wall cabinet (warm white, subtle)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        -5,
+        1440
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        600,
+        18,
+        8
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "kitchen_oven_tower": {
+     "category": "kitchen",
+     "dims": [
+      620,
+      620,
+      2170
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "kitchen_oven_tower",
+     "label": "Tall housing, two built-in ovens",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        45,
+        0
+       ],
+       "material": "appliance_dark",
+       "shape": "box",
+       "size": [
+        620,
+        530,
+        150
+       ]
+      },
+      {
+       "at": [
+        0,
+        20,
+        150
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        620,
+        580,
+        2020
+       ]
+      },
+      {
+       "at": [
+        0,
+        -280,
+        1640
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        616,
+        20,
+        528
+       ]
+      },
+      {
+       "at": [
+        0,
+        -280,
+        153
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        616,
+        20,
+        470
+       ]
+      },
+      {
+       "at": [
+        0,
+        -280,
+        628
+       ],
+       "material": "appliance_stainless",
+       "shape": "box",
+       "size": [
+        596,
+        16,
+        500
+       ]
+      },
+      {
+       "at": [
+        0,
+        -289,
+        683
+       ],
+       "material": "glass_oven_black",
+       "shape": "box",
+       "size": [
+        520,
+        4,
+        330
+       ]
+      },
+      {
+       "at": [
+        0,
+        -280,
+        1134
+       ],
+       "material": "appliance_stainless",
+       "shape": "box",
+       "size": [
+        596,
+        16,
+        500
+       ]
+      },
+      {
+       "at": [
+        0,
+        -289,
+        1189
+       ],
+       "material": "glass_oven_black",
+       "shape": "box",
+       "size": [
+        520,
+        4,
+        330
+       ]
+      },
+      {
+       "at": [
+        0,
+        -302,
+        1050
+       ],
+       "material": "metal_brushed",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        460,
+        18,
+        16
+       ]
+      },
+      {
+       "at": [
+        0,
+        -302,
+        1556
+       ],
+       "material": "metal_brushed",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        460,
+        18,
+        16
+       ]
+      },
+      {
+       "at": [
+        0,
+        -298,
+        1700
+       ],
+       "material": "metal_brushed",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        160,
+        16,
+        14
+       ]
+      },
+      {
+       "at": [
+        0,
+        -298,
+        560
+       ],
+       "material": "metal_brushed",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        160,
+        16,
+        14
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "kitchen_sink_cabinet": {
+     "category": "kitchen",
+     "dims": [
+      800,
+      620,
+      870
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "kitchen_sink_cabinet",
+     "label": "Sink base cabinet (pair of doors)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        45,
+        0
+       ],
+       "material": "appliance_dark",
+       "shape": "box",
+       "size": [
+        800,
+        530,
+        150
+       ]
+      },
+      {
+       "at": [
+        0,
+        20,
+        150
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        800,
+        580,
+        720
+       ]
+      },
+      {
+       "at": [
+        -200,
+        -280,
+        153
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        396,
+        20,
+        714
+       ]
+      },
+      {
+       "at": [
+        200,
+        -280,
+        153
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        396,
+        20,
+        714
+       ]
+      },
+      {
+       "at": [
+        -30,
+        -298,
+        640
+       ],
+       "material": "metal_brushed",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        16,
+        16,
+        120
+       ]
+      },
+      {
+       "at": [
+        30,
+        -298,
+        640
+       ],
+       "material": "metal_brushed",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        16,
+        16,
+        120
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "kitchen_sink_inset": {
+     "category": "kitchen",
+     "dims": [
+      800,
+      520,
+      1240
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "kitchen_sink_inset",
+     "label": "Inset sink + gooseneck tap",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        909
+       ],
+       "material": "metal_brushed",
+       "shape": "box",
+       "size": [
+        780,
+        480,
+        3
+       ]
+      },
+      {
+       "at": [
+        -80,
+        -10,
+        911
+       ],
+       "material": "metal_dark_grey",
+       "shape": "box",
+       "size": [
+        450,
+        380,
+        2
+       ]
+      },
+      {
+       "at": [
+        0,
+        210,
+        910
+       ],
+       "material": "metal_chrome",
+       "shape": "cylinder",
+       "size": [
+        36,
+        36,
+        330
+       ]
+      },
+      {
+       "at": [
+        0,
+        140,
+        1220
+       ],
+       "axis": "y",
+       "material": "metal_chrome",
+       "shape": "cylinder",
+       "size": [
+        30,
+        160,
+        30
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "kitchen_splashback_glass": {
+     "category": "kitchen",
+     "dims": [
+      600,
+      620,
+      1450
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "kitchen_splashback_glass",
+     "label": "Glass splashback behind the hob",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        302,
+        910
+       ],
+       "material": "glass_splashback",
+       "shape": "box",
+       "size": [
+        600,
+        8,
+        540
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "kitchen_upstand": {
+     "category": "kitchen",
+     "dims": [
+      600,
+      620,
+      1010
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "kitchen_upstand",
+     "label": "Worktop upstand (100 mm)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        300,
+        910
+       ],
+       "material": "worktop_quartz_white",
+       "shape": "box",
+       "size": [
+        600,
+        20,
+        100
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "kitchen_wall_cabinet": {
+     "category": "kitchen",
+     "dims": [
+      600,
+      620,
+      2170
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "kitchen_wall_cabinet",
+     "label": "Wall cabinet (720 high)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        145,
+        1450
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        600,
+        330,
+        720
+       ]
+      },
+      {
+       "at": [
+        0,
+        -30,
+        1452
+       ],
+       "material": "cabinet_sage_matt",
+       "shape": "box",
+       "size": [
+        596,
+        20,
+        716
+       ]
+      },
+      {
+       "at": [
+        0,
+        -46,
+        1480
+       ],
+       "material": "metal_brushed",
+       "radius": 5,
+       "shape": "rounded_box",
+       "size": [
+        140,
+        14,
+        14
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "kitchen_worktop": {
+     "category": "kitchen",
+     "dims": [
+      600,
+      620,
+      910
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "kitchen_worktop",
+     "label": "Worktop (one continuous piece per run segment)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        870
+       ],
+       "material": "worktop_quartz_white",
+       "shape": "box",
+       "size": [
+        600,
+        620,
+        40
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "media_unit_low": {
+     "category": "living",
+     "dims": [
+      1800,
+      420,
+      450
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "media_unit_low",
+     "label": "Low media unit (oak, 3 drawers)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        30,
+        0
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        1720,
+        340,
+        70
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        70
+       ],
+       "material": "timber_oak_furniture",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        1800,
+        420,
+        380
+       ]
+      },
+      {
+       "at": [
+        -597,
+        -212,
+        85
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        586,
+        6,
+        350
+       ]
+      },
+      {
+       "at": [
+        0,
+        -212,
+        85
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        586,
+        6,
+        350
+       ]
+      },
+      {
+       "at": [
+        597,
+        -212,
+        85
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        586,
+        6,
+        350
+       ]
+      },
+      {
+       "at": [
+        -597,
+        -220,
+        400
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        180,
+        10,
+        12
+       ]
+      },
+      {
+       "at": [
+        0,
+        -220,
+        400
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        180,
+        10,
+        12
+       ]
+      },
+      {
+       "at": [
+        597,
+        -220,
+        400
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        180,
+        10,
+        12
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "pendant_bedside": {
+     "category": "lighting",
+     "dims": [
+      220,
+      220,
+      1000
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "pendant_bedside",
+     "label": "Bedside pendant",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": "ceiling",
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        320
+       ],
+       "material": "metal_black",
+       "shape": "cylinder",
+       "size": [
+        10,
+        10,
+        680
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        120
+       ],
+       "material": "lamp_shade_warm",
+       "shape": "cylinder",
+       "size": [
+        220,
+        220,
+        200
+       ],
+       "taper": 0.45
+      },
+      {
+       "at": [
+        0,
+        0,
+        100
+       ],
+       "material": "led_strip_warm",
+       "shape": "cylinder",
+       "size": [
+        190,
+        190,
+        30
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "pendant_light": {
+     "category": "lighting",
+     "dims": [
+      400,
+      400,
+      600
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "pendant_light",
+     "label": "Pendant light",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": "ceiling",
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        1900
+       ],
+       "material": "metal_black",
+       "shape": "cylinder",
+       "size": [
+        12,
+        12,
+        500
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        1750
+       ],
+       "material": "lamp_shade_warm",
+       "shape": "cylinder",
+       "size": [
+        400,
+        400,
+        150
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "planter_floor": {
+     "category": "decor",
+     "dims": [
+      380,
+      380,
+      320
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "planter_floor",
+     "label": "Floor planter (stone ceramic)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "ceramic_matte_stone",
+       "shape": "cylinder",
+       "size": [
+        320,
+        320,
+        300
+       ],
+       "taper": 1.18
+      },
+      {
+       "at": [
+        0,
+        0,
+        290
+       ],
+       "material": "soil_dark",
+       "shape": "cylinder",
+       "size": [
+        356,
+        356,
+        12
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "pot_plant_small": {
+     "category": "decor",
+     "dims": [
+      180,
+      180,
+      270
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "pot_plant_small",
+     "label": "Small potted plant",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "ceramic_matte_stone",
+       "shape": "cylinder",
+       "size": [
+        160,
+        160,
+        130
+       ],
+       "taper": 1.1
+      },
+      {
+       "at": [
+        0,
+        0,
+        120
+       ],
+       "material": "foliage_green",
+       "radius": 60,
+       "shape": "rounded_box",
+       "size": [
+        170,
+        170,
+        150
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "rug_large": {
+     "category": "decor",
+     "dims": [
+      2400,
+      1700,
+      12
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "rug_large",
+     "label": "Wool rug 2400 x 1700",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "rug_wool_natural",
+       "radius": 5,
+       "shape": "rounded_box",
+       "size": [
+        2400,
+        1700,
+        12
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "shower_enclosure_rect": {
+     "category": "bathroom",
+     "dims": [
+      1100,
+      800,
+      2000
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "shower_enclosure_rect",
+     "label": "Shower enclosure 1100 x 800 (corner)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "ceramic_white",
+       "radius": 4,
+       "shape": "rounded_box",
+       "size": [
+        1100,
+        800,
+        45
+       ]
+      },
+      {
+       "at": [
+        0,
+        -396,
+        45
+       ],
+       "material": "glass_clear",
+       "shape": "box",
+       "size": [
+        1100,
+        8,
+        1950
+       ]
+      },
+      {
+       "at": [
+        546,
+        0,
+        45
+       ],
+       "material": "glass_clear",
+       "shape": "box",
+       "size": [
+        8,
+        800,
+        1950
+       ]
+      },
+      {
+       "at": [
+        540,
+        -390,
+        45
+       ],
+       "material": "metal_chrome",
+       "shape": "box",
+       "size": [
+        22,
+        22,
+        1950
+       ]
+      },
+      {
+       "at": [
+        -400,
+        375,
+        900
+       ],
+       "material": "metal_chrome",
+       "shape": "cylinder",
+       "size": [
+        24,
+        24,
+        1000
+       ]
+      },
+      {
+       "at": [
+        -400,
+        300,
+        1880
+       ],
+       "material": "metal_chrome",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        180,
+        180,
+        14
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        45
+       ],
+       "material": "metal_brushed",
+       "shape": "cylinder",
+       "size": [
+        90,
+        90,
+        2
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "sofa_3_seat_upholstered": {
+     "category": "living",
+     "dims": [
+      2140,
+      920,
+      940
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "sofa_3_seat_upholstered",
+     "label": "3-seat sofa (upholstered)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        -1010.0,
+        -400.0,
+        0
+       ],
+       "material": "metal_black",
+       "shape": "cylinder",
+       "size": [
+        36,
+        36,
+        90
+       ],
+       "taper": 0.8
+      },
+      {
+       "at": [
+        -1010.0,
+        400.0,
+        0
+       ],
+       "material": "metal_black",
+       "shape": "cylinder",
+       "size": [
+        36,
+        36,
+        90
+       ],
+       "taper": 0.8
+      },
+      {
+       "at": [
+        1010.0,
+        -400.0,
+        0
+       ],
+       "material": "metal_black",
+       "shape": "cylinder",
+       "size": [
+        36,
+        36,
+        90
+       ],
+       "taper": 0.8
+      },
+      {
+       "at": [
+        1010.0,
+        400.0,
+        0
+       ],
+       "material": "metal_black",
+       "shape": "cylinder",
+       "size": [
+        36,
+        36,
+        90
+       ],
+       "taper": 0.8
+      },
+      {
+       "at": [
+        0,
+        0,
+        90
+       ],
+       "material": "fabric_sofa_stone",
+       "radius": 40,
+       "shape": "rounded_box",
+       "size": [
+        2140,
+        920,
+        300
+       ]
+      },
+      {
+       "at": [
+        -985.0,
+        0,
+        90
+       ],
+       "material": "fabric_sofa_stone",
+       "radius": 60,
+       "shape": "rounded_box",
+       "size": [
+        170,
+        920,
+        540
+       ]
+      },
+      {
+       "at": [
+        985.0,
+        0,
+        90
+       ],
+       "material": "fabric_sofa_stone",
+       "radius": 60,
+       "shape": "rounded_box",
+       "size": [
+        170,
+        920,
+        540
+       ]
+      },
+      {
+       "at": [
+        0,
+        350.0,
+        90
+       ],
+       "material": "fabric_sofa_stone",
+       "radius": 60,
+       "shape": "rounded_box",
+       "size": [
+        1820,
+        220,
+        650
+       ]
+      },
+      {
+       "at": [
+        -600.0,
+        -70,
+        385
+       ],
+       "material": "fabric_sofa_stone",
+       "radius": 55,
+       "shape": "rounded_box",
+       "size": [
+        592,
+        650,
+        165
+       ]
+      },
+      {
+       "at": [
+        -600.0,
+        130.0,
+        540
+       ],
+       "material": "fabric_sofa_stone",
+       "radius": 85,
+       "shape": "rounded_box",
+       "size": [
+        586,
+        210,
+        400
+       ]
+      },
+      {
+       "at": [
+        0.0,
+        -70,
+        385
+       ],
+       "material": "fabric_sofa_stone",
+       "radius": 55,
+       "shape": "rounded_box",
+       "size": [
+        592,
+        650,
+        165
+       ]
+      },
+      {
+       "at": [
+        0.0,
+        130.0,
+        540
+       ],
+       "material": "fabric_sofa_stone",
+       "radius": 85,
+       "shape": "rounded_box",
+       "size": [
+        586,
+        210,
+        400
+       ]
+      },
+      {
+       "at": [
+        600.0,
+        -70,
+        385
+       ],
+       "material": "fabric_sofa_stone",
+       "radius": 55,
+       "shape": "rounded_box",
+       "size": [
+        592,
+        650,
+        165
+       ]
+      },
+      {
+       "at": [
+        600.0,
+        130.0,
+        540
+       ],
+       "material": "fabric_sofa_stone",
+       "radius": 85,
+       "shape": "rounded_box",
+       "size": [
+        586,
+        210,
+        400
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "table_lamp": {
+     "category": "lighting",
+     "dims": [
+      250,
+      250,
+      450
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "table_lamp",
+     "label": "Table lamp",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "ceramic_white",
+       "shape": "cylinder",
+       "size": [
+        140,
+        140,
+        280
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        280
+       ],
+       "material": "lamp_shade_warm",
+       "shape": "cylinder",
+       "size": [
+        240,
+        240,
+        170
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "toilet": {
+     "category": "bathroom",
+     "dims": [
+      380,
+      650,
+      780
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "toilet",
+     "label": "Toilet",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        60,
+        0
+       ],
+       "material": "ceramic_white",
+       "shape": "box",
+       "size": [
+        360,
+        420,
+        400
+       ]
+      },
+      {
+       "at": [
+        0,
+        270,
+        400
+       ],
+       "material": "ceramic_white",
+       "shape": "box",
+       "size": [
+        380,
+        180,
+        380
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "tv_65": {
+     "category": "living",
+     "dims": [
+      1460,
+      60,
+      850
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "tv_65",
+     "label": "65-inch TV (wall mounted)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        10,
+        0
+       ],
+       "material": "metal_black",
+       "radius": 4,
+       "shape": "rounded_box",
+       "size": [
+        1460,
+        40,
+        845
+       ]
+      },
+      {
+       "at": [
+        0,
+        -11,
+        12
+       ],
+       "material": "screen_glossy",
+       "shape": "box",
+       "size": [
+        1436,
+        4,
+        821
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "utility_appliance": {
+     "category": "storage",
+     "dims": [
+      600,
+      600,
+      850
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "utility_appliance",
+     "label": "Washer / dryer",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "ceramic_white",
+       "shape": "box",
+       "size": [
+        600,
+        600,
+        850
+       ]
+      },
+      {
+       "at": [
+        0,
+        -300,
+        300
+       ],
+       "material": "screen_black",
+       "shape": "cylinder",
+       "size": [
+        360,
+        360,
+        10
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "vanity_basin": {
+     "category": "bathroom",
+     "dims": [
+      800,
+      460,
+      860
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "vanity_basin",
+     "label": "Vanity + basin",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        800,
+        460,
+        820
+       ]
+      },
+      {
+       "at": [
+        0,
+        -20,
+        820
+       ],
+       "material": "ceramic_white",
+       "shape": "box",
+       "size": [
+        600,
+        380,
+        40
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "wall_light_reading": {
+     "category": "lighting",
+     "dims": [
+      110,
+      90,
+      260
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "wall_light_reading",
+     "label": "Wall-mounted reading light",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        35,
+        0
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        50,
+        20,
+        200
+       ]
+      },
+      {
+       "at": [
+        0,
+        -5,
+        110
+       ],
+       "axis": "y",
+       "material": "metal_black",
+       "shape": "cylinder",
+       "size": [
+        40,
+        40,
+        70
+       ]
+      },
+      {
+       "at": [
+        0,
+        -20,
+        40
+       ],
+       "material": "lamp_shade_warm",
+       "shape": "cylinder",
+       "size": [
+        110,
+        110,
+        160
+       ],
+       "taper": 0.55
+      }
+     ],
+     "under_stair": null
+    },
+    "wardrobe": {
+     "category": "storage",
+     "dims": [
+      1000,
+      600,
+      2000
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "wardrobe",
+     "label": "Wardrobe",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        1000,
+        600,
+        2000
+       ]
+      },
+      {
+       "at": [
+        0,
+        -305,
+        950
+       ],
+       "material": "metal_brushed",
+       "shape": "box",
+       "size": [
+        10,
+        10,
+        300
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "washer_dryer_stack": {
+     "category": "utility",
+     "dims": [
+      600,
+      620,
+      1760
+     ],
+     "fitted": null,
+     "fixed": true,
+     "id": "washer_dryer_stack",
+     "label": "Washing machine + tumble dryer (stacked)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        10,
+        0
+       ],
+       "material": "ceramic_white",
+       "radius": 10,
+       "shape": "rounded_box",
+       "size": [
+        596,
+        600,
+        850
+       ]
+      },
+      {
+       "at": [
+        0,
+        10,
+        850
+       ],
+       "material": "metal_brushed",
+       "shape": "box",
+       "size": [
+        596,
+        560,
+        30
+       ]
+      },
+      {
+       "at": [
+        0,
+        10,
+        880
+       ],
+       "material": "ceramic_white",
+       "radius": 10,
+       "shape": "rounded_box",
+       "size": [
+        596,
+        600,
+        850
+       ]
+      },
+      {
+       "at": [
+        0,
+        -305,
+        260
+       ],
+       "axis": "y",
+       "material": "metal_chrome",
+       "shape": "cylinder",
+       "size": [
+        330,
+        18,
+        330
+       ]
+      },
+      {
+       "at": [
+        0,
+        -312,
+        290
+       ],
+       "axis": "y",
+       "material": "glass_oven_black",
+       "shape": "cylinder",
+       "size": [
+        270,
+        8,
+        270
+       ]
+      },
+      {
+       "at": [
+        0,
+        -292,
+        735
+       ],
+       "material": "appliance_dark",
+       "shape": "box",
+       "size": [
+        560,
+        4,
+        95
+       ]
+      },
+      {
+       "at": [
+        0,
+        -305,
+        1140
+       ],
+       "axis": "y",
+       "material": "metal_chrome",
+       "shape": "cylinder",
+       "size": [
+        330,
+        18,
+        330
+       ]
+      },
+      {
+       "at": [
+        0,
+        -312,
+        1170
+       ],
+       "axis": "y",
+       "material": "glass_oven_black",
+       "shape": "cylinder",
+       "size": [
+        270,
+        8,
+        270
+       ]
+      },
+      {
+       "at": [
+        0,
+        -292,
+        1615
+       ],
+       "material": "appliance_dark",
+       "shape": "box",
+       "size": [
+        560,
+        4,
+        95
+       ]
+      }
+     ],
+     "under_stair": null
+    }
+   },
    "clearances": [],
    "collision": "none (furniture is visual only in this version; spawn points are kept clear)",
-   "default_mode": "off",
+   "default_mode": "styled",
    "exclusions": [],
    "groups": [
     "essential",
@@ -6324,10 +10876,2924 @@
     "styled"
    ],
    "issues": [],
-   "items": [],
+   "items": [
+    {
+     "asset": "dining_table",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "ph_painted_wooden_table",
+      "dims_m": [
+       1.8821,
+       0.75,
+       0.8895
+      ],
+      "material_map": {},
+      "role": "dining_table.rectangular.01",
+      "url": "assets/furniture/ph_painted_wooden_table/desktop.glb",
+      "url_mobile": "assets/furniture/ph_painted_wooden_table/mobile.glb"
+     },
+     "group": "essential",
+     "id": "DIN-TABLE",
+     "level": "GF",
+     "position": [
+      3.4,
+      0.0,
+      -8.0
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "dining_chair",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "q_chair_a",
+      "dims_m": [
+       0.4557,
+       1.0575,
+       0.4938
+      ],
+      "material_map": {
+       "Wood": "timber_oak_furniture"
+      },
+      "role": "dining_chair.01",
+      "url": "assets/furniture/q_chair_a/desktop.glb",
+      "url_mobile": "assets/furniture/q_chair_a/mobile.glb"
+     },
+     "group": "essential",
+     "id": "DIN-CHAIR-L1",
+     "level": "GF",
+     "position": [
+      2.64,
+      0.0,
+      -7.4
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "dining_chair",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "q_chair_a",
+      "dims_m": [
+       0.4557,
+       1.0575,
+       0.4938
+      ],
+      "material_map": {
+       "Wood": "timber_oak_furniture"
+      },
+      "role": "dining_chair.01",
+      "url": "assets/furniture/q_chair_a/desktop.glb",
+      "url_mobile": "assets/furniture/q_chair_a/mobile.glb"
+     },
+     "group": "essential",
+     "id": "DIN-CHAIR-R1",
+     "level": "GF",
+     "position": [
+      4.16,
+      0.0,
+      -7.4
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "dining_chair",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "q_chair_a",
+      "dims_m": [
+       0.4557,
+       1.0575,
+       0.4938
+      ],
+      "material_map": {
+       "Wood": "timber_oak_furniture"
+      },
+      "role": "dining_chair.01",
+      "url": "assets/furniture/q_chair_a/desktop.glb",
+      "url_mobile": "assets/furniture/q_chair_a/mobile.glb"
+     },
+     "group": "essential",
+     "id": "DIN-CHAIR-L2",
+     "level": "GF",
+     "position": [
+      2.64,
+      0.0,
+      -8.0
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "dining_chair",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "q_chair_a",
+      "dims_m": [
+       0.4557,
+       1.0575,
+       0.4938
+      ],
+      "material_map": {
+       "Wood": "timber_oak_furniture"
+      },
+      "role": "dining_chair.01",
+      "url": "assets/furniture/q_chair_a/desktop.glb",
+      "url_mobile": "assets/furniture/q_chair_a/mobile.glb"
+     },
+     "group": "essential",
+     "id": "DIN-CHAIR-R2",
+     "level": "GF",
+     "position": [
+      4.16,
+      0.0,
+      -8.0
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "dining_chair",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "q_chair_a",
+      "dims_m": [
+       0.4557,
+       1.0575,
+       0.4938
+      ],
+      "material_map": {
+       "Wood": "timber_oak_furniture"
+      },
+      "role": "dining_chair.01",
+      "url": "assets/furniture/q_chair_a/desktop.glb",
+      "url_mobile": "assets/furniture/q_chair_a/mobile.glb"
+     },
+     "group": "essential",
+     "id": "DIN-CHAIR-L3",
+     "level": "GF",
+     "position": [
+      2.64,
+      0.0,
+      -8.6
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "dining_chair",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "q_chair_a",
+      "dims_m": [
+       0.4557,
+       1.0575,
+       0.4938
+      ],
+      "material_map": {
+       "Wood": "timber_oak_furniture"
+      },
+      "role": "dining_chair.01",
+      "url": "assets/furniture/q_chair_a/desktop.glb",
+      "url_mobile": "assets/furniture/q_chair_a/mobile.glb"
+     },
+     "group": "essential",
+     "id": "DIN-CHAIR-R3",
+     "level": "GF",
+     "position": [
+      4.16,
+      0.0,
+      -8.6
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "pendant_light",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "q_light_ceiling_single",
+      "dims_m": [
+       0.3901,
+       0.7062,
+       0.4102
+      ],
+      "material_map": {
+       "Grey": "metal_dark_grey",
+       "Light": "lamp_shade_warm",
+       "LightMetal": "metal_brushed"
+      },
+      "position": [
+       3.4,
+       1.6438,
+       -7.55
+      ],
+      "role": "pendant.01",
+      "url": "assets/furniture/q_light_ceiling_single/desktop.glb",
+      "url_mobile": "assets/furniture/q_light_ceiling_single/mobile.glb"
+     },
+     "group": "furnished",
+     "id": "DIN-PENDANT-1",
+     "level": "GF",
+     "position": [
+      3.4,
+      -0.05,
+      -7.55
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "pendant_light",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "q_light_ceiling_single",
+      "dims_m": [
+       0.3901,
+       0.7062,
+       0.4102
+      ],
+      "material_map": {
+       "Grey": "metal_dark_grey",
+       "Light": "lamp_shade_warm",
+       "LightMetal": "metal_brushed"
+      },
+      "position": [
+       3.4,
+       1.6438,
+       -8.45
+      ],
+      "role": "pendant.01",
+      "url": "assets/furniture/q_light_ceiling_single/desktop.glb",
+      "url_mobile": "assets/furniture/q_light_ceiling_single/mobile.glb"
+     },
+     "group": "furnished",
+     "id": "DIN-PENDANT-2",
+     "level": "GF",
+     "position": [
+      3.4,
+      -0.05,
+      -8.45
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "pot_plant_small",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "ph_potted_plant_04",
+      "dims_m": [
+       0.1679,
+       0.2675,
+       0.1848
+      ],
+      "material_map": {},
+      "role": "plant.table.01",
+      "url": "assets/furniture/ph_potted_plant_04/desktop.glb",
+      "url_mobile": "assets/furniture/ph_potted_plant_04/mobile.glb"
+     },
+     "group": "styled",
+     "id": "DIN-CENTRE",
+     "level": "GF",
+     "position": [
+      3.4,
+      0.75,
+      -8.0
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "ceiling_light",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "KIT-CEILING",
+     "level": "GF",
+     "position": [
+      2.3,
+      0.02,
+      -10.1
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "pot_plant_small",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "KIT-PLANT",
+     "level": "GF",
+     "position": [
+      1.7,
+      0.91,
+      -10.65
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "sofa_3_seat_upholstered",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "FAM-SOFA",
+     "level": "GF",
+     "position": [
+      6.6,
+      0.0,
+      -8.3
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "cushions_sofa_3",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "FAM-CUSH",
+     "level": "GF",
+     "position": [
+      6.6,
+      0.0,
+      -8.3
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "media_unit_low",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "FAM-MEDIA",
+     "level": "GF",
+     "position": [
+      9.36,
+      0.0,
+      -8.3
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "tv_65",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "FAM-TV",
+     "level": "GF",
+     "position": [
+      9.54,
+      0.8,
+      -8.3
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "coffee_table",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "ph_modern_coffee_table_01",
+      "dims_m": [
+       1.2018,
+       0.39,
+       0.6
+      ],
+      "material_map": {},
+      "role": "coffee_table.01",
+      "url": "assets/furniture/ph_modern_coffee_table_01/desktop.glb",
+      "url_mobile": "assets/furniture/ph_modern_coffee_table_01/mobile.glb"
+     },
+     "group": "furnished",
+     "id": "FAM-COFFEE",
+     "level": "GF",
+     "position": [
+      8.0,
+      0.0,
+      -8.3
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "decor_coffee_table",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "FAM-COFFEE-DECOR",
+     "level": "GF",
+     "position": [
+      8.0,
+      0.39,
+      -8.3
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "decor_books",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "FAM-BOOKS",
+     "level": "GF",
+     "position": [
+      9.36,
+      0.45,
+      -7.65
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "rug_large",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "FAM-RUG",
+     "level": "GF",
+     "position": [
+      7.85,
+      0.0,
+      -8.3
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "armchair",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "ph_modern_arm_chair_01",
+      "dims_m": [
+       0.8203,
+       1.0229,
+       0.9866
+      ],
+      "material_map": {},
+      "role": "armchair.modern.01",
+      "url": "assets/furniture/ph_modern_arm_chair_01/desktop.glb",
+      "url_mobile": "assets/furniture/ph_modern_arm_chair_01/mobile.glb"
+     },
+     "group": "furnished",
+     "id": "FAM-ARMCHAIR",
+     "level": "GF",
+     "position": [
+      8.3,
+      0.0,
+      -6.6
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 180,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "floor_lamp",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "FAM-LAMP",
+     "level": "GF",
+     "position": [
+      6.3,
+      0.0,
+      -6.7
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "planter_floor",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "FAM-PLANTER",
+     "level": "GF",
+     "position": [
+      9.15,
+      0.0,
+      -6.4
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "foliage_fallback",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "q_houseplant_monstera",
+      "dims_m": [
+       0.7822,
+       0.5914,
+       0.8182
+      ],
+      "material_map": {
+       "Black": "appliance_dark",
+       "Brown": "soil_dark",
+       "Plant_Green": "foliage_green"
+      },
+      "role": "plant.01",
+      "url": "assets/furniture/q_houseplant_monstera/desktop.glb",
+      "url_mobile": "assets/furniture/q_houseplant_monstera/mobile.glb"
+     },
+     "group": "styled",
+     "id": "FAM-PLANT",
+     "level": "GF",
+     "position": [
+      9.15,
+      0.29,
+      -6.4
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "ceiling_light",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "FAM-CEILING-1",
+     "level": "GF",
+     "position": [
+      7.0,
+      0.02,
+      -7.6
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "ceiling_light",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "FAM-CEILING-2",
+     "level": "GF",
+     "position": [
+      7.6,
+      0.02,
+      -9.7
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "artwork_large",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "FAM-ART",
+     "level": "GF",
+     "position": [
+      9.54,
+      1.3,
+      -6.7
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "sofa_3_seat_upholstered",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "R1-SOFA",
+     "level": "GF",
+     "position": [
+      7.56,
+      0.0,
+      -2.37
+     ],
+     "room": "GF-R03",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "cushions_sofa_3_plain",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "R1-CUSH",
+     "level": "GF",
+     "position": [
+      7.56,
+      0.0,
+      -2.37
+     ],
+     "room": "GF-R03",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "media_unit_low",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "R1-MEDIA",
+     "level": "GF",
+     "position": [
+      9.696,
+      0.0,
+      -2.37
+     ],
+     "room": "GF-R03",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "tv_65",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "R1-TV",
+     "level": "GF",
+     "position": [
+      9.876,
+      0.8,
+      -2.37
+     ],
+     "room": "GF-R03",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "coffee_table",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "ph_modern_coffee_table_01",
+      "dims_m": [
+       1.2018,
+       0.39,
+       0.6
+      ],
+      "material_map": {},
+      "role": "coffee_table.01",
+      "url": "assets/furniture/ph_modern_coffee_table_01/desktop.glb",
+      "url_mobile": "assets/furniture/ph_modern_coffee_table_01/mobile.glb"
+     },
+     "group": "furnished",
+     "id": "R1-COFFEE",
+     "level": "GF",
+     "position": [
+      8.5,
+      0.0,
+      -2.37
+     ],
+     "room": "GF-R03",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "decor_coffee_table",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "R1-COFFEE-DECOR",
+     "level": "GF",
+     "position": [
+      8.5,
+      0.39,
+      -2.37
+     ],
+     "room": "GF-R03",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "rug_large",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "R1-RUG",
+     "level": "GF",
+     "position": [
+      8.25,
+      0.0,
+      -2.37
+     ],
+     "room": "GF-R03",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "armchair",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "ph_modern_arm_chair_01",
+      "dims_m": [
+       0.8203,
+       1.0229,
+       0.9866
+      ],
+      "material_map": {},
+      "role": "armchair.modern.01",
+      "url": "assets/furniture/ph_modern_arm_chair_01/desktop.glb",
+      "url_mobile": "assets/furniture/ph_modern_arm_chair_01/mobile.glb"
+     },
+     "group": "furnished",
+     "id": "R1-ARMCHAIR",
+     "level": "GF",
+     "position": [
+      8.7,
+      0.0,
+      -3.9
+     ],
+     "room": "GF-R03",
+     "rotation_deg": 180,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "floor_lamp",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "R1-LAMP",
+     "level": "GF",
+     "position": [
+      7.0,
+      0.0,
+      -1.3
+     ],
+     "room": "GF-R03",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "planter_floor",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "R1-PLANTER",
+     "level": "GF",
+     "position": [
+      9.4,
+      0.0,
+      -0.8
+     ],
+     "room": "GF-R03",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "foliage_fallback",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "q_houseplant_monstera",
+      "dims_m": [
+       0.7822,
+       0.5914,
+       0.8182
+      ],
+      "material_map": {
+       "Black": "appliance_dark",
+       "Brown": "soil_dark",
+       "Plant_Green": "foliage_green"
+      },
+      "role": "plant.01",
+      "url": "assets/furniture/q_houseplant_monstera/desktop.glb",
+      "url_mobile": "assets/furniture/q_houseplant_monstera/mobile.glb"
+     },
+     "group": "styled",
+     "id": "R1-PLANT",
+     "level": "GF",
+     "position": [
+      9.4,
+      0.29,
+      -0.8
+     ],
+     "room": "GF-R03",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "ceiling_light",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "R1-CEILING",
+     "level": "GF",
+     "position": [
+      8.3,
+      0.02,
+      -2.8
+     ],
+     "room": "GF-R03",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "decor_books",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "R1-BOOKS",
+     "level": "GF",
+     "position": [
+      9.696,
+      0.45,
+      -3.1
+     ],
+     "room": "GF-R03",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "media_unit_low",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "R2-MEDIA",
+     "level": "GF",
+     "position": [
+      0.59,
+      0.0,
+      -2.825
+     ],
+     "room": "GF-R04",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "tv_65",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "R2-TV",
+     "level": "GF",
+     "position": [
+      0.41,
+      0.8,
+      -2.825
+     ],
+     "room": "GF-R04",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "sofa_3_seat_upholstered",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "R2-SOFA",
+     "level": "GF",
+     "position": [
+      3.05,
+      0.0,
+      -2.825
+     ],
+     "room": "GF-R04",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "cushions_sofa_3",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "R2-CUSH",
+     "level": "GF",
+     "position": [
+      3.05,
+      0.0,
+      -2.825
+     ],
+     "room": "GF-R04",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "coffee_table",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "ph_modern_coffee_table_01",
+      "dims_m": [
+       1.2018,
+       0.39,
+       0.6
+      ],
+      "material_map": {},
+      "role": "coffee_table.01",
+      "url": "assets/furniture/ph_modern_coffee_table_01/desktop.glb",
+      "url_mobile": "assets/furniture/ph_modern_coffee_table_01/mobile.glb"
+     },
+     "group": "furnished",
+     "id": "R2-COFFEE",
+     "level": "GF",
+     "position": [
+      1.85,
+      0.0,
+      -2.825
+     ],
+     "room": "GF-R04",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "rug_large",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "R2-RUG",
+     "level": "GF",
+     "position": [
+      1.95,
+      0.0,
+      -2.825
+     ],
+     "room": "GF-R04",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "floor_lamp",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "R2-LAMP",
+     "level": "GF",
+     "position": [
+      3.05,
+      0.0,
+      -3.8
+     ],
+     "room": "GF-R04",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "planter_floor",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "R2-PLANTER",
+     "level": "GF",
+     "position": [
+      1.5,
+      0.0,
+      -1.8
+     ],
+     "room": "GF-R04",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "foliage_fallback",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "q_houseplant_monstera",
+      "dims_m": [
+       0.7822,
+       0.5914,
+       0.8182
+      ],
+      "material_map": {
+       "Black": "appliance_dark",
+       "Brown": "soil_dark",
+       "Plant_Green": "foliage_green"
+      },
+      "role": "plant.01",
+      "url": "assets/furniture/q_houseplant_monstera/desktop.glb",
+      "url_mobile": "assets/furniture/q_houseplant_monstera/mobile.glb"
+     },
+     "group": "styled",
+     "id": "R2-PLANT",
+     "level": "GF",
+     "position": [
+      1.5,
+      0.29,
+      -1.8
+     ],
+     "room": "GF-R04",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "ceiling_light",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "R2-CEILING",
+     "level": "GF",
+     "position": [
+      2.3,
+      0.02,
+      -2.825
+     ],
+     "room": "GF-R04",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "curtain_pair",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "R2-CURTAINS",
+     "level": "GF",
+     "position": [
+      1.136,
+      0.0,
+      -1.435
+     ],
+     "room": "GF-R04",
+     "rotation_deg": 180,
+     "scale_x": 0.625
+    },
+    {
+     "asset": "washer_dryer_stack",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "UT-STACK",
+     "level": "GF",
+     "position": [
+      0.7,
+      0.0,
+      -4.5
+     ],
+     "room": "GF-R05",
+     "rotation_deg": 180,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "utility_appliance",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "UT-APPLIANCE",
+     "level": "GF",
+     "position": [
+      1.4,
+      0.0,
+      -4.49
+     ],
+     "room": "GF-R05",
+     "rotation_deg": 180,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "cabinet_low",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "UT-CAB-1",
+     "level": "GF",
+     "position": [
+      3.3,
+      0.0,
+      -4.38
+     ],
+     "room": "GF-R05",
+     "rotation_deg": 180,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "cabinet_low",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "UT-CAB-2",
+     "level": "GF",
+     "position": [
+      4.15,
+      0.0,
+      -4.38
+     ],
+     "room": "GF-R05",
+     "rotation_deg": 180,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "ceiling_light",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "UT-CEILING",
+     "level": "GF",
+     "position": [
+      2.4,
+      0.02,
+      -4.9
+     ],
+     "room": "GF-R05",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "toilet",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "q_toilet",
+      "dims_m": [
+       0.418,
+       0.664,
+       0.5909
+      ],
+      "material_map": {
+       "White": "ceramic_white"
+      },
+      "role": "bathroom.toilet.01",
+      "url": "assets/furniture/q_toilet/desktop.glb",
+      "url_mobile": "assets/furniture/q_toilet/mobile.glb"
+     },
+     "group": "essential",
+     "id": "WC-TOILET",
+     "level": "GF",
+     "position": [
+      2.8,
+      0.0,
+      -1.155
+     ],
+     "room": "GF-R01",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "basin_compact",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "WC-BASIN",
+     "level": "GF",
+     "position": [
+      3.5,
+      0.0,
+      -1.285
+     ],
+     "room": "GF-R01",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "ceiling_light",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "WC-CEILING",
+     "level": "GF",
+     "position": [
+      3.4,
+      0.02,
+      -0.8
+     ],
+     "room": "GF-R01",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "cabinet_low",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "HALL-CONSOLE",
+     "level": "GF",
+     "position": [
+      5.03,
+      0.0,
+      -2.2
+     ],
+     "room": "GF-R02",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "planter_floor",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "HALL-PLANTER",
+     "level": "GF",
+     "position": [
+      5.25,
+      0.0,
+      -4.7
+     ],
+     "room": "GF-R02",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "foliage_fallback",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "q_houseplant_monstera",
+      "dims_m": [
+       0.7822,
+       0.5914,
+       0.8182
+      ],
+      "material_map": {
+       "Black": "appliance_dark",
+       "Brown": "soil_dark",
+       "Plant_Green": "foliage_green"
+      },
+      "role": "plant.01",
+      "url": "assets/furniture/q_houseplant_monstera/desktop.glb",
+      "url_mobile": "assets/furniture/q_houseplant_monstera/mobile.glb"
+     },
+     "group": "styled",
+     "id": "HALL-PLANT",
+     "level": "GF",
+     "position": [
+      5.25,
+      0.29,
+      -4.7
+     ],
+     "room": "GF-R02",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "table_lamp",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "HALL-LAMP",
+     "level": "GF",
+     "position": [
+      5.009,
+      0.8,
+      -2.0
+     ],
+     "room": "GF-R02",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "ceiling_light",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "HALL-CEILING",
+     "level": "GF",
+     "position": [
+      5.3,
+      0.02,
+      -3.0
+     ],
+     "room": "GF-R02",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "bed_double_upholstered",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "MB-BED",
+     "level": "FF",
+     "position": [
+      1.405,
+      2.55,
+      -3.8
+     ],
+     "room": "FF-R02",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "bedside_table",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "MB-BEDSIDE-1",
+     "level": "FF",
+     "position": [
+      0.58,
+      2.55,
+      -2.8
+     ],
+     "room": "FF-R02",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "bedside_table",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "MB-BEDSIDE-2",
+     "level": "FF",
+     "position": [
+      0.58,
+      2.55,
+      -4.8
+     ],
+     "room": "FF-R02",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "table_lamp",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "MB-LAMP-1",
+     "level": "FF",
+     "position": [
+      0.58,
+      3.1,
+      -2.8
+     ],
+     "room": "FF-R02",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "table_lamp",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "MB-LAMP-2",
+     "level": "FF",
+     "position": [
+      0.58,
+      3.1,
+      -4.8
+     ],
+     "room": "FF-R02",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "pendant_bedside",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "MB-PENDANT-1",
+     "level": "FF",
+     "position": [
+      0.7,
+      3.9,
+      -2.8
+     ],
+     "room": "FF-R02",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "pendant_bedside",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "MB-PENDANT-2",
+     "level": "FF",
+     "position": [
+      0.7,
+      3.9,
+      -4.8
+     ],
+     "room": "FF-R02",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "wardrobe",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "MB-WARDROBE-1",
+     "level": "FF",
+     "position": [
+      4.38,
+      2.55,
+      -3.9
+     ],
+     "room": "FF-R02",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "wardrobe",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "MB-WARDROBE-2",
+     "level": "FF",
+     "position": [
+      4.38,
+      2.55,
+      -4.9
+     ],
+     "room": "FF-R02",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "chest_drawers",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "MB-CHEST",
+     "level": "FF",
+     "position": [
+      0.605,
+      2.55,
+      -2.0
+     ],
+     "room": "FF-R02",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "rug_large",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "MB-RUG",
+     "level": "FF",
+     "position": [
+      1.9,
+      2.55,
+      -3.8
+     ],
+     "room": "FF-R02",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "curtain_pair",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "MB-CURTAINS",
+     "level": "FF",
+     "position": [
+      3.615,
+      2.55,
+      -5.389
+     ],
+     "room": "FF-R02",
+     "rotation_deg": 0,
+     "scale_x": 0.875
+    },
+    {
+     "asset": "ceiling_light",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "MB-CEILING",
+     "level": "FF",
+     "position": [
+      2.6,
+      2.57,
+      -3.9
+     ],
+     "room": "FF-R02",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "wardrobe",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "DR-WARDROBE",
+     "level": "FF",
+     "position": [
+      0.68,
+      2.55,
+      -6.26
+     ],
+     "room": "FF-R03",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "cabinet_low",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "DR-CAB",
+     "level": "FF",
+     "position": [
+      0.58,
+      2.55,
+      -7.16
+     ],
+     "room": "FF-R03",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "ceiling_light",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "DR-CEILING",
+     "level": "FF",
+     "position": [
+      1.5,
+      2.57,
+      -6.6
+     ],
+     "room": "FF-R03",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "bath",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "q_bathtub",
+      "dims_m": [
+       1.7587,
+       0.5683,
+       0.725
+      ],
+      "material_map": {},
+      "role": "bathroom.bath.01",
+      "url": "assets/furniture/q_bathtub/desktop.glb",
+      "url_mobile": "assets/furniture/q_bathtub/mobile.glb"
+     },
+     "group": "essential",
+     "id": "FB-BATH",
+     "level": "FF",
+     "position": [
+      3.365,
+      2.55,
+      -1.91
+     ],
+     "room": "FF-R01",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "toilet",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "q_toilet",
+      "dims_m": [
+       0.418,
+       0.664,
+       0.5909
+      ],
+      "material_map": {
+       "White": "ceramic_white"
+      },
+      "role": "bathroom.toilet.01",
+      "url": "assets/furniture/q_toilet/desktop.glb",
+      "url_mobile": "assets/furniture/q_toilet/mobile.glb"
+     },
+     "group": "essential",
+     "id": "FB-TOILET",
+     "level": "FF",
+     "position": [
+      2.56,
+      2.55,
+      -1.3
+     ],
+     "room": "FF-R01",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "vanity_basin",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "FB-VANITY",
+     "level": "FF",
+     "position": [
+      3.3,
+      2.55,
+      -0.515
+     ],
+     "room": "FF-R01",
+     "rotation_deg": 180,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "ceiling_light",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "FB-CEILING",
+     "level": "FF",
+     "position": [
+      3.4,
+      2.57,
+      -1.1
+     ],
+     "room": "FF-R01",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "pot_plant_small",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "FB-PLANT",
+     "level": "FF",
+     "position": [
+      4.5,
+      2.55,
+      -2.1
+     ],
+     "room": "FF-R01",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "planter_floor",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "LAND-PLANTER",
+     "level": "FF",
+     "position": [
+      5.25,
+      2.55,
+      -3.6
+     ],
+     "room": "FF-R04",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "foliage_fallback",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "q_houseplant_monstera",
+      "dims_m": [
+       0.7822,
+       0.5914,
+       0.8182
+      ],
+      "material_map": {
+       "Black": "appliance_dark",
+       "Brown": "soil_dark",
+       "Plant_Green": "foliage_green"
+      },
+      "role": "plant.01",
+      "url": "assets/furniture/q_houseplant_monstera/desktop.glb",
+      "url_mobile": "assets/furniture/q_houseplant_monstera/mobile.glb"
+     },
+     "group": "styled",
+     "id": "LAND-PLANT",
+     "level": "FF",
+     "position": [
+      5.25,
+      2.84,
+      -3.6
+     ],
+     "room": "FF-R04",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "ceiling_light",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "LAND-CEILING",
+     "level": "FF",
+     "position": [
+      5.3,
+      2.57,
+      -3.0
+     ],
+     "room": "FF-R04",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "bed_single",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "B2-BED",
+     "level": "FF",
+     "position": [
+      8.885,
+      2.55,
+      -1.3
+     ],
+     "room": "FF-R06",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "bedside_table",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "B2-BEDSIDE-1",
+     "level": "FF",
+     "position": [
+      9.71,
+      2.55,
+      -0.6
+     ],
+     "room": "FF-R06",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "bedside_table",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "B2-BEDSIDE-2",
+     "level": "FF",
+     "position": [
+      9.71,
+      2.55,
+      -2.0
+     ],
+     "room": "FF-R06",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "table_lamp",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "B2-LAMP-1",
+     "level": "FF",
+     "position": [
+      9.71,
+      3.1,
+      -0.6
+     ],
+     "room": "FF-R06",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "table_lamp",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "B2-LAMP-2",
+     "level": "FF",
+     "position": [
+      9.71,
+      3.1,
+      -2.0
+     ],
+     "room": "FF-R06",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "chest_drawers",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "B2-CHEST",
+     "level": "FF",
+     "position": [
+      7.5,
+      2.55,
+      -2.09
+     ],
+     "room": "FF-R06",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "ceiling_light",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "B2-CEILING",
+     "level": "FF",
+     "position": [
+      8.0,
+      2.57,
+      -1.3
+     ],
+     "room": "FF-R06",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "bed_double",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "B3-BED",
+     "level": "FF",
+     "position": [
+      8.885,
+      2.55,
+      -3.9
+     ],
+     "room": "FF-R07",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "bedside_table",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "B3-BEDSIDE-1",
+     "level": "FF",
+     "position": [
+      9.71,
+      2.55,
+      -2.9
+     ],
+     "room": "FF-R07",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "bedside_table",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "B3-BEDSIDE-2",
+     "level": "FF",
+     "position": [
+      9.71,
+      2.55,
+      -4.9
+     ],
+     "room": "FF-R07",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "table_lamp",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "B3-LAMP-1",
+     "level": "FF",
+     "position": [
+      9.71,
+      3.1,
+      -2.9
+     ],
+     "room": "FF-R07",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "table_lamp",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "B3-LAMP-2",
+     "level": "FF",
+     "position": [
+      9.71,
+      3.1,
+      -4.9
+     ],
+     "room": "FF-R07",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "wardrobe",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "B3-WARDROBE",
+     "level": "FF",
+     "position": [
+      7.5,
+      2.55,
+      -2.755
+     ],
+     "room": "FF-R07",
+     "rotation_deg": 180,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "chest_drawers",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "B3-CHEST",
+     "level": "FF",
+     "position": [
+      8.6,
+      2.55,
+      -2.68
+     ],
+     "room": "FF-R07",
+     "rotation_deg": 180,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "rug_large",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "B3-RUG",
+     "level": "FF",
+     "position": [
+      8.3,
+      2.55,
+      -3.9
+     ],
+     "room": "FF-R07",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "ceiling_light",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "B3-CEILING",
+     "level": "FF",
+     "position": [
+      7.9,
+      2.57,
+      -4.0
+     ],
+     "room": "FF-R07",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "bed_double_upholstered",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "L4-BED",
+     "level": "LF",
+     "position": [
+      3.255,
+      5.1,
+      -2.15
+     ],
+     "room": "LF-R01",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "bedside_table",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "L4-BEDSIDE",
+     "level": "LF",
+     "position": [
+      2.43,
+      5.1,
+      -3.18
+     ],
+     "room": "LF-R01",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "table_lamp",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "L4-LAMP",
+     "level": "LF",
+     "position": [
+      2.43,
+      5.65,
+      -3.18
+     ],
+     "room": "LF-R01",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "wall_light_reading",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "L4-WALLLIGHT",
+     "level": "LF",
+     "position": [
+      2.275,
+      6.35,
+      -2.15
+     ],
+     "room": "LF-R01",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "wardrobe",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "L4-WARDROBE-1",
+     "level": "LF",
+     "position": [
+      5.405,
+      5.1,
+      -2.65
+     ],
+     "room": "LF-R01",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "wardrobe",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "L4-WARDROBE-2",
+     "level": "LF",
+     "position": [
+      5.405,
+      5.1,
+      -3.65
+     ],
+     "room": "LF-R01",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "chest_drawers",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "L4-CHEST",
+     "level": "LF",
+     "position": [
+      3.0,
+      5.1,
+      -4.9
+     ],
+     "room": "LF-R01",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "floor_lamp",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "L4-LAMP-FLOOR",
+     "level": "LF",
+     "position": [
+      2.5,
+      5.1,
+      -4.8
+     ],
+     "room": "LF-R01",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "bed_double_upholstered",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "L5-BED",
+     "level": "LF",
+     "position": [
+      8.885,
+      5.1,
+      -2.15
+     ],
+     "room": "LF-R02",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "bedside_table",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "L5-BEDSIDE",
+     "level": "LF",
+     "position": [
+      9.71,
+      5.1,
+      -3.18
+     ],
+     "room": "LF-R02",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "table_lamp",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "L5-LAMP",
+     "level": "LF",
+     "position": [
+      9.71,
+      5.65,
+      -3.18
+     ],
+     "room": "LF-R02",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "wall_light_reading",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "L5-WALLLIGHT",
+     "level": "LF",
+     "position": [
+      9.865,
+      6.35,
+      -2.15
+     ],
+     "room": "LF-R02",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "wardrobe",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "L5-WARDROBE-1",
+     "level": "LF",
+     "position": [
+      7.065,
+      5.1,
+      -2.65
+     ],
+     "room": "LF-R02",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "wardrobe",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "L5-WARDROBE-2",
+     "level": "LF",
+     "position": [
+      7.065,
+      5.1,
+      -3.65
+     ],
+     "room": "LF-R02",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "chest_drawers",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "L5-CHEST",
+     "level": "LF",
+     "position": [
+      8.7,
+      5.1,
+      -4.9
+     ],
+     "room": "LF-R02",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "floor_lamp",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "L5-LAMP-FLOOR",
+     "level": "LF",
+     "position": [
+      9.4,
+      5.1,
+      -4.8
+     ],
+     "room": "LF-R02",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "toilet",
+     "authority": "auto_generated",
+     "external": {
+      "asset": "q_toilet",
+      "dims_m": [
+       0.418,
+       0.664,
+       0.5909
+      ],
+      "material_map": {
+       "White": "ceramic_white"
+      },
+      "role": "bathroom.toilet.01",
+      "url": "assets/furniture/q_toilet/desktop.glb",
+      "url_mobile": "assets/furniture/q_toilet/mobile.glb"
+     },
+     "group": "essential",
+     "id": "LS-TOILET",
+     "level": "LF",
+     "position": [
+      4.825,
+      5.1,
+      -4.86
+     ],
+     "room": "LF-R04",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "basin_compact",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "LS-BASIN",
+     "level": "LF",
+     "position": [
+      5.265,
+      5.1,
+      -4.99
+     ],
+     "room": "LF-R04",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "shower_enclosure_rect",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "LS-SHOWER",
+     "level": "LF",
+     "position": [
+      6.61,
+      5.1,
+      -4.785
+     ],
+     "room": "LF-R04",
+     "rotation_deg": 0,
+     "scale_x": 0.818182
+    },
+    {
+     "asset": "kitchen_end_panel",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-REAR-01",
+     "kitchen": {
+      "id": "K",
+      "role": "end_panel",
+      "run": "REAR"
+     },
+     "level": "GF",
+     "position": [
+      4.59,
+      0.0,
+      -11.05
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_base_cabinet",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-REAR-02",
+     "kitchen": {
+      "id": "K",
+      "role": "base",
+      "run": "REAR"
+     },
+     "level": "GF",
+     "position": [
+      4.28,
+      0.0,
+      -11.05
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_dishwasher_integrated",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-REAR-03",
+     "kitchen": {
+      "id": "K",
+      "role": "appliance",
+      "run": "REAR"
+     },
+     "level": "GF",
+     "position": [
+      3.68,
+      0.0,
+      -11.05
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_sink_cabinet",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-REAR-04",
+     "kitchen": {
+      "id": "K",
+      "role": "sink",
+      "run": "REAR"
+     },
+     "level": "GF",
+     "position": [
+      2.98,
+      0.0,
+      -11.05
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_sink_inset",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-REAR-04-F1",
+     "kitchen": {
+      "id": "K",
+      "role": "fixture",
+      "run": "REAR"
+     },
+     "level": "GF",
+     "position": [
+      2.98,
+      0.0,
+      -11.04
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_drawer_cabinet",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-REAR-05",
+     "kitchen": {
+      "id": "K",
+      "role": "base",
+      "run": "REAR"
+     },
+     "level": "GF",
+     "position": [
+      2.28,
+      0.0,
+      -11.05
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_drawer_cabinet",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-REAR-06",
+     "kitchen": {
+      "id": "K",
+      "role": "base",
+      "run": "REAR"
+     },
+     "level": "GF",
+     "position": [
+      1.68,
+      0.0,
+      -11.05
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_corner_base",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-REAR-07",
+     "kitchen": {
+      "id": "K",
+      "role": "corner",
+      "run": "REAR"
+     },
+     "level": "GF",
+     "position": [
+      0.88,
+      0.0,
+      -11.05
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_worktop",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-REAR-WT1",
+     "kitchen": {
+      "id": "K",
+      "role": "worktop",
+      "run": "REAR"
+     },
+     "level": "GF",
+     "position": [
+      2.48,
+      0.0,
+      -11.05
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0.0,
+     "scale_x": 7.0
+    },
+    {
+     "asset": "kitchen_upstand",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-REAR-UP1",
+     "kitchen": {
+      "id": "K",
+      "role": "upstand",
+      "run": "REAR"
+     },
+     "level": "GF",
+     "position": [
+      2.48,
+      0.0,
+      -11.05
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0.0,
+     "scale_x": 7.0
+    },
+    {
+     "asset": "kitchen_wall_cabinet",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-REAR-W01",
+     "kitchen": {
+      "id": "K",
+      "role": "wall",
+      "run": "REAR"
+     },
+     "level": "GF",
+     "position": [
+      4.2,
+      0.0,
+      -11.05
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_led_strip",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "K-REAR-W01-F1",
+     "kitchen": {
+      "id": "K",
+      "role": "lighting",
+      "run": "REAR"
+     },
+     "level": "GF",
+     "position": [
+      4.2,
+      0.0,
+      -11.05
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_wall_cabinet",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-REAR-W02",
+     "kitchen": {
+      "id": "K",
+      "role": "wall",
+      "run": "REAR"
+     },
+     "level": "GF",
+     "position": [
+      1.48,
+      0.0,
+      -11.05
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_led_strip",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "K-REAR-W02-F1",
+     "kitchen": {
+      "id": "K",
+      "role": "lighting",
+      "run": "REAR"
+     },
+     "level": "GF",
+     "position": [
+      1.48,
+      0.0,
+      -11.05
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_wall_cabinet",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-REAR-W03",
+     "kitchen": {
+      "id": "K",
+      "role": "wall",
+      "run": "REAR"
+     },
+     "level": "GF",
+     "position": [
+      0.955,
+      0.0,
+      -11.05
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0.0,
+     "scale_x": 0.75
+    },
+    {
+     "asset": "kitchen_led_strip",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "K-REAR-W03-F1",
+     "kitchen": {
+      "id": "K",
+      "role": "lighting",
+      "run": "REAR"
+     },
+     "level": "GF",
+     "position": [
+      0.955,
+      0.0,
+      -11.05
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 0.0,
+     "scale_x": 0.75
+    },
+    {
+     "asset": "kitchen_drawer_cabinet",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-LEFT-01",
+     "kitchen": {
+      "id": "K",
+      "role": "base",
+      "run": "LEFT"
+     },
+     "level": "GF",
+     "position": [
+      0.69,
+      0.0,
+      -10.44
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_hob_cabinet",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-LEFT-02",
+     "kitchen": {
+      "id": "K",
+      "role": "hob",
+      "run": "LEFT"
+     },
+     "level": "GF",
+     "position": [
+      0.69,
+      0.0,
+      -9.84
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_hob_induction",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-LEFT-02-F1",
+     "kitchen": {
+      "id": "K",
+      "role": "fixture",
+      "run": "LEFT"
+     },
+     "level": "GF",
+     "position": [
+      0.7,
+      0.0,
+      -9.84
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_splashback_glass",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-LEFT-02-F2",
+     "kitchen": {
+      "id": "K",
+      "role": "fixture",
+      "run": "LEFT"
+     },
+     "level": "GF",
+     "position": [
+      0.69,
+      0.0,
+      -9.84
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "cooker_hood",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-LEFT-02-F3",
+     "kitchen": {
+      "id": "K",
+      "role": "fixture",
+      "run": "LEFT"
+     },
+     "level": "GF",
+     "position": [
+      0.63,
+      0.0,
+      -9.84
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_drawer_cabinet",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-LEFT-03",
+     "kitchen": {
+      "id": "K",
+      "role": "base",
+      "run": "LEFT"
+     },
+     "level": "GF",
+     "position": [
+      0.69,
+      0.0,
+      -9.24
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_base_cabinet",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-LEFT-04",
+     "kitchen": {
+      "id": "K",
+      "role": "base",
+      "run": "LEFT"
+     },
+     "level": "GF",
+     "position": [
+      0.69,
+      0.0,
+      -8.64
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_oven_tower",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-LEFT-05",
+     "kitchen": {
+      "id": "K",
+      "role": "tall",
+      "run": "LEFT"
+     },
+     "level": "GF",
+     "position": [
+      0.69,
+      0.0,
+      -8.03
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_appliance_space",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-LEFT-06",
+     "kitchen": {
+      "id": "K",
+      "role": "appliance_space",
+      "run": "LEFT"
+     },
+     "level": "GF",
+     "position": [
+      0.69,
+      0.0,
+      -7.25
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90.0,
+     "scale_x": 1.566667
+    },
+    {
+     "asset": "fridge_freezer_american",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-LEFT-06-F1",
+     "kitchen": {
+      "id": "K",
+      "role": "fixture",
+      "run": "LEFT"
+     },
+     "level": "GF",
+     "position": [
+      0.768,
+      0.0,
+      -7.25
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_worktop",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-LEFT-WT1",
+     "kitchen": {
+      "id": "K",
+      "role": "worktop",
+      "run": "LEFT"
+     },
+     "level": "GF",
+     "position": [
+      0.69,
+      0.0,
+      -9.54
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90.0,
+     "scale_x": 4.0
+    },
+    {
+     "asset": "kitchen_upstand",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-LEFT-UP1",
+     "kitchen": {
+      "id": "K",
+      "role": "upstand",
+      "run": "LEFT"
+     },
+     "level": "GF",
+     "position": [
+      0.69,
+      0.0,
+      -9.54
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90.0,
+     "scale_x": 4.0
+    },
+    {
+     "asset": "kitchen_wall_cabinet",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-LEFT-W01",
+     "kitchen": {
+      "id": "K",
+      "role": "wall",
+      "run": "LEFT"
+     },
+     "level": "GF",
+     "position": [
+      0.69,
+      0.0,
+      -10.435
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90.0,
+     "scale_x": 0.916667
+    },
+    {
+     "asset": "kitchen_led_strip",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "K-LEFT-W01-F1",
+     "kitchen": {
+      "id": "K",
+      "role": "lighting",
+      "run": "LEFT"
+     },
+     "level": "GF",
+     "position": [
+      0.69,
+      0.0,
+      -10.435
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90.0,
+     "scale_x": 0.916667
+    },
+    {
+     "asset": "kitchen_wall_cabinet",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-LEFT-W02",
+     "kitchen": {
+      "id": "K",
+      "role": "wall",
+      "run": "LEFT"
+     },
+     "level": "GF",
+     "position": [
+      0.69,
+      0.0,
+      -9.16
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_led_strip",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "K-LEFT-W02-F1",
+     "kitchen": {
+      "id": "K",
+      "role": "lighting",
+      "run": "LEFT"
+     },
+     "level": "GF",
+     "position": [
+      0.69,
+      0.0,
+      -9.16
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90.0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "kitchen_wall_cabinet",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "K-LEFT-W03",
+     "kitchen": {
+      "id": "K",
+      "role": "wall",
+      "run": "LEFT"
+     },
+     "level": "GF",
+     "position": [
+      0.69,
+      0.0,
+      -8.61
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90.0,
+     "scale_x": 0.833333
+    },
+    {
+     "asset": "kitchen_led_strip",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "K-LEFT-W03-F1",
+     "kitchen": {
+      "id": "K",
+      "role": "lighting",
+      "run": "LEFT"
+     },
+     "level": "GF",
+     "position": [
+      0.69,
+      0.0,
+      -8.61
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90.0,
+     "scale_x": 0.833333
+    }
+   ],
    "joinery": [],
-   "kitchens": [],
-   "mobile_default": "off",
+   "kitchens": [
+    {
+     "corners": [
+      {
+       "between": [
+        "REAR",
+        "LEFT"
+       ],
+       "shared_point": true,
+       "turn_deg": 90.0,
+       "worktops_meet": true
+      }
+     ],
+     "id": "K",
+     "issues": [],
+     "room": "GF-R06",
+     "runs": [
+      {
+       "id": "REAR",
+       "length_mm": 4220.0,
+       "modules": 7,
+       "modules_width_mm": 4220,
+       "occupied_mm": [
+        0,
+        4220.0
+       ],
+       "on_wall": true,
+       "wall_modules": 3
+      },
+      {
+       "id": "LEFT",
+       "length_mm": 4580.0,
+       "modules": 6,
+       "modules_width_mm": 3960,
+       "occupied_mm": [
+        620,
+        4580.0
+       ],
+       "on_wall": true,
+       "wall_modules": 3
+      }
+     ],
+     "shape": "L"
+    }
+   ],
+   "mobile_default": "styled",
    "modes": [
     "off",
     "essential",
@@ -6339,9 +13805,9 @@
   "options": [
    {
     "choices": [
+     "oak_herringbone",
      "oak_natural",
      "walnut",
-     "oak_herringbone",
      "tile_light_porcelain_600",
      "tile_greige_porcelain_600x1200"
     ],
@@ -6353,8 +13819,8 @@
    },
    {
     "choices": [
-     "tile_light_porcelain",
      "tile_dark_porcelain",
+     "tile_light_porcelain",
      "tile_greige_porcelain_600x1200"
     ],
     "id": "wet_floor_finish",
@@ -6379,12 +13845,12 @@
    },
    {
     "choices": [
+     "render_light_grey",
      "brick_original_red",
      "brick_warm_red_brown",
      "render_white",
      "render_warm_off_white",
-     "render_stone_greige",
-     "render_light_grey"
+     "render_stone_greige"
     ],
     "id": "exterior",
     "label": "Exterior",
@@ -6394,13 +13860,26 @@
    },
    {
     "choices": [
-     "frame_white",
-     "frame_anthracite"
+     "frame_anthracite",
+     "frame_white"
     ],
     "id": "frames",
     "label": "Window frames",
     "target": {
      "surface": "window_frame"
+    }
+   },
+   {
+    "choices": [
+     "off",
+     "essential",
+     "furnished",
+     "styled"
+    ],
+    "id": "furniture",
+    "label": "Furniture",
+    "target": {
+     "furniture": "mode"
     }
    },
    {
@@ -6415,15 +13894,410 @@
     }
    }
   ],
+  "partitions": [
+   {
+    "authority": "proposed_option",
+    "default_on": true,
+    "door": {
+     "at_mm": 1500,
+     "height_mm": 2100,
+     "width_mm": 900
+    },
+    "evidence": "Proposed design option, NOT on the architect's drawings and not architect-approved. Position chosen from the room geometry (L2 assumed): two candidates were scored for circulation (sum of shortest walkable paths from the hall and utility openings to the kitchen worktop, dining table, family seating and garden doors, with 250 mm body clearance): A cost 60154 mm; B cost 51857 mm. Selected: B.",
+    "footprint_mm": [
+     [
+      5275.0,
+      11360.0
+     ],
+     [
+      5275.0,
+      7300.0
+     ],
+     [
+      5225.0,
+      7300.0
+     ],
+     [
+      5225.0,
+      11360.0
+     ]
+    ],
+    "height_mm": 2350,
+    "id": "KP01",
+    "issues": [],
+    "label": "Glass partition",
+    "level": "GF",
+    "line_mm": [
+     [
+      5250,
+      11360
+     ],
+     [
+      5250,
+      7300
+     ]
+    ],
+    "note": "Divides the kitchen / dining zone (left) from the family / sitting zone (right, with the garden doors). Full-height clear glazing in slim anthracite frames, one mullion per 1200 mm, a 900 mm glazed access door. No wall is altered; switch it OFF to see the open-plan space.",
+    "parts": [
+     {
+      "centre": [
+       5.25,
+       1.175,
+       -11.34
+      ],
+      "finish": "frame_anthracite",
+      "kind": "frame",
+      "size": [
+       0.04,
+       2.35,
+       0.05
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       1.175,
+       -10.61
+      ],
+      "finish": "frame_anthracite",
+      "kind": "frame",
+      "size": [
+       0.04,
+       2.35,
+       0.05
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       1.175,
+       -9.86
+      ],
+      "finish": "frame_anthracite",
+      "kind": "frame",
+      "size": [
+       0.04,
+       2.35,
+       0.05
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       1.175,
+       -8.96
+      ],
+      "finish": "frame_anthracite",
+      "kind": "frame",
+      "size": [
+       0.04,
+       2.35,
+       0.05
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       1.175,
+       -8.13
+      ],
+      "finish": "frame_anthracite",
+      "kind": "frame",
+      "size": [
+       0.04,
+       2.35,
+       0.05
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       1.175,
+       -7.32
+      ],
+      "finish": "frame_anthracite",
+      "kind": "frame",
+      "size": [
+       0.04,
+       2.35,
+       0.05
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       0.03,
+       -10.61
+      ],
+      "finish": "frame_anthracite",
+      "kind": "frame",
+      "size": [
+       1.5,
+       0.06,
+       0.05
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       2.32,
+       -10.61
+      ],
+      "finish": "frame_anthracite",
+      "kind": "frame",
+      "size": [
+       1.5,
+       0.06,
+       0.05
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       0.03,
+       -8.13
+      ],
+      "finish": "frame_anthracite",
+      "kind": "frame",
+      "size": [
+       1.66,
+       0.06,
+       0.05
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       2.32,
+       -8.13
+      ],
+      "finish": "frame_anthracite",
+      "kind": "frame",
+      "size": [
+       1.66,
+       0.06,
+       0.05
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       1.175,
+       -10.985
+      ],
+      "finish": "glass_clear",
+      "kind": "glass",
+      "size": [
+       0.71,
+       2.23,
+       0.01
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       1.175,
+       -10.235
+      ],
+      "finish": "glass_clear",
+      "kind": "glass",
+      "size": [
+       0.71,
+       2.23,
+       0.01
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       1.175,
+       -8.545
+      ],
+      "finish": "glass_clear",
+      "kind": "glass",
+      "size": [
+       0.79,
+       2.23,
+       0.01
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       1.175,
+       -7.715
+      ],
+      "finish": "glass_clear",
+      "kind": "glass",
+      "size": [
+       0.79,
+       2.23,
+       0.01
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       2.1,
+       -9.41
+      ],
+      "finish": "frame_anthracite",
+      "kind": "frame",
+      "size": [
+       0.9,
+       0.04,
+       0.05
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       2.32,
+       -9.41
+      ],
+      "finish": "frame_anthracite",
+      "kind": "frame",
+      "size": [
+       0.9,
+       0.06,
+       0.05
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       2.205,
+       -9.41
+      ],
+      "finish": "glass_clear",
+      "kind": "glass",
+      "size": [
+       0.86,
+       0.17,
+       0.01
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       1.045,
+       -9.41
+      ],
+      "finish": "glass_clear",
+      "kind": "glass_passable",
+      "size": [
+       0.792,
+       2.01,
+       0.01
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       1.05,
+       -9.821
+      ],
+      "finish": "frame_anthracite",
+      "kind": "frame_passable",
+      "size": [
+       0.03,
+       2.06,
+       0.036
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       1.05,
+       -8.999
+      ],
+      "finish": "frame_anthracite",
+      "kind": "frame_passable",
+      "size": [
+       0.03,
+       2.06,
+       0.036
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       0.04,
+       -9.41
+      ],
+      "finish": "frame_anthracite",
+      "kind": "frame_passable",
+      "size": [
+       0.852,
+       0.04,
+       0.036
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       2.065,
+       -9.41
+      ],
+      "finish": "frame_anthracite",
+      "kind": "frame_passable",
+      "size": [
+       0.852,
+       0.03,
+       0.036
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       5.25,
+       1.05,
+       -9.089
+      ],
+      "finish": "frame_anthracite",
+      "kind": "frame_passable",
+      "size": [
+       0.03,
+       0.2,
+       0.06
+      ],
+      "yaw_deg": -90.0
+     }
+    ],
+    "room": "GF-R06",
+    "status": "assumed"
+   }
+  ],
   "site": {
    "ground": "ground_lawn",
    "surfaces": []
   },
   "skirting": true,
-  "status": "PRELIMINARY visualisation defaults: neutral presentation choices for architectural review, not approved finishes or interior design, and not architectural facts",
+  "status": "PRELIMINARY visualisation: chosen finishes, an optional glass partition and a preliminary furnishing scheme. Presentation choices only, not approved finishes or interior design, not on the drawings.",
   "surfaces": {
    "ceiling": "ceiling_white",
-   "exterior_wall": "brick_original_red",
+   "exterior_wall": "render_light_grey",
    "external_door": "door_external_dark",
    "floor": "oak_natural",
    "glass": "glass_clear",
@@ -6442,7 +14316,7 @@
    "stair_tread": "oak_natural",
    "structure": "concrete_structure",
    "trim": "trim_white_painted",
-   "window_frame": "frame_white"
+   "window_frame": "frame_anthracite"
   },
   "underside": {
    "exterior_wall": "interior_wall",

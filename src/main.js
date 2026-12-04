@@ -14,6 +14,7 @@ import { setupPhotoView } from './photoview-ui.js';
 import { RenderBatcher } from './batch.js';
 import { buildExterior } from './environment.js';
 import { buildOutbuildings } from './outbuildings.js';
+import { buildPartitions } from './partitions.js';
 import { loadLocalModels } from './localmodels.js';
 import { loadRoomPhotos, setupRoomPhotos } from './roomphotos.js';
 import { Minimap, levelAt } from './minimap.js';
@@ -267,6 +268,20 @@ async function main() {
     btn.onclick = () => { for (const i of obs.items) obs.toggle(i.ob.id); sync(); light?.invalidate(); };
   }
 
+  // ---- optional glazed partitions (design.json "partitions"): ON/OFF in the toolbar, ?partition=0|1 overrides; none = nothing is built
+  let partSync = () => {};
+  const parts = m.visual?.partitions?.length ? buildPartitions(m.visual.partitions, scene, mats) : null;
+  if (parts) {
+    if (q.has('partition')) for (const i of parts.items) parts.setOn(i.pa.id, q.get('partition') !== '0');
+    const btn = $('partition-toggle');
+    btn.hidden = false;
+    const label = parts.items[0].pa.label;
+    const sync = () => { const on = parts.items.some((i) => parts.isOn(i.pa.id)); btn.classList.toggle('active', on); btn.textContent = label; btn.title = `${label} (proposed design option, not on the drawings): ${on ? 'ON (click to hide)' : 'OFF (click to show)'}`; btn.setAttribute('aria-pressed', String(on)); };
+    sync();
+    partSync = sync;
+    btn.onclick = () => { for (const i of parts.items) parts.toggle(i.pa.id); sync(); light?.invalidate(); };
+  }
+
   // ---- architectural LED lighting (data: manifest.lighting from the property's lighting.json); absent = nothing is built
   let leds = null;
   let ledLevelOf = () => null;
@@ -338,7 +353,7 @@ async function main() {
   };
 
   const visibleOf = (kinds) => () => meshes.filter((o) => o.visible && o.userData.dsg && kinds.has(o.userData.dsg.kind)
-    && !o.userData.dsg.ghost).concat(obs ? obs.walkMeshes(kinds) : []);
+    && !o.userData.dsg.ghost).concat(obs ? obs.walkMeshes(kinds) : [], parts ? parts.walkMeshes(kinds) : []);
   const walk = new WalkControls(camera, canvas, {
     colliders: visibleOf(COLLIDE_KINDS),
     grounds: () => [...visibleOf(GROUND_KINDS)(), ground],
@@ -585,6 +600,7 @@ async function main() {
     const sceneWant = m.lighting?.scenes?.[defs.lighting_scene] ? defs.lighting_scene : m.lighting?.default_scene;
     if (ls && sceneWant && ls.value !== sceneWant) { ls.value = sceneWant; ls.onchange(); }
     setScale(scaleKey(defs.render_scale) ?? deviceDefault);
+    if (parts) { parts.reset(); partSync(); }
     renderDesignPanel(designBody, options, mats, choices, setChoice);
     light.invalidate?.();
   };
@@ -740,7 +756,7 @@ async function main() {
     getFly: () => fly, camCfg, canvas, reset: () => $('reset').onclick(),
     mats, floorMeshes, renderer, scene, setChoice, getExterior: () => exterior, localModels, getChoices: () => ({ ...choices }), furn, light,
     readyMs, startTextureBytes, startDrawCalls, batcher, applyCamera, getHeld: () => held, resetDesign, defaults: defs, getLightingScene: () => leds?.sceneName ?? null, bake, roomPhotos: pv, photoView,
-    minimap, fps, mapState, leds, outbuildings: obs, setScale, getScale: () => scaleChoice, deviceDefaultScale: deviceDefault,
+    minimap, fps, mapState, leds, outbuildings: obs, partitions: parts, setScale, getScale: () => scaleChoice, deviceDefaultScale: deviceDefault,
   };
 
   // Deep links: ?mode=walk&room=<id>&level=<id>&yaw=<deg>, ?touch=1, and ?selftest=1.
