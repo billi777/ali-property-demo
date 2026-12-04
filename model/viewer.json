@@ -37,7 +37,7 @@
    "FF-OP01"
   ],
   [
-   "GF-R02",
+   "GF-R07",
    "@outside",
    "GF-D01"
   ],
@@ -63,6 +63,11 @@
   ],
   [
    "GF-R02",
+   "GF-R07",
+   "GF-OP02"
+  ],
+  [
+   "GF-R02",
    "FF-R04",
    "ST01"
   ],
@@ -81,6 +86,14 @@
    "wet_floor_finish": "tile_dark_porcelain"
   },
   "furniture": "styled",
+  "internal_door_leaves": [
+   "FF-D01",
+   "FF-D02",
+   "GF-D03",
+   "GF-D04",
+   "GF-D05"
+  ],
+  "internal_doors": "hidden",
   "quality": "mobile",
   "render_scale": "performance"
  },
@@ -590,6 +603,21 @@
    "level": "GF",
    "phase": "new"
   },
+  "GF-R07.ceiling": {
+   "kind": "ceiling",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-R07.floor": {
+   "kind": "floor",
+   "level": "GF",
+   "phase": "new"
+  },
+  "GF-R07.skirting": {
+   "kind": "skirting",
+   "level": "GF",
+   "phase": "new"
+  },
   "GF-W01": {
    "kind": "wall",
    "level": "GF",
@@ -659,12 +687,14 @@
   "GF-W12": {
    "kind": "wall",
    "level": "GF",
-   "phase": "new"
+   "phase": "new",
+   "zone": "extension"
   },
   "GF-W13": {
    "kind": "wall",
    "level": "GF",
-   "phase": "new"
+   "phase": "new",
+   "zone": "extension"
   },
   "GF-W14": {
    "kind": "wall",
@@ -714,6 +744,12 @@
    "zone": "extension"
   },
   "GF-W23": {
+   "kind": "wall",
+   "level": "GF",
+   "phase": "new",
+   "zone": "extension"
+  },
+  "GF-W24": {
    "kind": "wall",
    "level": "GF",
    "phase": "new",
@@ -1132,7 +1168,7 @@
    0.0,
    -11.73,
    10.19,
-   1.19
+   1.27
   ],
   "format": "dsg-minimap/1",
   "levels": {
@@ -2639,6 +2675,43 @@
         ]
        ]
       ]
+     },
+     {
+      "id": "GF-R07",
+      "label": [
+       5.76,
+       0.56
+      ],
+      "polys": [
+       [
+        [
+         4.89,
+         -0.01
+        ],
+        [
+         4.89,
+         1.12
+        ],
+        [
+         6.64,
+         1.12
+        ]
+       ],
+       [
+        [
+         6.64,
+         1.12
+        ],
+        [
+         6.64,
+         -0.01
+        ],
+        [
+         4.89,
+         -0.01
+        ]
+       ]
+      ]
      }
     ],
     "stairs": [
@@ -3044,11 +3117,11 @@
      [
       [
        4.89,
-       1.19
+       1.12
       ],
       [
        4.61,
-       1.19
+       1.27
       ],
       [
        4.61,
@@ -3062,11 +3135,11 @@
      [
       [
        6.78,
-       1.19
+       1.27
       ],
       [
        6.64,
-       1.19
+       1.12
       ],
       [
        6.64,
@@ -3075,6 +3148,42 @@
       [
        6.78,
        -0.01
+      ]
+     ],
+     [
+      [
+       5.17,
+       1.12
+      ],
+      [
+       5.17,
+       1.27
+      ],
+      [
+       4.61,
+       1.27
+      ],
+      [
+       4.89,
+       1.12
+      ]
+     ],
+     [
+      [
+       6.64,
+       1.12
+      ],
+      [
+       6.78,
+       1.27
+      ],
+      [
+       6.37,
+       1.27
+      ],
+      [
+       6.37,
+       1.12
       ]
      ],
      [
@@ -4181,7 +4290,7 @@
  "model": {
   "file": "model.glb",
   "mapping": "glTF (x, y, z) = plan (X, Z, -Y)",
-  "sha256": "12eb6c1000e6d346044def2a603a7669d19476152c8eb65957af5957fef458ff",
+  "sha256": "c778c72a0bbd6d4d2ec2cebfab68a4fc46101a130e26891f23d66eae9f53eeae",
   "units": "m",
   "up_axis": "Y"
  },
@@ -4190,7 +4299,7 @@
    "center": [
     5.766,
     0.0,
-    -0.143
+    1.192
    ],
    "id": "GF-D01",
    "level": "GF",
@@ -4199,8 +4308,25 @@
     0.0,
     -1.0
    ],
-   "thickness_m": 0.274,
+   "thickness_m": 0.15,
    "type": "door",
+   "width_m": 1.2
+  },
+  {
+   "center": [
+    5.766,
+    0.0,
+    -0.143
+   ],
+   "id": "GF-OP02",
+   "level": "GF",
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "thickness_m": 0.274,
+   "type": "opening",
    "width_m": 1.736
   },
   {
@@ -4374,6 +4500,11 @@
   "assumed": [
    {
     "needs": null,
+    "note": "Main entrance door moved to the outer front face of the enclosed porch (owner correction). Width provisional; the drawn 1736 mm double doors do not fit between the porch cheeks with usable piers",
+    "path": "openings/GF-D01/width"
+   },
+   {
+    "needs": null,
     "note": "Stairwell opening not drawn separately. The FF sheet starts the loft flight at Y 985; the edge is set at 860 so that the 2000 mm headroom rule holds over the 2nd nosing with the placeholder storey heights",
     "path": "voids/FF-V01/polygon"
    },
@@ -4381,12 +4512,17 @@
     "needs": null,
     "note": "Loft stairwell edge: the loft sheet outline starts at Y 1330; set at 1190 so that the 2000 mm headroom rule holds over the 2nd nosing with the placeholder storey heights",
     "path": "voids/LF-V01/polygon"
+   },
+   {
+    "needs": null,
+    "note": "OWNER CORRECTION (not on the drawings, which show an open canopy): the porch is fully enclosed. Provisional front wall; thickness assumed",
+    "path": "walls/GF-W24/thickness"
    }
   ],
   "counts": {
-   "assumed": 2,
+   "assumed": 4,
    "omitted": 3,
-   "placeholders": 36,
+   "placeholders": 37,
    "unknown": 7
   },
   "omitted": [
@@ -4473,6 +4609,11 @@
     "key": "opening.head.door",
     "path": "openings/GF-D05/head",
     "value": 2040
+   },
+   {
+    "key": "opening.head.opening",
+    "path": "openings/GF-OP02/head",
+    "value": 2100
    },
    {
     "key": "opening.head.window",
@@ -4711,6 +4852,23 @@
     7.174,
     0.0,
     -10.76
+   ],
+   "spawn_dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "spawn_kind": "entrance"
+  },
+  {
+   "area_m2": 1.97,
+   "id": "GF-R07",
+   "level": "GF",
+   "name": "Entrance porch",
+   "spawn": [
+    5.766,
+    0.0,
+    0.594
    ],
    "spawn_dir": [
     0.0,
@@ -6365,6 +6523,7 @@
    "GF-R04": "floor_timber",
    "GF-R05": "floor_tile",
    "GF-R06": "floor_timber",
+   "GF-R07": "floor_timber",
    "LF-R01": "floor_carpet",
    "LF-R02": "floor_carpet",
    "LF-R03": "floor_timber",
@@ -6642,6 +6801,31 @@
      }
     }
    },
+   "GF-R07": {
+    "axis": "x",
+    "bbox": [
+     4.89,
+     -0.006,
+     6.643,
+     1.117
+    ],
+    "tiles": {
+     "tile_greige_porcelain_600x1200": {
+      "min_cut_mm": 576,
+      "origin": [
+       6.0675,
+       1.1565
+      ]
+     },
+     "tile_light_porcelain_600": {
+      "min_cut_mm": 562,
+      "origin": [
+       6.0675,
+       0.5555
+      ]
+     }
+    }
+   },
    "LF-R01": {
     "axis": "z",
     "bbox": [
@@ -6734,6 +6918,7 @@
    "GF-R04": "oak_herringbone",
    "GF-R05": "tile_dark_porcelain",
    "GF-R06": "oak_herringbone",
+   "GF-R07": "oak_herringbone",
    "LF-R01": "carpet_light",
    "LF-R02": "carpet_light",
    "LF-R03": "oak_herringbone",
@@ -14334,7 +14519,7 @@
   "position": [
    5.766,
    0.0,
-   1.994
+   3.267
   ],
   "source": "config"
  }

@@ -304,14 +304,30 @@ async function main() {
     sel.onchange = () => { leds.setScene(sel.value); syncBake(sel.value); light.invalidate(); };
   }
 
+  // ---- ordinary internal door LEAVES (ADR 0030): a per-property presentation setting (viewer-config defaults.internal_doors).
+  // Frames, trim and the wall openings stay; external doors never; the plan's door schedule is untouched. Hidden leaves neither
+  // draw nor collide (visibility drives both). ?internal_doors=0|1 overrides; the toolbar button restores them.
+  const leafIds = new Set((defs.internal_door_leaves ?? []).map((id) => `${id}.leaf`));
+  const leafMeshes = meshes.filter((o) => leafIds.has(o.userData.dsg?.id));
+  const doorsDefaultHidden = defs.internal_doors === 'hidden';
+  let leavesHidden = q.has('internal_doors') ? q.get('internal_doors') === '0' : doorsDefaultHidden;
+  let leafSync = () => {};
+  const setInternalDoorsHidden = (hide) => { leavesHidden = !!hide; for (const o of leafMeshes) { o.userData.leafHidden = leavesHidden; o.visible = !leavesHidden && o.visible; } applyVisibility(); leafSync(); };
+  if (leafIds.size) {
+    const btn = $('doors-toggle');
+    btn.hidden = false;
+    leafSync = () => { btn.classList.toggle('active', !leavesHidden); btn.textContent = 'Internal doors'; btn.title = `Internal door leaves: ${leavesHidden ? 'hidden (click to show)' : 'shown (click to hide)'}`; btn.setAttribute('aria-pressed', String(!leavesHidden)); };
+    btn.onclick = () => { setInternalDoorsHidden(!leavesHidden); light?.invalidate(); };
+  }
+
   // ---- floor (level) visibility: "All" or a cutaway at one level
   let cut = null;
   const applyVisibility = () => {
     for (const o of meshes) {
       const d = o.userData.dsg;
-      if (!d || cut === null) { o.visible = true; continue; }
+      if (!d || cut === null) { o.visible = !o.userData.leafHidden; continue; }
       const ord = levelOrder[d.level] ?? 0;
-      o.visible = ord < cut || (ord === cut && !CUT_HIDDEN_KINDS.has(d.kind));
+      o.visible = !o.userData.leafHidden && (ord < cut || (ord === cut && !CUT_HIDDEN_KINDS.has(d.kind)));
     }
     // furniture and every decorative / imported asset follow their level id (never their height): an isolated
     // floor shows its own furniture only, so nothing from a hidden floor floats above it (ADR 0016)
@@ -337,6 +353,7 @@ async function main() {
   addLevelButton('All', null, 'Show every floor and the roof');
   for (const l of m.levels) addLevelButton(l.id, l.order, `Inspect ${l.name} (cut away above)`);
   setCut(null);
+  if (leafIds.size) setInternalDoorsHidden(leavesHidden);
 
   // ---- controls
   const orbit = new OrbitControls(camera, canvas);   // Drone mode
@@ -601,6 +618,7 @@ async function main() {
     if (ls && sceneWant && ls.value !== sceneWant) { ls.value = sceneWant; ls.onchange(); }
     setScale(scaleKey(defs.render_scale) ?? deviceDefault);
     if (parts) { parts.reset(); partSync(); }
+    if (leafIds.size) setInternalDoorsHidden(doorsDefaultHidden);
     renderDesignPanel(designBody, options, mats, choices, setChoice);
     light.invalidate?.();
   };
@@ -756,7 +774,7 @@ async function main() {
     getFly: () => fly, camCfg, canvas, reset: () => $('reset').onclick(),
     mats, floorMeshes, renderer, scene, setChoice, getExterior: () => exterior, localModels, getChoices: () => ({ ...choices }), furn, light,
     readyMs, startTextureBytes, startDrawCalls, batcher, applyCamera, getHeld: () => held, resetDesign, defaults: defs, getLightingScene: () => leds?.sceneName ?? null, bake, roomPhotos: pv, photoView,
-    minimap, fps, mapState, leds, outbuildings: obs, partitions: parts, setScale, getScale: () => scaleChoice, deviceDefaultScale: deviceDefault,
+    minimap, fps, mapState, leds, outbuildings: obs, partitions: parts, setInternalDoorsHidden, getInternalDoorsHidden: () => leavesHidden, setScale, getScale: () => scaleChoice, deviceDefaultScale: deviceDefault,
   };
 
   // Deep links: ?mode=walk&room=<id>&level=<id>&yaw=<deg>, ?touch=1, and ?selftest=1.

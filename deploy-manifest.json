@@ -1,6 +1,6 @@
 {
  "base_path": "/ali-property-demo/",
- "build": "proposed-d9c12f056ca43bf8-preliminary",
+ "build": "proposed-69dd8c491fb8dbfe-preliminary",
  "file_count": 76,
  "files": [
   {
@@ -9,9 +9,9 @@
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "bytes": 4390,
+   "bytes": 4499,
    "path": "index.html",
-   "sha256": "5327da3b87a202bb87156958bbf5d5c315c468114c12a553036add5dbf55ef7c"
+   "sha256": "75dc3c819d852b7fd5925763f6e92343feb6269ba1663db93d0f45076740725e"
   },
   {
    "bytes": 2696312,
@@ -254,14 +254,14 @@
    "sha256": "4c28e49a4a88f8844d280f1c5ec9cefb5308542e85b635357ba7929f3e94e8d6"
   },
   {
-   "bytes": 550440,
+   "bytes": 558732,
    "path": "model/model.glb",
-   "sha256": "12eb6c1000e6d346044def2a603a7669d19476152c8eb65957af5957fef458ff"
+   "sha256": "c778c72a0bbd6d4d2ec2cebfab68a4fc46101a130e26891f23d66eae9f53eeae"
   },
   {
-   "bytes": 242279,
+   "bytes": 245137,
    "path": "model/viewer.json",
-   "sha256": "ad661a58cf31743292728bcabf9e5294445e43bc17fe7a712d6a88dde387804c"
+   "sha256": "190e3ab0a6068a95914c97996371ab6bbca69cbfdeb942402d7dee823aaf285b"
   },
   {
    "bytes": 6345,
@@ -309,9 +309,9 @@
    "sha256": "ec1e0899e3c1d799c5124ab01ea861dd282c7cabed9059d49e376c2eb6fa8519"
   },
   {
-   "bytes": 42627,
+   "bytes": 44268,
    "path": "src/main.js",
-   "sha256": "894f67edfe484705bf04eb932aa0f92b8b2973041786697a4ba0ce600a68ea7c"
+   "sha256": "18268b7e4c70908e55b0bd70cd55057c986b896697203cec73808b03ad883fc4"
   },
   {
    "bytes": 26932,
@@ -381,7 +381,7 @@
  ],
  "format": "dsg-deploy-package/1",
  "label": "PRELIMINARY",
- "model_sha256": "12eb6c1000e6d346044def2a603a7669d19476152c8eb65957af5957fef458ff",
+ "model_sha256": "c778c72a0bbd6d4d2ec2cebfab68a4fc46101a130e26891f23d66eae9f53eeae",
  "state": "proposed",
  "target": "ali-property-demo"
 }
