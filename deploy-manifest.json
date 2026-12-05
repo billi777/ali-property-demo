@@ -259,9 +259,9 @@
    "sha256": "36782bfdfcff23241d1fba11f2baeb5ec3345ea65d54b3a15722b338e51b7572"
   },
   {
-   "bytes": 245115,
+   "bytes": 245643,
    "path": "model/viewer.json",
-   "sha256": "0f6df807189b09a95e85b4bbf0f9f3576eba99f340908bafacf882b0a473949c"
+   "sha256": "2909061423a1f387331628893a93d5aeb69c35edbb51e29c4df874e8694e40e8"
   },
   {
    "bytes": 6070,
@@ -524,9 +524,9 @@
    "sha256": "ec1e0899e3c1d799c5124ab01ea861dd282c7cabed9059d49e376c2eb6fa8519"
   },
   {
-   "bytes": 44268,
+   "bytes": 44567,
    "path": "src/main.js",
-   "sha256": "18268b7e4c70908e55b0bd70cd55057c986b896697203cec73808b03ad883fc4"
+   "sha256": "e0f0386da1e1970cfc4ae6ca109a9f4b83dbabe535b5125374121eaf2124893e"
   },
   {
    "bytes": 26932,

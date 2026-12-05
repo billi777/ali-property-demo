@@ -35,7 +35,9 @@ const KIND_SURFACE = {
 const COLLIDE_KINDS = new Set(['wall', 'gable', 'dormer_cheek', 'block', 'glazing']);
 const GROUND_KINDS = new Set(['slab', 'stair']);
 const HIGH_COLLIDE_KINDS = new Set(['stair', 'stair_structure']);
-const CUT_HIDDEN_KINDS = new Set(['ceiling', 'roof', 'dormer_roof', 'gable', 'dormer_cheek']);
+// Hidden on the isolated floor itself: ceilings and the whole roof assembly (surface, edge/fascia, ridge, gables, gutters,
+// downpipes). Roof parts are owned by the storey they cover (`cut_level`, from geometry, ADR 0033), not their plan level.
+const CUT_HIDDEN_KINDS = new Set(['ceiling', 'roof', 'dormer_roof', 'gable', 'dormer_cheek', 'roof_edge', 'rainwater', 'ridge']);
 // Used only when an older manifest has no "camera" block; the engine writes the real defaults.
 const DEFAULT_CAMERA = {
   walk_fov_deg: 75, walk_fov_mobile_deg: 80, orbit_fov_deg: 50, eye_height_m: 1.5,
@@ -326,7 +328,7 @@ async function main() {
     for (const o of meshes) {
       const d = o.userData.dsg;
       if (!d || cut === null) { o.visible = !o.userData.leafHidden; continue; }
-      const ord = levelOrder[d.level] ?? 0;
+      const ord = levelOrder[d.cut_level ?? d.level] ?? 0;
       o.visible = !o.userData.leafHidden && (ord < cut || (ord === cut && !CUT_HIDDEN_KINDS.has(d.kind)));
     }
     // furniture and every decorative / imported asset follow their level id (never their height): an isolated

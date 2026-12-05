@@ -101,12 +101,14 @@
  },
  "elements": {
   "DM01.cheeks": {
+   "cut_level": "LF",
    "kind": "dormer_cheek",
    "level": "GF",
    "phase": "new",
    "zone": "dormer"
   },
   "DM01.roof": {
+   "cut_level": "LF",
    "kind": "dormer_roof",
    "level": "GF",
    "phase": "new"
@@ -1015,116 +1017,138 @@
    "phase": "new"
   },
   "RF-BAY": {
+   "cut_level": "FF",
    "kind": "roof",
    "level": "GF",
    "phase": "new"
   },
   "RF-GFA": {
+   "cut_level": "FF",
    "kind": "roof",
    "level": "GF",
    "phase": "new"
   },
   "RF-GFA.edge": {
+   "cut_level": "FF",
    "kind": "roof_edge",
    "level": "GF",
    "phase": "new"
   },
   "RF-GFA.gable.1": {
+   "cut_level": "FF",
    "kind": "gable",
    "level": "GF",
    "phase": "new",
    "zone": "extension"
   },
   "RF-GFA.rainwater": {
+   "cut_level": "FF",
    "kind": "rainwater",
    "level": "GF",
    "phase": "new"
   },
   "RF-GFB": {
+   "cut_level": "GF",
    "kind": "roof",
    "level": "GF",
    "phase": "new"
   },
   "RF-GFB.edge": {
+   "cut_level": "GF",
    "kind": "roof_edge",
    "level": "GF",
    "phase": "new"
   },
   "RF-GFB.gable.1": {
+   "cut_level": "GF",
    "kind": "gable",
    "level": "GF",
    "phase": "new",
    "zone": "extension"
   },
   "RF-GFB.gable.3": {
+   "cut_level": "GF",
    "kind": "gable",
    "level": "GF",
    "phase": "new",
    "zone": "extension"
   },
   "RF-GFB.rainwater": {
+   "cut_level": "GF",
    "kind": "rainwater",
    "level": "GF",
    "phase": "new"
   },
   "RF-MAIN": {
+   "cut_level": "LF",
    "kind": "roof",
    "level": "GF",
    "phase": "new"
   },
   "RF-MAIN.edge": {
+   "cut_level": "LF",
    "kind": "roof_edge",
    "level": "GF",
    "phase": "new"
   },
   "RF-MAIN.gable.3": {
+   "cut_level": "LF",
    "kind": "gable",
    "level": "GF",
    "phase": "new",
    "zone": "extension"
   },
   "RF-MAIN.rainwater": {
+   "cut_level": "LF",
    "kind": "rainwater",
    "level": "GF",
    "phase": "new"
   },
   "RF-PORCH": {
+   "cut_level": "FF",
    "kind": "roof",
    "level": "GF",
    "phase": "new"
   },
   "RF-SIDE": {
+   "cut_level": "FF",
    "kind": "roof",
    "level": "FF",
    "phase": "new"
   },
   "RF-SIDE.edge": {
+   "cut_level": "FF",
    "kind": "roof_edge",
    "level": "FF",
    "phase": "new"
   },
   "RF-SIDE.gable.2": {
+   "cut_level": "FF",
    "kind": "gable",
    "level": "FF",
    "phase": "new",
    "zone": "extension"
   },
   "RF-SIDE.rainwater": {
+   "cut_level": "FF",
    "kind": "rainwater",
    "level": "FF",
    "phase": "new"
   },
   "RF-WARD": {
+   "cut_level": "FF",
    "kind": "roof",
    "level": "FF",
    "phase": "new"
   },
   "RF-WARD.edge": {
+   "cut_level": "FF",
    "kind": "roof_edge",
    "level": "FF",
    "phase": "new"
   },
   "RF-WARD.rainwater": {
+   "cut_level": "FF",
    "kind": "rainwater",
    "level": "FF",
    "phase": "new"
