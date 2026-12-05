@@ -8,6 +8,158 @@
    "camera": {
     "aspect": 1.781737,
     "eye_height_mm": 1500.0,
+    "hfov_deg": 114.303846,
+    "note": "Saved photo view pv-gf-r07-20261204213232",
+    "position": [
+     5.140704,
+     1.5,
+     0.177501
+    ],
+    "room": "GF-R07",
+    "target": [
+     5.498763,
+     1.5,
+     -1.790186
+    ]
+   },
+   "camera_id": "pv-gf-r07-20261204213232",
+   "fov_type": null,
+   "id": "pv-gf-r07-20261204213232",
+   "image": {
+    "format": "image/webp",
+    "thumb": "thumb/pv-gf-r07-20261204213232.webp",
+    "thumb_bytes": 4816,
+    "web": "web/pv-gf-r07-20261204213232.webp",
+    "web_bytes": 73872
+   },
+   "imported": {
+    "confidence": "high",
+    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
+    "label": "AI-enhanced illustration of the interactive model",
+    "match": "exact"
+   },
+   "level": "GF",
+   "order": null,
+   "property": "cousin-property",
+   "render": {
+    "engine": "AI-enhanced illustration of the interactive model",
+    "resolution": [
+     1536,
+     1024
+    ]
+   },
+   "room": "GF-R07",
+   "room_name": "Entrance porch",
+   "source": "imported",
+   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
+   "title": "Entrance porch · View 1"
+  },
+  {
+   "camera": {
+    "aspect": 1.781737,
+    "eye_height_mm": 1500.0,
+    "hfov_deg": 121.393362,
+    "note": "Saved photo view pv-site-20261204213514",
+    "position": [
+     7.824483,
+     1.5,
+     0.134088
+    ],
+    "room": "SITE",
+    "target": [
+     8.654865,
+     1.20231,
+     -1.660862
+    ]
+   },
+   "camera_id": "pv-site-20261204213514",
+   "camera_level": "Exterior",
+   "camera_room": "SITE",
+   "fov_type": null,
+   "id": "pv-site-20261204213514",
+   "image": {
+    "format": "image/webp",
+    "thumb": "thumb/pv-site-20261204213514.webp",
+    "thumb_bytes": 9518,
+    "web": "web/pv-site-20261204213514.webp",
+    "web_bytes": 186434
+   },
+   "imported": {
+    "confidence": "high",
+    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
+    "label": "AI-enhanced illustration of the interactive model",
+    "match": "exact"
+   },
+   "level": "GF",
+   "order": null,
+   "property": "cousin-property",
+   "render": {
+    "engine": "AI-enhanced illustration of the interactive model",
+    "resolution": [
+     1536,
+     1024
+    ]
+   },
+   "room": "GF-R03",
+   "room_name": "Reception 1",
+   "source": "imported",
+   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
+   "title": "Reception 1 · View 1"
+  },
+  {
+   "camera": {
+    "aspect": 1.781737,
+    "eye_height_mm": 1500.0,
+    "hfov_deg": 121.393362,
+    "note": "Saved photo view pv-gf-r03-20261204213450",
+    "position": [
+     7.201197,
+     1.5,
+     -5.19902
+    ],
+    "room": "GF-R03",
+    "target": [
+     8.103526,
+     1.20231,
+     -3.439138
+    ]
+   },
+   "camera_id": "pv-gf-r03-20261204213450",
+   "fov_type": null,
+   "id": "pv-gf-r03-20261204213450",
+   "image": {
+    "format": "image/webp",
+    "thumb": "thumb/pv-gf-r03-20261204213450.webp",
+    "thumb_bytes": 8350,
+    "web": "web/pv-gf-r03-20261204213450.webp",
+    "web_bytes": 152224
+   },
+   "imported": {
+    "confidence": "high",
+    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
+    "label": "AI-enhanced illustration of the interactive model",
+    "match": "exact"
+   },
+   "level": "GF",
+   "order": null,
+   "property": "cousin-property",
+   "render": {
+    "engine": "AI-enhanced illustration of the interactive model",
+    "resolution": [
+     1536,
+     1024
+    ]
+   },
+   "room": "GF-R03",
+   "room_name": "Reception 1",
+   "source": "imported",
+   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
+   "title": "Reception 1 · View 2"
+  },
+  {
+   "camera": {
+    "aspect": 1.781737,
+    "eye_height_mm": 1500.0,
     "hfov_deg": 121.393362,
     "note": "Saved photo view pv-gf-r02-20261204213400",
     "position": [
@@ -55,6 +207,208 @@
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
    "title": "Reception 2 · View 1"
+  },
+  {
+   "camera": {
+    "aspect": 1.781737,
+    "eye_height_mm": 1500.0,
+    "hfov_deg": 121.393362,
+    "note": "Saved photo view pv-site-20261204213625",
+    "position": [
+     5.284879,
+     1.5,
+     -5.515955
+    ],
+    "room": "SITE",
+    "target": [
+     6.560573,
+     1.20231,
+     -7.027241
+    ]
+   },
+   "camera_id": "pv-site-20261204213625",
+   "camera_level": "Exterior",
+   "camera_room": "SITE",
+   "fov_type": null,
+   "id": "pv-site-20261204213625",
+   "image": {
+    "format": "image/webp",
+    "thumb": "thumb/pv-site-20261204213625.webp",
+    "thumb_bytes": 9764,
+    "web": "web/pv-site-20261204213625.webp",
+    "web_bytes": 171658
+   },
+   "imported": {
+    "confidence": "high",
+    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
+    "label": "AI-enhanced illustration of the interactive model",
+    "match": "exact"
+   },
+   "level": "GF",
+   "order": null,
+   "property": "cousin-property",
+   "render": {
+    "engine": "AI-enhanced illustration of the interactive model",
+    "resolution": [
+     1536,
+     1024
+    ]
+   },
+   "room": "GF-R06",
+   "room_name": "Kitchen / dining / family",
+   "source": "imported",
+   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
+   "title": "Kitchen / dining / family · View 1"
+  },
+  {
+   "camera": {
+    "aspect": 1.781737,
+    "eye_height_mm": 1500.0,
+    "hfov_deg": 121.393362,
+    "note": "Saved photo view pv-gf-r06-20261204213537",
+    "position": [
+     5.021218,
+     1.5,
+     -5.80708
+    ],
+    "room": "GF-R06",
+    "target": [
+     3.952145,
+     1.20231,
+     -7.47095
+    ]
+   },
+   "camera_id": "pv-gf-r06-20261204213537",
+   "fov_type": null,
+   "id": "pv-gf-r06-20261204213537",
+   "image": {
+    "format": "image/webp",
+    "thumb": "thumb/pv-gf-r06-20261204213537.webp",
+    "thumb_bytes": 13106,
+    "web": "web/pv-gf-r06-20261204213537.webp",
+    "web_bytes": 244466
+   },
+   "imported": {
+    "confidence": "high",
+    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
+    "label": "AI-enhanced illustration of the interactive model",
+    "match": "exact"
+   },
+   "level": "GF",
+   "order": null,
+   "property": "cousin-property",
+   "render": {
+    "engine": "AI-enhanced illustration of the interactive model",
+    "resolution": [
+     1536,
+     1024
+    ]
+   },
+   "room": "GF-R06",
+   "room_name": "Kitchen / dining / family",
+   "source": "imported",
+   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
+   "title": "Kitchen / dining / family · View 2"
+  },
+  {
+   "camera": {
+    "aspect": 1.781737,
+    "eye_height_mm": 1500.0,
+    "hfov_deg": 121.393362,
+    "note": "Saved photo view pv-gf-r06-20261204213647",
+    "position": [
+     5.862157,
+     1.5,
+     -10.25629
+    ],
+    "room": "GF-R06",
+    "target": [
+     7.32981,
+     1.20231,
+     -8.930629
+    ]
+   },
+   "camera_id": "pv-gf-r06-20261204213647",
+   "fov_type": null,
+   "id": "pv-gf-r06-20261204213647",
+   "image": {
+    "format": "image/webp",
+    "thumb": "thumb/pv-gf-r06-20261204213647.webp",
+    "thumb_bytes": 9080,
+    "web": "web/pv-gf-r06-20261204213647.webp",
+    "web_bytes": 167930
+   },
+   "imported": {
+    "confidence": "high",
+    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
+    "label": "AI-enhanced illustration of the interactive model",
+    "match": "exact"
+   },
+   "level": "GF",
+   "order": null,
+   "property": "cousin-property",
+   "render": {
+    "engine": "AI-enhanced illustration of the interactive model",
+    "resolution": [
+     1536,
+     1024
+    ]
+   },
+   "room": "GF-R06",
+   "room_name": "Kitchen / dining / family",
+   "source": "imported",
+   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
+   "title": "Kitchen / dining / family · View 3"
+  },
+  {
+   "camera": {
+    "aspect": 1.781737,
+    "eye_height_mm": 1500.0,
+    "hfov_deg": 121.393362,
+    "note": "Saved photo view pv-gf-r06-20261204213559",
+    "position": [
+     4.893147,
+     1.5,
+     -10.871668
+    ],
+    "room": "GF-R06",
+    "target": [
+     3.217517,
+     1.20231,
+     -9.821124
+    ]
+   },
+   "camera_id": "pv-gf-r06-20261204213559",
+   "fov_type": null,
+   "id": "pv-gf-r06-20261204213559",
+   "image": {
+    "format": "image/webp",
+    "thumb": "thumb/pv-gf-r06-20261204213559.webp",
+    "thumb_bytes": 8656,
+    "web": "web/pv-gf-r06-20261204213559.webp",
+    "web_bytes": 146896
+   },
+   "imported": {
+    "confidence": "high",
+    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
+    "label": "AI-enhanced illustration of the interactive model",
+    "match": "exact"
+   },
+   "level": "GF",
+   "order": null,
+   "property": "cousin-property",
+   "render": {
+    "engine": "AI-enhanced illustration of the interactive model",
+    "resolution": [
+     1536,
+     1024
+    ]
+   },
+   "room": "GF-R06",
+   "room_name": "Kitchen / dining / family",
+   "source": "imported",
+   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
+   "title": "Kitchen / dining / family · View 4"
   },
   {
    "camera": {
@@ -113,28 +467,28 @@
     "aspect": 1.781737,
     "eye_height_mm": 1500.0,
     "hfov_deg": 121.393362,
-    "note": "Saved photo view pv-gf-r03-20261204213450",
+    "note": "Saved photo view pv-ff-r04-20261204214009",
     "position": [
-     7.201197,
-     1.5,
-     -5.19902
+     4.84465,
+     4.05,
+     -0.535036
     ],
-    "room": "GF-R03",
+    "room": "FF-R04",
     "target": [
-     8.103526,
-     1.20231,
-     -3.439138
+     6.289717,
+     3.743216,
+     -1.883244
     ]
    },
-   "camera_id": "pv-gf-r03-20261204213450",
+   "camera_id": "pv-ff-r04-20261204214009",
    "fov_type": null,
-   "id": "pv-gf-r03-20261204213450",
+   "id": "pv-ff-r04-20261204214009",
    "image": {
     "format": "image/webp",
-    "thumb": "thumb/pv-gf-r03-20261204213450.webp",
-    "thumb_bytes": 8350,
-    "web": "web/pv-gf-r03-20261204213450.webp",
-    "web_bytes": 152224
+    "thumb": "thumb/pv-ff-r04-20261204214009.webp",
+    "thumb_bytes": 8094,
+    "web": "web/pv-ff-r04-20261204214009.webp",
+    "web_bytes": 126328
    },
    "imported": {
     "confidence": "high",
@@ -142,7 +496,7 @@
     "label": "AI-enhanced illustration of the interactive model",
     "match": "exact"
    },
-   "level": "GF",
+   "level": "FF",
    "order": null,
    "property": "cousin-property",
    "render": {
@@ -152,211 +506,11 @@
      1024
     ]
    },
-   "room": "GF-R03",
-   "room_name": "Reception 1",
+   "room": "FF-R04",
+   "room_name": "Landing",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Reception 1 — view 1"
-  },
-  {
-   "camera": {
-    "aspect": 1.781737,
-    "eye_height_mm": 1500.0,
-    "hfov_deg": 121.393362,
-    "note": "Saved photo view pv-gf-r06-20261204213537",
-    "position": [
-     5.021218,
-     1.5,
-     -5.80708
-    ],
-    "room": "GF-R06",
-    "target": [
-     3.952145,
-     1.20231,
-     -7.47095
-    ]
-   },
-   "camera_id": "pv-gf-r06-20261204213537",
-   "fov_type": null,
-   "id": "pv-gf-r06-20261204213537",
-   "image": {
-    "format": "image/webp",
-    "thumb": "thumb/pv-gf-r06-20261204213537.webp",
-    "thumb_bytes": 13106,
-    "web": "web/pv-gf-r06-20261204213537.webp",
-    "web_bytes": 244466
-   },
-   "imported": {
-    "confidence": "high",
-    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
-    "label": "AI-enhanced illustration of the interactive model",
-    "match": "exact"
-   },
-   "level": "GF",
-   "order": null,
-   "property": "cousin-property",
-   "render": {
-    "engine": "AI-enhanced illustration of the interactive model",
-    "resolution": [
-     1536,
-     1024
-    ]
-   },
-   "room": "GF-R06",
-   "room_name": "Kitchen / dining / family",
-   "source": "imported",
-   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Kitchen / dining / family — view 1"
-  },
-  {
-   "camera": {
-    "aspect": 1.781737,
-    "eye_height_mm": 1500.0,
-    "hfov_deg": 121.393362,
-    "note": "Saved photo view pv-gf-r06-20261204213559",
-    "position": [
-     4.893147,
-     1.5,
-     -10.871668
-    ],
-    "room": "GF-R06",
-    "target": [
-     3.217517,
-     1.20231,
-     -9.821124
-    ]
-   },
-   "camera_id": "pv-gf-r06-20261204213559",
-   "fov_type": null,
-   "id": "pv-gf-r06-20261204213559",
-   "image": {
-    "format": "image/webp",
-    "thumb": "thumb/pv-gf-r06-20261204213559.webp",
-    "thumb_bytes": 8656,
-    "web": "web/pv-gf-r06-20261204213559.webp",
-    "web_bytes": 146896
-   },
-   "imported": {
-    "confidence": "high",
-    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
-    "label": "AI-enhanced illustration of the interactive model",
-    "match": "exact"
-   },
-   "level": "GF",
-   "order": null,
-   "property": "cousin-property",
-   "render": {
-    "engine": "AI-enhanced illustration of the interactive model",
-    "resolution": [
-     1536,
-     1024
-    ]
-   },
-   "room": "GF-R06",
-   "room_name": "Kitchen / dining / family",
-   "source": "imported",
-   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Kitchen / dining / family — view 2"
-  },
-  {
-   "camera": {
-    "aspect": 1.781737,
-    "eye_height_mm": 1500.0,
-    "hfov_deg": 121.393362,
-    "note": "Saved photo view pv-gf-r06-20261204213647",
-    "position": [
-     5.862157,
-     1.5,
-     -10.25629
-    ],
-    "room": "GF-R06",
-    "target": [
-     7.32981,
-     1.20231,
-     -8.930629
-    ]
-   },
-   "camera_id": "pv-gf-r06-20261204213647",
-   "fov_type": null,
-   "id": "pv-gf-r06-20261204213647",
-   "image": {
-    "format": "image/webp",
-    "thumb": "thumb/pv-gf-r06-20261204213647.webp",
-    "thumb_bytes": 9080,
-    "web": "web/pv-gf-r06-20261204213647.webp",
-    "web_bytes": 167930
-   },
-   "imported": {
-    "confidence": "high",
-    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
-    "label": "AI-enhanced illustration of the interactive model",
-    "match": "exact"
-   },
-   "level": "GF",
-   "order": null,
-   "property": "cousin-property",
-   "render": {
-    "engine": "AI-enhanced illustration of the interactive model",
-    "resolution": [
-     1536,
-     1024
-    ]
-   },
-   "room": "GF-R06",
-   "room_name": "Kitchen / dining / family",
-   "source": "imported",
-   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Kitchen / dining / family — view 3"
-  },
-  {
-   "camera": {
-    "aspect": 1.781737,
-    "eye_height_mm": 1500.0,
-    "hfov_deg": 114.303846,
-    "note": "Saved photo view pv-gf-r07-20261204213232",
-    "position": [
-     5.140704,
-     1.5,
-     0.177501
-    ],
-    "room": "GF-R07",
-    "target": [
-     5.498763,
-     1.5,
-     -1.790186
-    ]
-   },
-   "camera_id": "pv-gf-r07-20261204213232",
-   "fov_type": null,
-   "id": "pv-gf-r07-20261204213232",
-   "image": {
-    "format": "image/webp",
-    "thumb": "thumb/pv-gf-r07-20261204213232.webp",
-    "thumb_bytes": 4816,
-    "web": "web/pv-gf-r07-20261204213232.webp",
-    "web_bytes": 73872
-   },
-   "imported": {
-    "confidence": "high",
-    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
-    "label": "AI-enhanced illustration of the interactive model",
-    "match": "exact"
-   },
-   "level": "GF",
-   "order": null,
-   "property": "cousin-property",
-   "render": {
-    "engine": "AI-enhanced illustration of the interactive model",
-    "resolution": [
-     1536,
-     1024
-    ]
-   },
-   "room": "GF-R07",
-   "room_name": "Entrance porch",
-   "source": "imported",
-   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Entrance porch — view 1"
+   "title": "Landing · View 1"
   },
   {
    "camera": {
@@ -406,57 +560,7 @@
    "room_name": "Master bedroom",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Master bedroom — view 1"
-  },
-  {
-   "camera": {
-    "aspect": 1.781737,
-    "eye_height_mm": 1500.0,
-    "hfov_deg": 121.393362,
-    "note": "Saved photo view pv-ff-r02-20261204213837",
-    "position": [
-     3.402899,
-     4.05,
-     -4.833627
-    ],
-    "room": "FF-R02",
-    "target": [
-     1.914532,
-     3.268217,
-     -3.750309
-    ]
-   },
-   "camera_id": "pv-ff-r02-20261204213837",
-   "fov_type": null,
-   "id": "pv-ff-r02-20261204213837",
-   "image": {
-    "format": "image/webp",
-    "thumb": "thumb/pv-ff-r02-20261204213837.webp",
-    "thumb_bytes": 6330,
-    "web": "web/pv-ff-r02-20261204213837.webp",
-    "web_bytes": 168330
-   },
-   "imported": {
-    "confidence": "high",
-    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
-    "label": "AI-enhanced illustration of the interactive model",
-    "match": "exact"
-   },
-   "level": "FF",
-   "order": null,
-   "property": "cousin-property",
-   "render": {
-    "engine": "AI-enhanced illustration of the interactive model",
-    "resolution": [
-     1536,
-     1024
-    ]
-   },
-   "room": "FF-R02",
-   "room_name": "Master bedroom",
-   "source": "imported",
-   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Master bedroom — view 2"
+   "title": "Master bedroom · View 1"
   },
   {
    "camera": {
@@ -506,35 +610,35 @@
    "room_name": "Master bedroom",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Master bedroom — view 3"
+   "title": "Master bedroom · View 2"
   },
   {
    "camera": {
     "aspect": 1.781737,
     "eye_height_mm": 1500.0,
     "hfov_deg": 121.393362,
-    "note": "Saved photo view pv-ff-r04-20261204214009",
+    "note": "Saved photo view pv-ff-r02-20261204213837",
     "position": [
-     4.84465,
+     3.402899,
      4.05,
-     -0.535036
+     -4.833627
     ],
-    "room": "FF-R04",
+    "room": "FF-R02",
     "target": [
-     6.289717,
-     3.743216,
-     -1.883244
+     1.914532,
+     3.268217,
+     -3.750309
     ]
    },
-   "camera_id": "pv-ff-r04-20261204214009",
+   "camera_id": "pv-ff-r02-20261204213837",
    "fov_type": null,
-   "id": "pv-ff-r04-20261204214009",
+   "id": "pv-ff-r02-20261204213837",
    "image": {
     "format": "image/webp",
-    "thumb": "thumb/pv-ff-r04-20261204214009.webp",
-    "thumb_bytes": 8094,
-    "web": "web/pv-ff-r04-20261204214009.webp",
-    "web_bytes": 126328
+    "thumb": "thumb/pv-ff-r02-20261204213837.webp",
+    "thumb_bytes": 6330,
+    "web": "web/pv-ff-r02-20261204213837.webp",
+    "web_bytes": 168330
    },
    "imported": {
     "confidence": "high",
@@ -552,11 +656,63 @@
      1024
     ]
    },
-   "room": "FF-R04",
-   "room_name": "Landing",
+   "room": "FF-R02",
+   "room_name": "Master bedroom",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Landing — view 1"
+   "title": "Master bedroom · View 3"
+  },
+  {
+   "camera": {
+    "aspect": 1.781737,
+    "eye_height_mm": 4050.0,
+    "hfov_deg": 121.393362,
+    "note": "Saved photo view pv-site-20261204213943",
+    "position": [
+     6.744307,
+     4.05,
+     -0.747162
+    ],
+    "room": "SITE",
+    "target": [
+     8.46661,
+     3.339839,
+     -1.474723
+    ]
+   },
+   "camera_id": "pv-site-20261204213943",
+   "camera_level": "Exterior",
+   "camera_room": "SITE",
+   "fov_type": null,
+   "id": "pv-site-20261204213943",
+   "image": {
+    "format": "image/webp",
+    "thumb": "thumb/pv-site-20261204213943.webp",
+    "thumb_bytes": 5936,
+    "web": "web/pv-site-20261204213943.webp",
+    "web_bytes": 146972
+   },
+   "imported": {
+    "confidence": "high",
+    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
+    "label": "AI-enhanced illustration of the interactive model",
+    "match": "exact"
+   },
+   "level": "FF",
+   "order": null,
+   "property": "cousin-property",
+   "render": {
+    "engine": "AI-enhanced illustration of the interactive model",
+    "resolution": [
+     1536,
+     1024
+    ]
+   },
+   "room": "FF-R06",
+   "room_name": "Bedroom 2",
+   "source": "imported",
+   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
+   "title": "Bedroom 2 · View 1"
   },
   {
    "camera": {
@@ -606,361 +762,7 @@
    "room_name": "Bedroom 3",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Bedroom 3 — view 1"
-  },
-  {
-   "camera": {
-    "aspect": 1.781737,
-    "eye_height_mm": 1500.0,
-    "hfov_deg": 121.393362,
-    "note": "Saved photo view pv-lf-r01-20261204214155",
-    "position": [
-     5.105073,
-     6.6,
-     -4.019846
-    ],
-    "room": "LF-R01",
-    "target": [
-     3.455463,
-     6.275047,
-     -2.936706
-    ]
-   },
-   "camera_id": "pv-lf-r01-20261204214155",
-   "fov_type": null,
-   "id": "pv-lf-r01-20261204214155",
-   "image": {
-    "format": "image/webp",
-    "thumb": "thumb/pv-lf-r01-20261204214155.webp",
-    "thumb_bytes": 5654,
-    "web": "web/pv-lf-r01-20261204214155.webp",
-    "web_bytes": 146342
-   },
-   "imported": {
-    "confidence": "high",
-    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
-    "label": "AI-enhanced illustration of the interactive model",
-    "match": "exact"
-   },
-   "level": "LF",
-   "order": null,
-   "property": "cousin-property",
-   "render": {
-    "engine": "AI-enhanced illustration of the interactive model",
-    "resolution": [
-     1536,
-     1024
-    ]
-   },
-   "room": "LF-R01",
-   "room_name": "Loft bedroom 4",
-   "source": "imported",
-   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Loft bedroom 4 — view 1"
-  },
-  {
-   "camera": {
-    "aspect": 1.781737,
-    "eye_height_mm": 1500.0,
-    "hfov_deg": 121.393362,
-    "note": "Saved photo view pv-lf-r01-20261204214230",
-    "position": [
-     2.730036,
-     6.6,
-     -1.581181
-    ],
-    "room": "LF-R01",
-    "target": [
-     3.736983,
-     5.787402,
-     -3.10622
-    ]
-   },
-   "camera_id": "pv-lf-r01-20261204214230",
-   "fov_type": null,
-   "id": "pv-lf-r01-20261204214230",
-   "image": {
-    "format": "image/webp",
-    "thumb": "thumb/pv-lf-r01-20261204214230.webp",
-    "thumb_bytes": 7232,
-    "web": "web/pv-lf-r01-20261204214230.webp",
-    "web_bytes": 181184
-   },
-   "imported": {
-    "confidence": "high",
-    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
-    "label": "AI-enhanced illustration of the interactive model",
-    "match": "exact"
-   },
-   "level": "LF",
-   "order": null,
-   "property": "cousin-property",
-   "render": {
-    "engine": "AI-enhanced illustration of the interactive model",
-    "resolution": [
-     1536,
-     1024
-    ]
-   },
-   "room": "LF-R01",
-   "room_name": "Loft bedroom 4",
-   "source": "imported",
-   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Loft bedroom 4 — view 2"
-  },
-  {
-   "camera": {
-    "aspect": 1.781737,
-    "eye_height_mm": 1500.0,
-    "hfov_deg": 121.393362,
-    "note": "Saved photo view pv-lf-r02-20261204214105",
-    "position": [
-     7.414114,
-     6.6,
-     -4.927432
-    ],
-    "room": "LF-R02",
-    "target": [
-     8.760017,
-     6.275047,
-     -3.484189
-    ]
-   },
-   "camera_id": "pv-lf-r02-20261204214105",
-   "fov_type": null,
-   "id": "pv-lf-r02-20261204214105",
-   "image": {
-    "format": "image/webp",
-    "thumb": "thumb/pv-lf-r02-20261204214105.webp",
-    "thumb_bytes": 5660,
-    "web": "web/pv-lf-r02-20261204214105.webp",
-    "web_bytes": 148612
-   },
-   "imported": {
-    "confidence": "high",
-    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
-    "label": "AI-enhanced illustration of the interactive model",
-    "match": "exact"
-   },
-   "level": "LF",
-   "order": null,
-   "property": "cousin-property",
-   "render": {
-    "engine": "AI-enhanced illustration of the interactive model",
-    "resolution": [
-     1536,
-     1024
-    ]
-   },
-   "room": "LF-R02",
-   "room_name": "Loft bedroom 5",
-   "source": "imported",
-   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Loft bedroom 5 — view 1"
-  },
-  {
-   "camera": {
-    "aspect": 1.781737,
-    "eye_height_mm": 1500.0,
-    "hfov_deg": 121.393362,
-    "note": "Saved photo view pv-lf-r02-20261204214130",
-    "position": [
-     7.725363,
-     6.6,
-     -1.585449
-    ],
-    "room": "LF-R02",
-    "target": [
-     8.179063,
-     6.275047,
-     -3.506012
-    ]
-   },
-   "camera_id": "pv-lf-r02-20261204214130",
-   "fov_type": null,
-   "id": "pv-lf-r02-20261204214130",
-   "image": {
-    "format": "image/webp",
-    "thumb": "thumb/pv-lf-r02-20261204214130.webp",
-    "thumb_bytes": 5668,
-    "web": "web/pv-lf-r02-20261204214130.webp",
-    "web_bytes": 109196
-   },
-   "imported": {
-    "confidence": "high",
-    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
-    "label": "AI-enhanced illustration of the interactive model",
-    "match": "exact"
-   },
-   "level": "LF",
-   "order": null,
-   "property": "cousin-property",
-   "render": {
-    "engine": "AI-enhanced illustration of the interactive model",
-    "resolution": [
-     1536,
-     1024
-    ]
-   },
-   "room": "LF-R02",
-   "room_name": "Loft bedroom 5",
-   "source": "imported",
-   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Loft bedroom 5 — view 2"
-  },
-  {
-   "camera": {
-    "aspect": 1.781737,
-    "eye_height_mm": 1500.0,
-    "hfov_deg": 121.393362,
-    "note": "Saved photo view pv-site-20261204213514",
-    "position": [
-     7.824483,
-     1.5,
-     0.134088
-    ],
-    "room": "SITE",
-    "target": [
-     8.654865,
-     1.20231,
-     -1.660862
-    ]
-   },
-   "camera_id": "pv-site-20261204213514",
-   "camera_level": "Exterior",
-   "camera_room": "SITE",
-   "fov_type": null,
-   "id": "pv-site-20261204213514",
-   "image": {
-    "format": "image/webp",
-    "thumb": "thumb/pv-site-20261204213514.webp",
-    "thumb_bytes": 9518,
-    "web": "web/pv-site-20261204213514.webp",
-    "web_bytes": 186434
-   },
-   "imported": {
-    "confidence": "high",
-    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
-    "label": "AI-enhanced illustration of the interactive model",
-    "match": "exact"
-   },
-   "level": "GF",
-   "order": null,
-   "property": "cousin-property",
-   "render": {
-    "engine": "AI-enhanced illustration of the interactive model",
-    "resolution": [
-     1536,
-     1024
-    ]
-   },
-   "room": "GF-R03",
-   "room_name": "Reception 1",
-   "source": "imported",
-   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Reception 1 · View 2"
-  },
-  {
-   "camera": {
-    "aspect": 1.781737,
-    "eye_height_mm": 1500.0,
-    "hfov_deg": 121.393362,
-    "note": "Saved photo view pv-site-20261204213625",
-    "position": [
-     5.284879,
-     1.5,
-     -5.515955
-    ],
-    "room": "SITE",
-    "target": [
-     6.560573,
-     1.20231,
-     -7.027241
-    ]
-   },
-   "camera_id": "pv-site-20261204213625",
-   "camera_level": "Exterior",
-   "camera_room": "SITE",
-   "fov_type": null,
-   "id": "pv-site-20261204213625",
-   "image": {
-    "format": "image/webp",
-    "thumb": "thumb/pv-site-20261204213625.webp",
-    "thumb_bytes": 9764,
-    "web": "web/pv-site-20261204213625.webp",
-    "web_bytes": 171658
-   },
-   "imported": {
-    "confidence": "high",
-    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
-    "label": "AI-enhanced illustration of the interactive model",
-    "match": "exact"
-   },
-   "level": "GF",
-   "order": null,
-   "property": "cousin-property",
-   "render": {
-    "engine": "AI-enhanced illustration of the interactive model",
-    "resolution": [
-     1536,
-     1024
-    ]
-   },
-   "room": "GF-R06",
-   "room_name": "Kitchen / dining / family",
-   "source": "imported",
-   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Kitchen / dining / family · View 4"
-  },
-  {
-   "camera": {
-    "aspect": 1.781737,
-    "eye_height_mm": 1490.0,
-    "hfov_deg": 121.393362,
-    "note": "Saved photo view pv-site-20261204213707",
-    "position": [
-     7.019122,
-     1.49,
-     -14.948974
-    ],
-    "room": "SITE",
-    "target": [
-     6.655564,
-     1.19231,
-     -13.004956
-    ]
-   },
-   "camera_id": "pv-site-20261204213707",
-   "fov_type": null,
-   "id": "pv-site-20261204213707",
-   "image": {
-    "format": "image/webp",
-    "thumb": "thumb/pv-site-20261204213707.webp",
-    "thumb_bytes": 11530,
-    "web": "web/pv-site-20261204213707.webp",
-    "web_bytes": 255888
-   },
-   "imported": {
-    "confidence": "high",
-    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
-    "label": "AI-enhanced illustration of the interactive model",
-    "match": "exact"
-   },
-   "level": "Exterior",
-   "order": null,
-   "property": "cousin-property",
-   "render": {
-    "engine": "AI-enhanced illustration of the interactive model",
-    "resolution": [
-     1536,
-     1024
-    ]
-   },
-   "room": "SITE",
-   "room_name": "Garden and exterior",
-   "source": "imported",
-   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Garden and exterior — view 3"
+   "title": "Bedroom 3 · View 1"
   },
   {
    "camera": {
@@ -1017,32 +819,30 @@
   {
    "camera": {
     "aspect": 1.781737,
-    "eye_height_mm": 4050.0,
+    "eye_height_mm": 1500.0,
     "hfov_deg": 121.393362,
-    "note": "Saved photo view pv-site-20261204213943",
+    "note": "Saved photo view pv-lf-r01-20261204214230",
     "position": [
-     6.744307,
-     4.05,
-     -0.747162
+     2.730036,
+     6.6,
+     -1.581181
     ],
-    "room": "SITE",
+    "room": "LF-R01",
     "target": [
-     8.46661,
-     3.339839,
-     -1.474723
+     3.736983,
+     5.787402,
+     -3.10622
     ]
    },
-   "camera_id": "pv-site-20261204213943",
-   "camera_level": "Exterior",
-   "camera_room": "SITE",
+   "camera_id": "pv-lf-r01-20261204214230",
    "fov_type": null,
-   "id": "pv-site-20261204213943",
+   "id": "pv-lf-r01-20261204214230",
    "image": {
     "format": "image/webp",
-    "thumb": "thumb/pv-site-20261204213943.webp",
-    "thumb_bytes": 5936,
-    "web": "web/pv-site-20261204213943.webp",
-    "web_bytes": 146972
+    "thumb": "thumb/pv-lf-r01-20261204214230.webp",
+    "thumb_bytes": 7232,
+    "web": "web/pv-lf-r01-20261204214230.webp",
+    "web_bytes": 181184
    },
    "imported": {
     "confidence": "high",
@@ -1050,7 +850,7 @@
     "label": "AI-enhanced illustration of the interactive model",
     "match": "exact"
    },
-   "level": "FF",
+   "level": "LF",
    "order": null,
    "property": "cousin-property",
    "render": {
@@ -1060,11 +860,211 @@
      1024
     ]
    },
-   "room": "FF-R06",
-   "room_name": "Bedroom 2",
+   "room": "LF-R01",
+   "room_name": "Loft bedroom 4",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Bedroom 2 · View 1"
+   "title": "Loft bedroom 4 · View 1"
+  },
+  {
+   "camera": {
+    "aspect": 1.781737,
+    "eye_height_mm": 1500.0,
+    "hfov_deg": 121.393362,
+    "note": "Saved photo view pv-lf-r01-20261204214155",
+    "position": [
+     5.105073,
+     6.6,
+     -4.019846
+    ],
+    "room": "LF-R01",
+    "target": [
+     3.455463,
+     6.275047,
+     -2.936706
+    ]
+   },
+   "camera_id": "pv-lf-r01-20261204214155",
+   "fov_type": null,
+   "id": "pv-lf-r01-20261204214155",
+   "image": {
+    "format": "image/webp",
+    "thumb": "thumb/pv-lf-r01-20261204214155.webp",
+    "thumb_bytes": 5654,
+    "web": "web/pv-lf-r01-20261204214155.webp",
+    "web_bytes": 146342
+   },
+   "imported": {
+    "confidence": "high",
+    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
+    "label": "AI-enhanced illustration of the interactive model",
+    "match": "exact"
+   },
+   "level": "LF",
+   "order": null,
+   "property": "cousin-property",
+   "render": {
+    "engine": "AI-enhanced illustration of the interactive model",
+    "resolution": [
+     1536,
+     1024
+    ]
+   },
+   "room": "LF-R01",
+   "room_name": "Loft bedroom 4",
+   "source": "imported",
+   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
+   "title": "Loft bedroom 4 · View 2"
+  },
+  {
+   "camera": {
+    "aspect": 1.781737,
+    "eye_height_mm": 1500.0,
+    "hfov_deg": 121.393362,
+    "note": "Saved photo view pv-lf-r02-20261204214130",
+    "position": [
+     7.725363,
+     6.6,
+     -1.585449
+    ],
+    "room": "LF-R02",
+    "target": [
+     8.179063,
+     6.275047,
+     -3.506012
+    ]
+   },
+   "camera_id": "pv-lf-r02-20261204214130",
+   "fov_type": null,
+   "id": "pv-lf-r02-20261204214130",
+   "image": {
+    "format": "image/webp",
+    "thumb": "thumb/pv-lf-r02-20261204214130.webp",
+    "thumb_bytes": 5668,
+    "web": "web/pv-lf-r02-20261204214130.webp",
+    "web_bytes": 109196
+   },
+   "imported": {
+    "confidence": "high",
+    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
+    "label": "AI-enhanced illustration of the interactive model",
+    "match": "exact"
+   },
+   "level": "LF",
+   "order": null,
+   "property": "cousin-property",
+   "render": {
+    "engine": "AI-enhanced illustration of the interactive model",
+    "resolution": [
+     1536,
+     1024
+    ]
+   },
+   "room": "LF-R02",
+   "room_name": "Loft bedroom 5",
+   "source": "imported",
+   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
+   "title": "Loft bedroom 5 · View 1"
+  },
+  {
+   "camera": {
+    "aspect": 1.781737,
+    "eye_height_mm": 1500.0,
+    "hfov_deg": 121.393362,
+    "note": "Saved photo view pv-lf-r02-20261204214105",
+    "position": [
+     7.414114,
+     6.6,
+     -4.927432
+    ],
+    "room": "LF-R02",
+    "target": [
+     8.760017,
+     6.275047,
+     -3.484189
+    ]
+   },
+   "camera_id": "pv-lf-r02-20261204214105",
+   "fov_type": null,
+   "id": "pv-lf-r02-20261204214105",
+   "image": {
+    "format": "image/webp",
+    "thumb": "thumb/pv-lf-r02-20261204214105.webp",
+    "thumb_bytes": 5660,
+    "web": "web/pv-lf-r02-20261204214105.webp",
+    "web_bytes": 148612
+   },
+   "imported": {
+    "confidence": "high",
+    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
+    "label": "AI-enhanced illustration of the interactive model",
+    "match": "exact"
+   },
+   "level": "LF",
+   "order": null,
+   "property": "cousin-property",
+   "render": {
+    "engine": "AI-enhanced illustration of the interactive model",
+    "resolution": [
+     1536,
+     1024
+    ]
+   },
+   "room": "LF-R02",
+   "room_name": "Loft bedroom 5",
+   "source": "imported",
+   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
+   "title": "Loft bedroom 5 · View 2"
+  },
+  {
+   "camera": {
+    "aspect": 1.781737,
+    "eye_height_mm": 1490.0,
+    "hfov_deg": 121.393362,
+    "note": "Saved photo view pv-site-20261204213707",
+    "position": [
+     7.019122,
+     1.49,
+     -14.948974
+    ],
+    "room": "SITE",
+    "target": [
+     6.655564,
+     1.19231,
+     -13.004956
+    ]
+   },
+   "camera_id": "pv-site-20261204213707",
+   "fov_type": null,
+   "id": "pv-site-20261204213707",
+   "image": {
+    "format": "image/webp",
+    "thumb": "thumb/pv-site-20261204213707.webp",
+    "thumb_bytes": 11530,
+    "web": "web/pv-site-20261204213707.webp",
+    "web_bytes": 255888
+   },
+   "imported": {
+    "confidence": "high",
+    "disclaimer": "Illustration only. AI-enhanced from a screenshot of the interactive model at this exact camera; furniture, finishes and lighting may differ from the model. Not measured or approved.",
+    "label": "AI-enhanced illustration of the interactive model",
+    "match": "exact"
+   },
+   "level": "Exterior",
+   "order": null,
+   "property": "cousin-property",
+   "render": {
+    "engine": "AI-enhanced illustration of the interactive model",
+    "resolution": [
+     1536,
+     1024
+    ]
+   },
+   "room": "SITE",
+   "room_name": "Garden and exterior",
+   "source": "imported",
+   "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
+   "title": "Garden and exterior · View 1"
   }
  ]
 }
