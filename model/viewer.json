@@ -89,6 +89,8 @@
   "internal_door_leaves": [
    "FF-D01",
    "FF-D02",
+   "FF-D03",
+   "FF-D04",
    "GF-D03",
    "GF-D04",
    "GF-D05"
@@ -330,8 +332,7 @@
   "FF-W12": {
    "kind": "wall",
    "level": "FF",
-   "phase": "new",
-   "zone": "extension"
+   "phase": "new"
   },
   "FF-W13": {
    "kind": "wall",
@@ -734,8 +735,7 @@
   "GF-W21": {
    "kind": "wall",
    "level": "GF",
-   "phase": "new",
-   "zone": "extension"
+   "phase": "new"
   },
   "GF-W22": {
    "kind": "wall",
@@ -4290,7 +4290,7 @@
  "model": {
   "file": "model.glb",
   "mapping": "glTF (x, y, z) = plan (X, Z, -Y)",
-  "sha256": "c778c72a0bbd6d4d2ec2cebfab68a4fc46101a130e26891f23d66eae9f53eeae",
+  "sha256": "36782bfdfcff23241d1fba11f2baeb5ec3345ea65d54b3a15722b338e51b7572",
   "units": "m",
   "up_axis": "Y"
  },

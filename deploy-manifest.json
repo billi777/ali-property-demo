@@ -254,14 +254,14 @@
    "sha256": "4c28e49a4a88f8844d280f1c5ec9cefb5308542e85b635357ba7929f3e94e8d6"
   },
   {
-   "bytes": 558732,
+   "bytes": 558224,
    "path": "model/model.glb",
-   "sha256": "c778c72a0bbd6d4d2ec2cebfab68a4fc46101a130e26891f23d66eae9f53eeae"
+   "sha256": "36782bfdfcff23241d1fba11f2baeb5ec3345ea65d54b3a15722b338e51b7572"
   },
   {
-   "bytes": 245137,
+   "bytes": 245115,
    "path": "model/viewer.json",
-   "sha256": "190e3ab0a6068a95914c97996371ab6bbca69cbfdeb942402d7dee823aaf285b"
+   "sha256": "0f6df807189b09a95e85b4bbf0f9f3576eba99f340908bafacf882b0a473949c"
   },
   {
    "bytes": 6070,
@@ -596,7 +596,7 @@
  ],
  "format": "dsg-deploy-package/1",
  "label": "PRELIMINARY",
- "model_sha256": "c778c72a0bbd6d4d2ec2cebfab68a4fc46101a130e26891f23d66eae9f53eeae",
+ "model_sha256": "36782bfdfcff23241d1fba11f2baeb5ec3345ea65d54b3a15722b338e51b7572",
  "state": "proposed",
  "target": "ali-property-demo"
 }
