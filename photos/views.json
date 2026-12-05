@@ -23,6 +23,8 @@
     ]
    },
    "camera_id": "pv-gf-r02-20261204213400",
+   "camera_level": "GF",
+   "camera_room": "GF-R02",
    "fov_type": null,
    "id": "pv-gf-r02-20261204213400",
    "image": {
@@ -48,11 +50,11 @@
      1024
     ]
    },
-   "room": "GF-R02",
-   "room_name": "Hall",
+   "room": "GF-R04",
+   "room_name": "Reception 2",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Hall — view 1"
+   "title": "Reception 2 · View 1"
   },
   {
    "camera": {
@@ -73,6 +75,8 @@
     ]
    },
    "camera_id": "pv-gf-r02-20261204213422",
+   "camera_level": "GF",
+   "camera_room": "GF-R02",
    "fov_type": null,
    "id": "pv-gf-r02-20261204213422",
    "image": {
@@ -98,11 +102,11 @@
      1024
     ]
    },
-   "room": "GF-R02",
-   "room_name": "Hall",
+   "room": "GF-R01",
+   "room_name": "WC",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Hall — view 2"
+   "title": "WC · View 1"
   },
   {
    "camera": {
@@ -823,6 +827,8 @@
     ]
    },
    "camera_id": "pv-site-20261204213514",
+   "camera_level": "Exterior",
+   "camera_room": "SITE",
    "fov_type": null,
    "id": "pv-site-20261204213514",
    "image": {
@@ -838,7 +844,7 @@
     "label": "AI-enhanced illustration of the interactive model",
     "match": "exact"
    },
-   "level": "Exterior",
+   "level": "GF",
    "order": null,
    "property": "cousin-property",
    "render": {
@@ -848,11 +854,11 @@
      1024
     ]
    },
-   "room": "SITE",
-   "room_name": "Garden and exterior",
+   "room": "GF-R03",
+   "room_name": "Reception 1",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Garden and exterior — view 1"
+   "title": "Reception 1 · View 2"
   },
   {
    "camera": {
@@ -873,6 +879,8 @@
     ]
    },
    "camera_id": "pv-site-20261204213625",
+   "camera_level": "Exterior",
+   "camera_room": "SITE",
    "fov_type": null,
    "id": "pv-site-20261204213625",
    "image": {
@@ -888,7 +896,7 @@
     "label": "AI-enhanced illustration of the interactive model",
     "match": "exact"
    },
-   "level": "Exterior",
+   "level": "GF",
    "order": null,
    "property": "cousin-property",
    "render": {
@@ -898,11 +906,11 @@
      1024
     ]
    },
-   "room": "SITE",
-   "room_name": "Garden and exterior",
+   "room": "GF-R06",
+   "room_name": "Kitchen / dining / family",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Garden and exterior — view 2"
+   "title": "Kitchen / dining / family · View 4"
   },
   {
    "camera": {
@@ -973,6 +981,8 @@
     ]
    },
    "camera_id": "pv-site-20261204213927",
+   "camera_level": "Exterior",
+   "camera_room": "SITE",
    "fov_type": null,
    "id": "pv-site-20261204213927",
    "image": {
@@ -988,7 +998,7 @@
     "label": "AI-enhanced illustration of the interactive model",
     "match": "exact"
    },
-   "level": "Exterior",
+   "level": "FF",
    "order": null,
    "property": "cousin-property",
    "render": {
@@ -998,11 +1008,11 @@
      1024
     ]
    },
-   "room": "SITE",
-   "room_name": "Garden and exterior",
+   "room": "FF-R01",
+   "room_name": "Family bathroom",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Garden and exterior — view 4"
+   "title": "Family bathroom · View 1"
   },
   {
    "camera": {
@@ -1023,6 +1033,8 @@
     ]
    },
    "camera_id": "pv-site-20261204213943",
+   "camera_level": "Exterior",
+   "camera_room": "SITE",
    "fov_type": null,
    "id": "pv-site-20261204213943",
    "image": {
@@ -1038,7 +1050,7 @@
     "label": "AI-enhanced illustration of the interactive model",
     "match": "exact"
    },
-   "level": "Exterior",
+   "level": "FF",
    "order": null,
    "property": "cousin-property",
    "render": {
@@ -1048,11 +1060,11 @@
      1024
     ]
    },
-   "room": "SITE",
-   "room_name": "Garden and exterior",
+   "room": "FF-R06",
+   "room_name": "Bedroom 2",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Garden and exterior — view 5"
+   "title": "Bedroom 2 · View 1"
   }
  ]
 }

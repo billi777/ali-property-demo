@@ -369,9 +369,9 @@
    "sha256": "7b87e4e67ef4f8b0d3fe5d6f250f5a29737a380f49fba32c2a806e4e6c974981"
   },
   {
-   "bytes": 28866,
+   "bytes": 29156,
    "path": "photos/views.json",
-   "sha256": "58889c7a8229b69539a92a8e12da412c5d63df8843cabcf70be26d67c8a8214b"
+   "sha256": "86d95bdb5ebb79c29e5f5369387d347b085ae8824c9358bbc195c58fcd5491ef"
   },
   {
    "bytes": 146546,
@@ -564,9 +564,9 @@
    "sha256": "600904e5530f14da09da49380e21ebd7ef176a88a129f80d81ec7042a1e3102f"
   },
   {
-   "bytes": 23806,
+   "bytes": 24771,
    "path": "src/roomphotos.js",
-   "sha256": "e45835e04683cf9ec2ce74e1f63889e7ffc8873b07ee16b6c7cc7dd27530c0cc"
+   "sha256": "02622933fba8dda927f8979c72fb7f0470bae0d269a05c38ad6827b0a89d679f"
   },
   {
    "bytes": 44157,
@@ -589,9 +589,9 @@
    "sha256": "c63299a33578892296bf6f10fbbbe238dd548c97893587f743866b4312bde22d"
   },
   {
-   "bytes": 13222,
+   "bytes": 13906,
    "path": "style.css",
-   "sha256": "94e33109eb02db603584813037251cd3e8c3e14aa0193f98d2289d521c0e8f34"
+   "sha256": "a97008d997657daf54775b97c68e1b9c7e05393f0288f0646e18fe814db884b0"
   }
  ],
  "format": "dsg-deploy-package/1",
