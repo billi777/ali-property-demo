@@ -7838,6 +7838,163 @@
      ],
      "under_stair": null
     },
+    "bunting": {
+     "category": "decor",
+     "dims": [
+      2000,
+      10,
+      160
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "bunting",
+     "label": "Bunting",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        150
+       ],
+       "material": "linen_natural",
+       "shape": "box",
+       "size": [
+        2000,
+        6,
+        6
+       ]
+      },
+      {
+       "at": [
+        -900,
+        0,
+        10
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        130,
+        4,
+        140
+       ]
+      },
+      {
+       "at": [
+        -675,
+        0,
+        10
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "box",
+       "size": [
+        130,
+        4,
+        140
+       ]
+      },
+      {
+       "at": [
+        -450,
+        0,
+        10
+       ],
+       "material": "art_ochre",
+       "shape": "box",
+       "size": [
+        130,
+        4,
+        140
+       ]
+      },
+      {
+       "at": [
+        -225,
+        0,
+        10
+       ],
+       "material": "linen_white",
+       "shape": "box",
+       "size": [
+        130,
+        4,
+        140
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        10
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        130,
+        4,
+        140
+       ]
+      },
+      {
+       "at": [
+        225,
+        0,
+        10
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "box",
+       "size": [
+        130,
+        4,
+        140
+       ]
+      },
+      {
+       "at": [
+        450,
+        0,
+        10
+       ],
+       "material": "art_ochre",
+       "shape": "box",
+       "size": [
+        130,
+        4,
+        140
+       ]
+      },
+      {
+       "at": [
+        675,
+        0,
+        10
+       ],
+       "material": "linen_white",
+       "shape": "box",
+       "size": [
+        130,
+        4,
+        140
+       ]
+      },
+      {
+       "at": [
+        900,
+        0,
+        10
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        130,
+        4,
+        140
+       ]
+      }
+     ],
+     "under_stair": null
+    },
     "cabinet_low": {
      "category": "storage",
      "dims": [
@@ -8571,6 +8728,331 @@
         60,
         60,
         710
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "fairy_lights": {
+     "category": "lighting",
+     "dims": [
+      2000,
+      14,
+      30
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "fairy_lights",
+     "label": "Fairy lights",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        12
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        2000,
+        3,
+        3
+       ]
+      },
+      {
+       "at": [
+        -950,
+        0,
+        0
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        14
+       ]
+      },
+      {
+       "at": [
+        -855,
+        0,
+        0
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        14
+       ]
+      },
+      {
+       "at": [
+        -760,
+        0,
+        0
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        14
+       ]
+      },
+      {
+       "at": [
+        -665,
+        0,
+        0
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        14
+       ]
+      },
+      {
+       "at": [
+        -570,
+        0,
+        0
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        14
+       ]
+      },
+      {
+       "at": [
+        -475,
+        0,
+        0
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        14
+       ]
+      },
+      {
+       "at": [
+        -380,
+        0,
+        0
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        14
+       ]
+      },
+      {
+       "at": [
+        -285,
+        0,
+        0
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        14
+       ]
+      },
+      {
+       "at": [
+        -190,
+        0,
+        0
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        14
+       ]
+      },
+      {
+       "at": [
+        -95,
+        0,
+        0
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        14
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        14
+       ]
+      },
+      {
+       "at": [
+        95,
+        0,
+        0
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        14
+       ]
+      },
+      {
+       "at": [
+        190,
+        0,
+        0
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        14
+       ]
+      },
+      {
+       "at": [
+        285,
+        0,
+        0
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        14
+       ]
+      },
+      {
+       "at": [
+        380,
+        0,
+        0
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        14
+       ]
+      },
+      {
+       "at": [
+        475,
+        0,
+        0
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        14
+       ]
+      },
+      {
+       "at": [
+        570,
+        0,
+        0
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        14
+       ]
+      },
+      {
+       "at": [
+        665,
+        0,
+        0
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        14
+       ]
+      },
+      {
+       "at": [
+        760,
+        0,
+        0
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        14
+       ]
+      },
+      {
+       "at": [
+        855,
+        0,
+        0
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        14
+       ]
+      },
+      {
+       "at": [
+        950,
+        0,
+        0
+       ],
+       "material": "led_strip_warm",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        14
        ]
       }
      ],
@@ -10033,6 +10515,38 @@
      ],
      "under_stair": null
     },
+    "laundry_basket": {
+     "category": "bathroom",
+     "dims": [
+      380,
+      380,
+      540
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "laundry_basket",
+     "label": "Laundry basket",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "linen_natural",
+       "shape": "cylinder",
+       "size": [
+        380,
+        380,
+        540
+       ],
+       "taper": 0.9
+      }
+     ],
+     "under_stair": null
+    },
     "media_unit_low": {
      "category": "living",
      "dims": [
@@ -10158,6 +10672,112 @@
         180,
         10,
         12
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "mirror_round": {
+     "category": "decor",
+     "dims": [
+      600,
+      40,
+      600
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "mirror_round",
+     "label": "Round brass mirror",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "axis": "y",
+       "material": "metal_brass",
+       "shape": "cylinder",
+       "size": [
+        600,
+        600,
+        30
+       ]
+      },
+      {
+       "at": [
+        0,
+        -14,
+        0
+       ],
+       "axis": "y",
+       "material": "glass_clear",
+       "shape": "cylinder",
+       "size": [
+        550,
+        550,
+        12
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "monitor": {
+     "category": "living",
+     "dims": [
+      560,
+      180,
+      420
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "monitor",
+     "label": "Monitor",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        60,
+        0
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        200,
+        160,
+        12
+       ]
+      },
+      {
+       "at": [
+        0,
+        60,
+        10
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        30,
+        30,
+        120
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        120
+       ],
+       "material": "screen_black",
+       "shape": "box",
+       "size": [
+        560,
+        20,
+        320
        ]
       }
      ],
@@ -10361,6 +10981,321 @@
      ],
      "under_stair": null
     },
+    "pouffe": {
+     "category": "living",
+     "dims": [
+      400,
+      400,
+      340
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "pouffe",
+     "label": "Pouffe",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "cylinder",
+       "size": [
+        400,
+        400,
+        340
+       ],
+       "taper": 0.92
+      },
+      {
+       "at": [
+        0,
+        0,
+        330
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "cylinder",
+       "size": [
+        330,
+        330,
+        16
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "radiator": {
+     "category": "heating",
+     "dims": [
+      800,
+      90,
+      500
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "radiator",
+     "label": "Panel radiator",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        800,
+        50,
+        500
+       ]
+      },
+      {
+       "at": [
+        -360,
+        -34,
+        15
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        28,
+        470
+       ]
+      },
+      {
+       "at": [
+        -315,
+        -34,
+        15
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        28,
+        470
+       ]
+      },
+      {
+       "at": [
+        -270,
+        -34,
+        15
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        28,
+        470
+       ]
+      },
+      {
+       "at": [
+        -225,
+        -34,
+        15
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        28,
+        470
+       ]
+      },
+      {
+       "at": [
+        -180,
+        -34,
+        15
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        28,
+        470
+       ]
+      },
+      {
+       "at": [
+        -135,
+        -34,
+        15
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        28,
+        470
+       ]
+      },
+      {
+       "at": [
+        -90,
+        -34,
+        15
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        28,
+        470
+       ]
+      },
+      {
+       "at": [
+        -45,
+        -34,
+        15
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        28,
+        470
+       ]
+      },
+      {
+       "at": [
+        0,
+        -34,
+        15
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        28,
+        470
+       ]
+      },
+      {
+       "at": [
+        45,
+        -34,
+        15
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        28,
+        470
+       ]
+      },
+      {
+       "at": [
+        90,
+        -34,
+        15
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        28,
+        470
+       ]
+      },
+      {
+       "at": [
+        135,
+        -34,
+        15
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        28,
+        470
+       ]
+      },
+      {
+       "at": [
+        180,
+        -34,
+        15
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        28,
+        470
+       ]
+      },
+      {
+       "at": [
+        225,
+        -34,
+        15
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        28,
+        470
+       ]
+      },
+      {
+       "at": [
+        270,
+        -34,
+        15
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        28,
+        470
+       ]
+      },
+      {
+       "at": [
+        315,
+        -34,
+        15
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        28,
+        470
+       ]
+      },
+      {
+       "at": [
+        360,
+        -34,
+        15
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        28,
+        470
+       ]
+      }
+     ],
+     "under_stair": null
+    },
     "rug_large": {
      "category": "decor",
      "dims": [
@@ -10505,6 +11440,65 @@
         90,
         90,
         2
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "socket_double": {
+     "category": "electrical",
+     "dims": [
+      146,
+      16,
+      86
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "socket_double",
+     "label": "Double socket",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "ceramic_white",
+       "shape": "box",
+       "size": [
+        146,
+        12,
+        86
+       ]
+      },
+      {
+       "at": [
+        -32,
+        -8,
+        28
+       ],
+       "material": "metal_dark_grey",
+       "shape": "box",
+       "size": [
+        26,
+        4,
+        26
+       ]
+      },
+      {
+       "at": [
+        32,
+        -8,
+        28
+       ],
+       "material": "metal_dark_grey",
+       "shape": "box",
+       "size": [
+        26,
+        4,
+        26
        ]
       }
      ],
@@ -12704,6 +13698,36 @@
      "scale_x": 1.0
     },
     {
+     "asset": "socket_double",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "MB-SOCKET-1",
+     "level": "FF",
+     "position": [
+      0.4,
+      2.85,
+      -2.87
+     ],
+     "room": "FF-R02",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "socket_double",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "MB-SOCKET-2",
+     "level": "FF",
+     "position": [
+      0.4,
+      2.85,
+      -5.18
+     ],
+     "room": "FF-R02",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
      "asset": "curtain_pair",
      "authority": "auto_generated",
      "group": "styled",
@@ -12941,6 +13965,21 @@
      "scale_x": 1.0
     },
     {
+     "asset": "laundry_basket",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "FB-LAUNDRY",
+     "level": "FF",
+     "position": [
+      4.4,
+      2.55,
+      -1.5
+     ],
+     "room": "FF-R01",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
      "asset": "planter_floor",
      "authority": "auto_generated",
      "group": "styled",
@@ -13062,6 +14101,36 @@
      "scale_x": 1.0
     },
     {
+     "asset": "monitor",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "B2-MONITOR",
+     "level": "FF",
+     "position": [
+      9.74,
+      3.35,
+      -0.86
+     ],
+     "room": "FF-R06",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "bunting",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "B2-BUNTING",
+     "level": "FF",
+     "position": [
+      8.1,
+      4.7,
+      -2.0
+     ],
+     "room": "FF-R06",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
      "asset": "ceiling_light",
      "authority": "auto_generated",
      "group": "furnished",
@@ -13107,6 +14176,21 @@
      "scale_x": 0.625
     },
     {
+     "asset": "radiator",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "B2-RADIATOR",
+     "level": "FF",
+     "position": [
+      8.25,
+      2.7,
+      -0.33
+     ],
+     "room": "FF-R06",
+     "rotation_deg": 180,
+     "scale_x": 1.0
+    },
+    {
      "asset": "pot_plant_small",
      "authority": "auto_generated",
      "group": "styled",
@@ -13146,6 +14230,21 @@
       7.525,
       2.55,
       -2.655
+     ],
+     "room": "FF-R07",
+     "rotation_deg": 180,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "socket_double",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "B3-SOCKET",
+     "level": "FF",
+     "position": [
+      7.525,
+      2.85,
+      -2.48
      ],
      "room": "FF-R07",
      "rotation_deg": 180,
@@ -13257,6 +14356,21 @@
      "scale_x": 0.625
     },
     {
+     "asset": "radiator",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "B3-RADIATOR",
+     "level": "FF",
+     "position": [
+      8.1,
+      2.7,
+      -5.34
+     ],
+     "room": "FF-R07",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
      "asset": "pot_plant_small",
      "authority": "auto_generated",
      "group": "styled",
@@ -13295,6 +14409,21 @@
      "position": [
       2.43,
       5.1,
+      -3.18
+     ],
+     "room": "LF-R01",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "socket_double",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "L4-SOCKET",
+     "level": "LF",
+     "position": [
+      2.29,
+      5.4,
       -3.18
      ],
      "room": "LF-R01",
@@ -13407,6 +14536,51 @@
      "scale_x": 1.0
     },
     {
+     "asset": "pouffe",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "L4-POUFFE",
+     "level": "LF",
+     "position": [
+      4.2,
+      5.1,
+      -4.1
+     ],
+     "room": "LF-R01",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "mirror_round",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "L4-MIRROR",
+     "level": "LF",
+     "position": [
+      3.6,
+      6.2,
+      -5.12
+     ],
+     "room": "LF-R01",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "fairy_lights",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "L4-FAIRY",
+     "level": "LF",
+     "position": [
+      3.255,
+      7.1,
+      -1.5
+     ],
+     "room": "LF-R01",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
      "asset": "bed_double_upholstered",
      "authority": "auto_generated",
      "group": "essential",
@@ -13430,6 +14604,21 @@
      "position": [
       9.71,
       5.1,
+      -3.18
+     ],
+     "room": "LF-R02",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "socket_double",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "L5-SOCKET",
+     "level": "LF",
+     "position": [
+      9.88,
+      5.4,
       -3.18
      ],
      "room": "LF-R02",
@@ -13536,6 +14725,51 @@
       8.7,
       5.95,
       -4.9
+     ],
+     "room": "LF-R02",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "pouffe",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "L5-POUFFE",
+     "level": "LF",
+     "position": [
+      7.6,
+      5.1,
+      -4.3
+     ],
+     "room": "LF-R02",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "mirror_round",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "L5-MIRROR",
+     "level": "LF",
+     "position": [
+      8.3,
+      6.2,
+      -5.12
+     ],
+     "room": "LF-R02",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "fairy_lights",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "L5-FAIRY",
+     "level": "LF",
+     "position": [
+      8.885,
+      7.1,
+      -1.5
      ],
      "room": "LF-R02",
      "rotation_deg": 0,

@@ -286,6 +286,7 @@ function worldMapped(material, tile, origin = [0, 0]) {
     shader.uniforms.uSwap = u.uSwap;
     const pick = `
       vec3 wfn = normalize(cross(dFdx(vWPos), dFdy(vWPos)));
+      wfn = normalize(floor(wfn * 64. + 0.5) / 64.);      // quantised: a 45 degree roof slope must not flip its mapping plane per pixel
       vec3 afn = abs(wfn);
       vec2 tuv; vec3 tT, tB, tN;
       if (afn.y >= afn.x && afn.y >= afn.z) {
@@ -309,11 +310,12 @@ function worldMapped(material, tile, origin = [0, 0]) {
         #ifdef USE_NORMALMAP
           vec3 mapN = texture2D(normalMap, tuv).xyz * 2.0 - 1.0;
           mapN.xy *= normalScale;
-          vec3 nw = normalize(tT * mapN.x + tB * mapN.y + tN * mapN.z);
+          vec3 gT = normalize(tT - wfn * dot(tT, wfn)), gB = normalize(tB - wfn * dot(tB, wfn));   // frame follows a sloped face (equals the axis frame on flat ones)
+          vec3 nw = normalize(gT * mapN.x + gB * mapN.y + wfn * (dot(wfn, tN) >= 0. ? 1. : -1.) * mapN.z);
           normal = normalize((viewMatrix * vec4(nw, 0.0)).xyz);
         #endif`);
   };
-  material.customProgramCacheKey = () => 'wm3';
+  material.customProgramCacheKey = () => 'wm4';
 }
 
 /** Average linear colour of a loaded image (8 x 8 downsample): used to recolour neutral photographic maps. */
