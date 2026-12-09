@@ -173,7 +173,7 @@ export function setupRoomPhotos(deps, data) {
         for (const v of byRoom.get(r)) {
           const b = $el('button', 'pv-item'); b.dataset.view = v.id;
           b.classList.toggle('active', v.id === activeId);
-          const t = $el('img'); t.alt = ''; t.loading = 'lazy'; t.width = 96; t.height = 54;
+          const t = $el('img'); t.alt = ''; t.width = 96; t.height = 54;   // no loading=lazy: a room's thumbnails are already fetched only when that room is open, and the browser's own deferral left an opened room below the fold unloaded
           t.dataset.src = url(v.image.thumb);
           const label = $el('span', '', v.title);
           b.append(t, label);

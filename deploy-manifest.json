@@ -754,9 +754,9 @@
    "sha256": "600904e5530f14da09da49380e21ebd7ef176a88a129f80d81ec7042a1e3102f"
   },
   {
-   "bytes": 24771,
+   "bytes": 24460,
    "path": "src/roomphotos.js",
-   "sha256": "02622933fba8dda927f8979c72fb7f0470bae0d269a05c38ad6827b0a89d679f"
+   "sha256": "48e286710764e6f53733632fc9d670e72094e79e1fdd5b4b1a974e00dea389a6"
   },
   {
    "bytes": 44157,
