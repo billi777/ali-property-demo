@@ -78,7 +78,7 @@
   ]
  ],
  "defaults": {
-  "bake": false,
+  "bake": true,
   "choices": {
    "exterior": "render_light_grey",
    "floor_finish": "oak_herringbone",

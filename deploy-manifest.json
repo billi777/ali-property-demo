@@ -1,7 +1,7 @@
 {
  "base_path": "/ali-property-demo/",
  "build": "proposed-fe20b49741dcd5e4-preliminary",
- "file_count": 120,
+ "file_count": 157,
  "files": [
   {
    "bytes": 0,
@@ -254,14 +254,199 @@
    "sha256": "4c28e49a4a88f8844d280f1c5ec9cefb5308542e85b635357ba7929f3e94e8d6"
   },
   {
+   "bytes": 50956,
+   "path": "model/bake/FF-R01/lightmap.glb",
+   "sha256": "d9e86b82c7bbfad8318f676d263d7795757e4eda86547045c1ee1636d8a332bb"
+  },
+  {
+   "bytes": 282032,
+   "path": "model/bake/FF-R01/lightmap.webp",
+   "sha256": "9935a6e7e1516b70008c026070c3c9f91fe8fd735de29edb859b3c9586ba87a5"
+  },
+  {
+   "bytes": 54816,
+   "path": "model/bake/FF-R02/lightmap.glb",
+   "sha256": "93b87975a82d13cb3924f0a124bd7b17383f220580a6c39d7c87f04cb112f396"
+  },
+  {
+   "bytes": 174570,
+   "path": "model/bake/FF-R02/lightmap.webp",
+   "sha256": "ee542d245ce5dada0a4928c6d6c23cea7eda403d60005b0149ae4b7e3144fb86"
+  },
+  {
+   "bytes": 26436,
+   "path": "model/bake/FF-R03/lightmap.glb",
+   "sha256": "02c9ea7aace24e991abce36b0a04d2172fbd95402879a807fb905ee29dac8e98"
+  },
+  {
+   "bytes": 193864,
+   "path": "model/bake/FF-R03/lightmap.webp",
+   "sha256": "7ee7de1c501542db4b164040125dde49cd0c4c4f327afba638d8f1c44716490b"
+  },
+  {
+   "bytes": 54496,
+   "path": "model/bake/FF-R04/lightmap.glb",
+   "sha256": "08961ee3f8579aff41089aeebdba911a7850b677f8c85384b132420eb4a864e2"
+  },
+  {
+   "bytes": 157876,
+   "path": "model/bake/FF-R04/lightmap.webp",
+   "sha256": "69d4235b89cf85467ba5ec78847f0516001ed2a0da74cdbd42201a3fae9e9f4e"
+  },
+  {
+   "bytes": 31696,
+   "path": "model/bake/FF-R05/lightmap.glb",
+   "sha256": "435a55d10558a41d2d6e04f0ea2b25f517f677e9eaa23f726ec57512da3ac17e"
+  },
+  {
+   "bytes": 216916,
+   "path": "model/bake/FF-R05/lightmap.webp",
+   "sha256": "13f589cdd178668f3612c02b0c37dee814749da3639d12af1c20fc081874812a"
+  },
+  {
+   "bytes": 49736,
+   "path": "model/bake/FF-R06/lightmap.glb",
+   "sha256": "1fd72506c055ed96ca77ca2b0e9a4a3b158a080649d368e809dfe7bbbbd888dc"
+  },
+  {
+   "bytes": 190450,
+   "path": "model/bake/FF-R06/lightmap.webp",
+   "sha256": "0d557494c97aaa1a396fbb3fe0d687ce38b79499083e1b25daba1dcdf5a3b435"
+  },
+  {
+   "bytes": 51500,
+   "path": "model/bake/FF-R07/lightmap.glb",
+   "sha256": "a4ce49f5ac5c19edcf6137f02357f0a7b8ea7956d6909a81ee4d2be15ff89cd8"
+  },
+  {
+   "bytes": 164510,
+   "path": "model/bake/FF-R07/lightmap.webp",
+   "sha256": "0d6c01ffd1fd04e3c1c6013ab2943975da117010d1bde99ff961e8bc49dfce48"
+  },
+  {
+   "bytes": 29784,
+   "path": "model/bake/GF-R01/lightmap.glb",
+   "sha256": "efc70d4eb0bc283251dd60abc161e725eeb954e01a7e3cfdcaf0e9d130cc804c"
+  },
+  {
+   "bytes": 184980,
+   "path": "model/bake/GF-R01/lightmap.webp",
+   "sha256": "e905348a868a8517ee4ff8ddab6576c424dac0a69b94428774dd15466ddc89d7"
+  },
+  {
+   "bytes": 51368,
+   "path": "model/bake/GF-R02/lightmap.glb",
+   "sha256": "7581c641e3f34150b0760524392b7cae55f4aaa2cc663294690688b06a29cc46"
+  },
+  {
+   "bytes": 140612,
+   "path": "model/bake/GF-R02/lightmap.webp",
+   "sha256": "a0862d3ba5a32765867c3c0c92c69714ae62be221805a4a755780edbda3dd132"
+  },
+  {
+   "bytes": 38580,
+   "path": "model/bake/GF-R03/lightmap.glb",
+   "sha256": "cc24e2df7ec949c4a196cbb54643b711fe50a9b610a2e88e45fe17302414772b"
+  },
+  {
+   "bytes": 190956,
+   "path": "model/bake/GF-R03/lightmap.webp",
+   "sha256": "dd50cc6714f0d30458ac08984cb29bb64e7d02f7a935b1cd7a0e4947402c4a64"
+  },
+  {
+   "bytes": 33768,
+   "path": "model/bake/GF-R04/lightmap.glb",
+   "sha256": "81aeff94f72e4e7be9fe1189125524fdc49179975a3cf0b3d2fd02e5e237ea0b"
+  },
+  {
+   "bytes": 199376,
+   "path": "model/bake/GF-R04/lightmap.webp",
+   "sha256": "01597410d35d83ad80536eac0e6f4df344fdaaa6158d8208104d7a99b95664f6"
+  },
+  {
+   "bytes": 19396,
+   "path": "model/bake/GF-R05/lightmap.glb",
+   "sha256": "04c978c3a1662fafe97d2119283632782bdef404695bad80c559de65e51afdc3"
+  },
+  {
+   "bytes": 264194,
+   "path": "model/bake/GF-R05/lightmap.webp",
+   "sha256": "adaf36937dfa4672f3903ba7d64029fbeb906285ae2569d945faf16e7a1d93f6"
+  },
+  {
+   "bytes": 43416,
+   "path": "model/bake/GF-R06/lightmap.glb",
+   "sha256": "cf3d5a0ec8d29d45f11704273f1695a1cd7a7db2353037d5cbbbcb8b73201133"
+  },
+  {
+   "bytes": 165312,
+   "path": "model/bake/GF-R06/lightmap.webp",
+   "sha256": "ae9ca21411832e0c716e981558eaf5aff3b76a80c37e901bb92ea67f8a06afe2"
+  },
+  {
+   "bytes": 21800,
+   "path": "model/bake/GF-R07/lightmap.glb",
+   "sha256": "bd63da4e4019f0706678f7809e439e92f9b3d4548461a6548ec0f617967d92c7"
+  },
+  {
+   "bytes": 117694,
+   "path": "model/bake/GF-R07/lightmap.webp",
+   "sha256": "8e7ab3dc8cd814ba68956a0dddc58ab2ed13045bc1c74a41da21df4e1edd5a47"
+  },
+  {
+   "bytes": 8766,
+   "path": "model/bake/index.json",
+   "sha256": "4b1563bc24bed769acc66ad35a87f2e11a8e220bbb7044fa3ed22781d033fbb0"
+  },
+  {
+   "bytes": 43096,
+   "path": "model/bake/LF-R01/lightmap.glb",
+   "sha256": "83e3e4b965888fb96725201abcb30991ac8d2dd37b1b0d60d5f8d824f89ac14f"
+  },
+  {
+   "bytes": 158398,
+   "path": "model/bake/LF-R01/lightmap.webp",
+   "sha256": "3d9e6309ced895740ef737e924d5596954ba9423bca9921a72074709ea4f8239"
+  },
+  {
+   "bytes": 55844,
+   "path": "model/bake/LF-R02/lightmap.glb",
+   "sha256": "7f66a159cde13c3e97a6dfb8451eefff57eb5622e4ddd494b5bd4eec1c9a4a6d"
+  },
+  {
+   "bytes": 162538,
+   "path": "model/bake/LF-R02/lightmap.webp",
+   "sha256": "ed07692e1a276022633a1a81c1534db7e4658f083e70e1c7c345a04f38c3a729"
+  },
+  {
+   "bytes": 2852,
+   "path": "model/bake/LF-R03/lightmap.glb",
+   "sha256": "f16deef096e546580bbb8b6861d82e990fb09b3f250d81ddf24528055688676b"
+  },
+  {
+   "bytes": 342102,
+   "path": "model/bake/LF-R03/lightmap.webp",
+   "sha256": "e3082902c83d0412196d2900b9bad67da4dc463120c5bc645ae2b643d13ad524"
+  },
+  {
+   "bytes": 28668,
+   "path": "model/bake/LF-R04/lightmap.glb",
+   "sha256": "dbfa53458751167bc157865f9b54b57dc56a6196918de63af831432ef39cbe12"
+  },
+  {
+   "bytes": 166498,
+   "path": "model/bake/LF-R04/lightmap.webp",
+   "sha256": "f4f8f4264031bb16a3818c0ed7390f02fac0ceadb1afdd61e26cb4d9a2404395"
+  },
+  {
    "bytes": 558224,
    "path": "model/model.glb",
    "sha256": "36782bfdfcff23241d1fba11f2baeb5ec3345ea65d54b3a15722b338e51b7572"
   },
   {
-   "bytes": 318205,
+   "bytes": 318204,
    "path": "model/viewer.json",
-   "sha256": "f6b826c2f4bcd63674e89fb801d87c96f4398f8be4bc3e67260a652f998ea37f"
+   "sha256": "b620ad8028c554575658c2acc465915896e5e525709f5d16931590e6bec7084c"
   },
   {
    "bytes": 6070,
