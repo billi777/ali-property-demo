@@ -759,9 +759,9 @@
    "sha256": "48e286710764e6f53733632fc9d670e72094e79e1fdd5b4b1a974e00dea389a6"
   },
   {
-   "bytes": 44157,
+   "bytes": 45112,
    "path": "src/selftest.js",
-   "sha256": "8c1258f172c5eda07d9a34f283b06b42eec2737d656de08429aa03c0b175aa0b"
+   "sha256": "ee39d6c241042185a1e6075af53e9726b9602a09848a10bca50fd683c9eea0d6"
   },
   {
    "bytes": 3068,
