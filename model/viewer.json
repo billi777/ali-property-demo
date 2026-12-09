@@ -5535,6 +5535,12 @@
     "label": "White painted timber door",
     "roughness": 0.55
    },
+   "fabric_charcoal": {
+    "color": "#4b4d50",
+    "family": "fabric",
+    "label": "Charcoal fabric",
+    "roughness": 0.95
+   },
    "fabric_cushion_rust": {
     "color": "#9a5a43",
     "family": "fabric",
@@ -6471,6 +6477,12 @@
      "mobile": 512
     },
     "roughness": 0.6
+   },
+   "timber_walnut_furniture": {
+    "color": "#5e412f",
+    "family": "furniture_timber",
+    "label": "Walnut (furniture)",
+    "roughness": 0.55
    },
    "trim_white_painted": {
     "color": "#f3f2ee",
@@ -7838,6 +7850,1059 @@
      ],
      "under_stair": null
     },
+    "bookcase": {
+     "category": "storage",
+     "dims": [
+      800,
+      300,
+      2000
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "bookcase",
+     "label": "Bookcase (six shelves)",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        -390,
+        0,
+        0
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        20,
+        300,
+        2000
+       ]
+      },
+      {
+       "at": [
+        390,
+        0,
+        0
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        20,
+        300,
+        2000
+       ]
+      },
+      {
+       "at": [
+        0,
+        140,
+        0
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        760,
+        20,
+        2000
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        760,
+        300,
+        20
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        1980
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        800,
+        300,
+        20
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        330
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        760,
+        290,
+        20
+       ]
+      },
+      {
+       "at": [
+        -345.0,
+        10,
+        350
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        27,
+        200,
+        220
+       ]
+      },
+      {
+       "at": [
+        -311.5,
+        10,
+        350
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "box",
+       "size": [
+        34,
+        200,
+        257
+       ]
+      },
+      {
+       "at": [
+        -177.5,
+        10,
+        350
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        48,
+        200,
+        261
+       ]
+      },
+      {
+       "at": [
+        -135.5,
+        10,
+        350
+       ],
+       "material": "book_spines",
+       "shape": "box",
+       "size": [
+        30,
+        200,
+        228
+       ]
+      },
+      {
+       "at": [
+        -99.0,
+        10,
+        350
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        37,
+        200,
+        265
+       ]
+      },
+      {
+       "at": [
+        -55.5,
+        10,
+        350
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "box",
+       "size": [
+        44,
+        200,
+        232
+       ]
+      },
+      {
+       "at": [
+        -5.0,
+        10,
+        350
+       ],
+       "material": "art_ochre",
+       "shape": "box",
+       "size": [
+        51,
+        200,
+        269
+       ]
+      },
+      {
+       "at": [
+        40.0,
+        10,
+        350
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        33,
+        200,
+        236
+       ]
+      },
+      {
+       "at": [
+        173.0,
+        10,
+        350
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        47,
+        200,
+        240
+       ]
+      },
+      {
+       "at": [
+        214.0,
+        10,
+        350
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "box",
+       "size": [
+        29,
+        200,
+        277
+       ]
+      },
+      {
+       "at": [
+        249.5,
+        10,
+        350
+       ],
+       "material": "art_ochre",
+       "shape": "box",
+       "size": [
+        36,
+        200,
+        244
+       ]
+      },
+      {
+       "at": [
+        292.0,
+        10,
+        350
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        43,
+        200,
+        281
+       ]
+      },
+      {
+       "at": [
+        341.5,
+        10,
+        350
+       ],
+       "material": "book_spines",
+       "shape": "box",
+       "size": [
+        50,
+        200,
+        248
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        660
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        760,
+        290,
+        20
+       ]
+      },
+      {
+       "at": [
+        -345.0,
+        10,
+        680
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "box",
+       "size": [
+        27,
+        200,
+        220
+       ]
+      },
+      {
+       "at": [
+        -218.0,
+        10,
+        680
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        41,
+        200,
+        224
+       ]
+      },
+      {
+       "at": [
+        -170.5,
+        10,
+        680
+       ],
+       "material": "book_spines",
+       "shape": "box",
+       "size": [
+        48,
+        200,
+        261
+       ]
+      },
+      {
+       "at": [
+        -128.5,
+        10,
+        680
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        30,
+        200,
+        228
+       ]
+      },
+      {
+       "at": [
+        -92.0,
+        10,
+        680
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "box",
+       "size": [
+        37,
+        200,
+        265
+       ]
+      },
+      {
+       "at": [
+        -48.5,
+        10,
+        680
+       ],
+       "material": "art_ochre",
+       "shape": "box",
+       "size": [
+        44,
+        200,
+        232
+       ]
+      },
+      {
+       "at": [
+        2.0,
+        10,
+        680
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        51,
+        200,
+        269
+       ]
+      },
+      {
+       "at": [
+        140.5,
+        10,
+        680
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        40,
+        200,
+        273
+       ]
+      },
+      {
+       "at": [
+        187.0,
+        10,
+        680
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "box",
+       "size": [
+        47,
+        200,
+        240
+       ]
+      },
+      {
+       "at": [
+        228.0,
+        10,
+        680
+       ],
+       "material": "art_ochre",
+       "shape": "box",
+       "size": [
+        29,
+        200,
+        277
+       ]
+      },
+      {
+       "at": [
+        263.5,
+        10,
+        680
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        36,
+        200,
+        244
+       ]
+      },
+      {
+       "at": [
+        306.0,
+        10,
+        680
+       ],
+       "material": "book_spines",
+       "shape": "box",
+       "size": [
+        43,
+        200,
+        281
+       ]
+      },
+      {
+       "at": [
+        355.5,
+        10,
+        680
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        50,
+        200,
+        248
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        990
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        760,
+        290,
+        20
+       ]
+      },
+      {
+       "at": [
+        -251.5,
+        10,
+        1010
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        34,
+        200,
+        257
+       ]
+      },
+      {
+       "at": [
+        -211.0,
+        10,
+        1010
+       ],
+       "material": "book_spines",
+       "shape": "box",
+       "size": [
+        41,
+        200,
+        224
+       ]
+      },
+      {
+       "at": [
+        -163.5,
+        10,
+        1010
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        48,
+        200,
+        261
+       ]
+      },
+      {
+       "at": [
+        -121.5,
+        10,
+        1010
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "box",
+       "size": [
+        30,
+        200,
+        228
+       ]
+      },
+      {
+       "at": [
+        -85.0,
+        10,
+        1010
+       ],
+       "material": "art_ochre",
+       "shape": "box",
+       "size": [
+        37,
+        200,
+        265
+       ]
+      },
+      {
+       "at": [
+        -41.5,
+        10,
+        1010
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        44,
+        200,
+        232
+       ]
+      },
+      {
+       "at": [
+        90.0,
+        10,
+        1010
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        33,
+        200,
+        236
+       ]
+      },
+      {
+       "at": [
+        129.5,
+        10,
+        1010
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "box",
+       "size": [
+        40,
+        200,
+        273
+       ]
+      },
+      {
+       "at": [
+        176.0,
+        10,
+        1010
+       ],
+       "material": "art_ochre",
+       "shape": "box",
+       "size": [
+        47,
+        200,
+        240
+       ]
+      },
+      {
+       "at": [
+        217.0,
+        10,
+        1010
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        29,
+        200,
+        277
+       ]
+      },
+      {
+       "at": [
+        252.5,
+        10,
+        1010
+       ],
+       "material": "book_spines",
+       "shape": "box",
+       "size": [
+        36,
+        200,
+        244
+       ]
+      },
+      {
+       "at": [
+        295.0,
+        10,
+        1010
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        43,
+        200,
+        281
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        1320
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        760,
+        290,
+        20
+       ]
+      },
+      {
+       "at": [
+        -345.0,
+        10,
+        1340
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        27,
+        200,
+        220
+       ]
+      },
+      {
+       "at": [
+        -311.5,
+        10,
+        1340
+       ],
+       "material": "book_spines",
+       "shape": "box",
+       "size": [
+        34,
+        200,
+        257
+       ]
+      },
+      {
+       "at": [
+        -271.0,
+        10,
+        1340
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        41,
+        200,
+        224
+       ]
+      },
+      {
+       "at": [
+        -223.5,
+        10,
+        1340
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "box",
+       "size": [
+        48,
+        200,
+        261
+       ]
+      },
+      {
+       "at": [
+        -181.5,
+        10,
+        1340
+       ],
+       "material": "art_ochre",
+       "shape": "box",
+       "size": [
+        30,
+        200,
+        228
+       ]
+      },
+      {
+       "at": [
+        -145.0,
+        10,
+        1340
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        37,
+        200,
+        265
+       ]
+      },
+      {
+       "at": [
+        -8.0,
+        10,
+        1340
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        51,
+        200,
+        269
+       ]
+      },
+      {
+       "at": [
+        37.0,
+        10,
+        1340
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "box",
+       "size": [
+        33,
+        200,
+        236
+       ]
+      },
+      {
+       "at": [
+        76.5,
+        10,
+        1340
+       ],
+       "material": "art_ochre",
+       "shape": "box",
+       "size": [
+        40,
+        200,
+        273
+       ]
+      },
+      {
+       "at": [
+        123.0,
+        10,
+        1340
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        47,
+        200,
+        240
+       ]
+      },
+      {
+       "at": [
+        164.0,
+        10,
+        1340
+       ],
+       "material": "book_spines",
+       "shape": "box",
+       "size": [
+        29,
+        200,
+        277
+       ]
+      },
+      {
+       "at": [
+        199.5,
+        10,
+        1340
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        36,
+        200,
+        244
+       ]
+      },
+      {
+       "at": [
+        335.5,
+        10,
+        1340
+       ],
+       "material": "art_ochre",
+       "shape": "box",
+       "size": [
+        50,
+        200,
+        248
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        1650
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        760,
+        290,
+        20
+       ]
+      },
+      {
+       "at": [
+        -345.0,
+        10,
+        1670
+       ],
+       "material": "book_spines",
+       "shape": "box",
+       "size": [
+        27,
+        200,
+        220
+       ]
+      },
+      {
+       "at": [
+        -311.5,
+        10,
+        1670
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        34,
+        200,
+        257
+       ]
+      },
+      {
+       "at": [
+        -271.0,
+        10,
+        1670
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "box",
+       "size": [
+        41,
+        200,
+        224
+       ]
+      },
+      {
+       "at": [
+        -223.5,
+        10,
+        1670
+       ],
+       "material": "art_ochre",
+       "shape": "box",
+       "size": [
+        48,
+        200,
+        261
+       ]
+      },
+      {
+       "at": [
+        -181.5,
+        10,
+        1670
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        30,
+        200,
+        228
+       ]
+      },
+      {
+       "at": [
+        -51.5,
+        10,
+        1670
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        44,
+        200,
+        232
+       ]
+      },
+      {
+       "at": [
+        -1.0,
+        10,
+        1670
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "box",
+       "size": [
+        51,
+        200,
+        269
+       ]
+      },
+      {
+       "at": [
+        44.0,
+        10,
+        1670
+       ],
+       "material": "art_ochre",
+       "shape": "box",
+       "size": [
+        33,
+        200,
+        236
+       ]
+      },
+      {
+       "at": [
+        83.5,
+        10,
+        1670
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        40,
+        200,
+        273
+       ]
+      },
+      {
+       "at": [
+        130.0,
+        10,
+        1670
+       ],
+       "material": "book_spines",
+       "shape": "box",
+       "size": [
+        47,
+        200,
+        240
+       ]
+      },
+      {
+       "at": [
+        171.0,
+        10,
+        1670
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        29,
+        200,
+        277
+       ]
+      },
+      {
+       "at": [
+        300.0,
+        10,
+        1670
+       ],
+       "material": "art_ochre",
+       "shape": "box",
+       "size": [
+        43,
+        200,
+        281
+       ]
+      },
+      {
+       "at": [
+        349.5,
+        10,
+        1670
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        50,
+        200,
+        248
+       ]
+      }
+     ],
+     "under_stair": null
+    },
     "bunting": {
      "category": "decor",
      "dims": [
@@ -8175,6 +9240,66 @@
      ],
      "under_stair": null
     },
+    "console": {
+     "category": "storage",
+     "dims": [
+      1000,
+      300,
+      730
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "console",
+     "label": "Console table",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        700
+       ],
+       "material": "timber_walnut_furniture",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        1000,
+        300,
+        30
+       ]
+      },
+      {
+       "at": [
+        -470,
+        0,
+        0
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        30,
+        260,
+        700
+       ]
+      },
+      {
+       "at": [
+        470,
+        0,
+        0
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        30,
+        260,
+        700
+       ]
+      }
+     ],
+     "under_stair": null
+    },
     "cooker_hood": {
      "category": "kitchen",
      "dims": [
@@ -8215,6 +9340,557 @@
         260,
         250,
         735
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "cot": {
+     "category": "bedroom",
+     "dims": [
+      1400,
+      700,
+      1000
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "cot",
+     "label": "Cot",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        180
+       ],
+       "material": "timber_oak_furniture",
+       "radius": 8,
+       "shape": "rounded_box",
+       "size": [
+        1380,
+        690,
+        40
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        220
+       ],
+       "material": "linen_white",
+       "radius": 30,
+       "shape": "rounded_box",
+       "size": [
+        1300,
+        610,
+        110
+       ]
+      },
+      {
+       "at": [
+        -665,
+        -325,
+        0
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        40,
+        40,
+        1000
+       ]
+      },
+      {
+       "at": [
+        -665,
+        325,
+        0
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        40,
+        40,
+        1000
+       ]
+      },
+      {
+       "at": [
+        665,
+        -325,
+        0
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        40,
+        40,
+        1000
+       ]
+      },
+      {
+       "at": [
+        665,
+        325,
+        0
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        40,
+        40,
+        1000
+       ]
+      },
+      {
+       "at": [
+        0,
+        -325,
+        900
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        1330,
+        30,
+        40
+       ]
+      },
+      {
+       "at": [
+        0,
+        -325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        1330,
+        30,
+        30
+       ]
+      },
+      {
+       "at": [
+        -600,
+        -325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        -500,
+        -325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        -400,
+        -325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        -300,
+        -325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        -200,
+        -325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        -100,
+        -325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        0,
+        -325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        100,
+        -325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        200,
+        -325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        300,
+        -325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        400,
+        -325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        500,
+        -325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        600,
+        -325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        0,
+        325,
+        900
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        1330,
+        30,
+        40
+       ]
+      },
+      {
+       "at": [
+        0,
+        325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        1330,
+        30,
+        30
+       ]
+      },
+      {
+       "at": [
+        -600,
+        325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        -500,
+        325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        -400,
+        325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        -300,
+        325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        -200,
+        325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        -100,
+        325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        0,
+        325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        100,
+        325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        200,
+        325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        300,
+        325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        400,
+        325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        500,
+        325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        600,
+        325,
+        330
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        14,
+        14,
+        570
+       ]
+      },
+      {
+       "at": [
+        -665,
+        0,
+        250
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        30,
+        610,
+        650
+       ]
+      },
+      {
+       "at": [
+        665,
+        0,
+        250
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        30,
+        610,
+        650
        ]
       }
      ],
@@ -8545,6 +10221,150 @@
      ],
      "under_stair": null
     },
+    "desk": {
+     "category": "storage",
+     "dims": [
+      1200,
+      600,
+      760
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "desk",
+     "label": "Desk with drawer unit",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        730
+       ],
+       "material": "timber_oak_furniture",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        1200,
+        600,
+        30
+       ]
+      },
+      {
+       "at": [
+        -560,
+        -260,
+        0
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        30,
+        30,
+        730
+       ]
+      },
+      {
+       "at": [
+        560,
+        -260,
+        0
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        30,
+        30,
+        730
+       ]
+      },
+      {
+       "at": [
+        560,
+        260,
+        0
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        30,
+        30,
+        730
+       ]
+      },
+      {
+       "at": [
+        -560,
+        260,
+        0
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        30,
+        30,
+        730
+       ]
+      },
+      {
+       "at": [
+        -380,
+        0,
+        0
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        400,
+        520,
+        730
+       ]
+      },
+      {
+       "at": [
+        -380,
+        -262,
+        60
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        300,
+        6,
+        170
+       ]
+      },
+      {
+       "at": [
+        -380,
+        -262,
+        280
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        300,
+        6,
+        170
+       ]
+      },
+      {
+       "at": [
+        -380,
+        -262,
+        500
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        300,
+        6,
+        170
+       ]
+      }
+     ],
+     "under_stair": null
+    },
     "dining_chair": {
      "category": "dining",
      "dims": [
@@ -8728,6 +10548,597 @@
         60,
         60,
         710
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "display_shelves": {
+     "category": "storage",
+     "dims": [
+      800,
+      280,
+      2400
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "display_shelves",
+     "label": "Display shelves with glass front",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        -390,
+        0,
+        0
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        20,
+        280,
+        2400
+       ]
+      },
+      {
+       "at": [
+        390,
+        0,
+        0
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        20,
+        280,
+        2400
+       ]
+      },
+      {
+       "at": [
+        0,
+        130,
+        0
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        760,
+        20,
+        2400
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        760,
+        280,
+        20
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        2380
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        800,
+        280,
+        20
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        395
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        760,
+        270,
+        18
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        790
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        760,
+        270,
+        18
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        1185
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        760,
+        270,
+        18
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        1580
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        760,
+        270,
+        18
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        1975
+       ],
+       "material": "cabinet_white_matt",
+       "shape": "box",
+       "size": [
+        760,
+        270,
+        18
+       ]
+      },
+      {
+       "at": [
+        -300,
+        0,
+        20
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        90
+       ]
+      },
+      {
+       "at": [
+        -150,
+        0,
+        20
+       ],
+       "material": "art_ochre",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        143
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        20
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        196
+       ]
+      },
+      {
+       "at": [
+        150,
+        0,
+        20
+       ],
+       "material": "art_slate",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        129
+       ]
+      },
+      {
+       "at": [
+        300,
+        0,
+        20
+       ],
+       "material": "art_terracotta",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        182
+       ]
+      },
+      {
+       "at": [
+        -300,
+        0,
+        415
+       ],
+       "material": "art_ochre",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        121
+       ]
+      },
+      {
+       "at": [
+        -150,
+        0,
+        415
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        174
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        415
+       ],
+       "material": "art_slate",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        107
+       ]
+      },
+      {
+       "at": [
+        150,
+        0,
+        415
+       ],
+       "material": "art_terracotta",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        160
+       ]
+      },
+      {
+       "at": [
+        300,
+        0,
+        415
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        93
+       ]
+      },
+      {
+       "at": [
+        -300,
+        0,
+        810
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        152
+       ]
+      },
+      {
+       "at": [
+        -150,
+        0,
+        810
+       ],
+       "material": "art_slate",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        205
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        810
+       ],
+       "material": "art_terracotta",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        138
+       ]
+      },
+      {
+       "at": [
+        150,
+        0,
+        810
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        191
+       ]
+      },
+      {
+       "at": [
+        300,
+        0,
+        810
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        124
+       ]
+      },
+      {
+       "at": [
+        -300,
+        0,
+        1205
+       ],
+       "material": "art_slate",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        183
+       ]
+      },
+      {
+       "at": [
+        -150,
+        0,
+        1205
+       ],
+       "material": "art_terracotta",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        116
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        1205
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        169
+       ]
+      },
+      {
+       "at": [
+        150,
+        0,
+        1205
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        102
+       ]
+      },
+      {
+       "at": [
+        300,
+        0,
+        1205
+       ],
+       "material": "art_ochre",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        155
+       ]
+      },
+      {
+       "at": [
+        -300,
+        0,
+        1600
+       ],
+       "material": "art_terracotta",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        94
+       ]
+      },
+      {
+       "at": [
+        -150,
+        0,
+        1600
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        147
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        1600
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        200
+       ]
+      },
+      {
+       "at": [
+        150,
+        0,
+        1600
+       ],
+       "material": "art_ochre",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        133
+       ]
+      },
+      {
+       "at": [
+        300,
+        0,
+        1600
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        186
+       ]
+      },
+      {
+       "at": [
+        -300,
+        0,
+        1995
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        125
+       ]
+      },
+      {
+       "at": [
+        -150,
+        0,
+        1995
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        178
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        1995
+       ],
+       "material": "art_ochre",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        111
+       ]
+      },
+      {
+       "at": [
+        150,
+        0,
+        1995
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        164
+       ]
+      },
+      {
+       "at": [
+        300,
+        0,
+        1995
+       ],
+       "material": "art_slate",
+       "shape": "box",
+       "size": [
+        110,
+        110,
+        97
+       ]
+      },
+      {
+       "at": [
+        0,
+        -136,
+        0
+       ],
+       "material": "glass_clear",
+       "shape": "box",
+       "size": [
+        760,
+        6,
+        2400
        ]
       }
      ],
@@ -11328,6 +13739,606 @@
      ],
      "under_stair": null
     },
+    "rug_round": {
+     "category": "decor",
+     "dims": [
+      1500,
+      1500,
+      12
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "rug_round",
+     "label": "Round rug",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "rug_wool_natural",
+       "shape": "cylinder",
+       "size": [
+        1500,
+        1500,
+        12
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        12
+       ],
+       "material": "fabric_cushion_sage",
+       "shape": "cylinder",
+       "size": [
+        1250,
+        1250,
+        2
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "rug_small": {
+     "category": "decor",
+     "dims": [
+      800,
+      1150,
+      13
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "rug_small",
+     "label": "Small rug",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        800,
+        1150,
+        13
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        13
+       ],
+       "material": "rug_wool_natural",
+       "shape": "box",
+       "size": [
+        700,
+        1050,
+        3
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "shelf_floating": {
+     "category": "decor",
+     "dims": [
+      700,
+      200,
+      30
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "shelf_floating",
+     "label": "Floating shelf",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        700,
+        200,
+        30
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "shoe_rack": {
+     "category": "storage",
+     "dims": [
+      1200,
+      380,
+      1000
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "shoe_rack",
+     "label": "Shoe rack",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        1200,
+        380,
+        20
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        330
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        1200,
+        380,
+        20
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        660
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        1200,
+        380,
+        20
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        980
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        1200,
+        380,
+        20
+       ]
+      },
+      {
+       "at": [
+        -590,
+        0,
+        0
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        20,
+        380,
+        1000
+       ]
+      },
+      {
+       "at": [
+        590,
+        0,
+        0
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        20,
+        380,
+        1000
+       ]
+      },
+      {
+       "at": [
+        -520,
+        -20,
+        30
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        -390,
+        -20,
+        30
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        -260,
+        -20,
+        30
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        -130,
+        -20,
+        30
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        0,
+        -20,
+        30
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        130,
+        -20,
+        30
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        260,
+        -20,
+        30
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        390,
+        -20,
+        30
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        520,
+        -20,
+        30
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        -520,
+        -20,
+        360
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        -390,
+        -20,
+        360
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        -260,
+        -20,
+        360
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        -130,
+        -20,
+        360
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        0,
+        -20,
+        360
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        130,
+        -20,
+        360
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        260,
+        -20,
+        360
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        390,
+        -20,
+        360
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        520,
+        -20,
+        360
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        -520,
+        -20,
+        690
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        -390,
+        -20,
+        690
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        -260,
+        -20,
+        690
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        -130,
+        -20,
+        690
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        0,
+        -20,
+        690
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        130,
+        -20,
+        690
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        260,
+        -20,
+        690
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        390,
+        -20,
+        690
+       ],
+       "material": "fabric_charcoal",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      },
+      {
+       "at": [
+        520,
+        -20,
+        690
+       ],
+       "material": "fabric_cushion_rust",
+       "shape": "box",
+       "size": [
+        90,
+        260,
+        70
+       ]
+      }
+     ],
+     "under_stair": null
+    },
     "shower_enclosure_rect": {
      "category": "bathroom",
      "dims": [
@@ -11957,67 +14968,6 @@
      ],
      "under_stair": null
     },
-    "wall_light_reading": {
-     "category": "lighting",
-     "dims": [
-      110,
-      90,
-      260
-     ],
-     "fitted": null,
-     "fixed": false,
-     "id": "wall_light_reading",
-     "label": "Wall-mounted reading light",
-     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
-     "mount": null,
-     "parts": [
-      {
-       "at": [
-        0,
-        35,
-        0
-       ],
-       "material": "metal_black",
-       "shape": "box",
-       "size": [
-        50,
-        20,
-        200
-       ]
-      },
-      {
-       "at": [
-        0,
-        -5,
-        110
-       ],
-       "axis": "y",
-       "material": "metal_black",
-       "shape": "cylinder",
-       "size": [
-        40,
-        40,
-        70
-       ]
-      },
-      {
-       "at": [
-        0,
-        -20,
-        40
-       ],
-       "material": "lamp_shade_warm",
-       "shape": "cylinder",
-       "size": [
-        110,
-        110,
-        160
-       ],
-       "taper": 0.55
-      }
-     ],
-     "under_stair": null
-    },
     "wardrobe": {
      "category": "storage",
      "dims": [
@@ -12207,6 +15157,52 @@
         560,
         4,
         95
+       ]
+      }
+     ],
+     "under_stair": null
+    },
+    "window_bench": {
+     "category": "living",
+     "dims": [
+      1000,
+      400,
+      470
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "window_bench",
+     "label": "Window bench",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "timber_oak_furniture",
+       "shape": "box",
+       "size": [
+        1000,
+        400,
+        300
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        300
+       ],
+       "material": "fabric_charcoal",
+       "radius": 40,
+       "shape": "rounded_box",
+       "size": [
+        1000,
+        400,
+        170
        ]
       }
      ],
@@ -13698,6 +16694,36 @@
      "scale_x": 1.0
     },
     {
+     "asset": "cot",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "MB-COT",
+     "level": "FF",
+     "position": [
+      3.95,
+      2.55,
+      -5.05
+     ],
+     "room": "FF-R02",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "bookcase",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "MB-BOOKCASE",
+     "level": "FF",
+     "position": [
+      1.81,
+      2.55,
+      -1.885
+     ],
+     "room": "FF-R02",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
      "asset": "socket_double",
      "authority": "auto_generated",
      "group": "styled",
@@ -14049,11 +17075,26 @@
      "position": [
       4.83,
       3.85,
-      -1.5
+      -1.75
      ],
      "room": "FF-R04",
      "rotation_deg": 90,
      "scale_x": 1.0
+    },
+    {
+     "asset": "console",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "LAND-CONSOLE",
+     "level": "FF",
+     "position": [
+      4.965,
+      2.55,
+      -1.75
+     ],
+     "room": "FF-R04",
+     "rotation_deg": 90,
+     "scale_x": 0.7
     },
     {
      "asset": "bed_single",
@@ -14094,21 +17135,6 @@
      "position": [
       9.71,
       2.55,
-      -0.86
-     ],
-     "room": "FF-R06",
-     "rotation_deg": 270,
-     "scale_x": 1.0
-    },
-    {
-     "asset": "monitor",
-     "authority": "auto_generated",
-     "group": "styled",
-     "id": "B2-MONITOR",
-     "level": "FF",
-     "position": [
-      9.74,
-      3.35,
       -0.86
      ],
      "room": "FF-R06",
@@ -14174,6 +17200,51 @@
      "room": "FF-R06",
      "rotation_deg": 180,
      "scale_x": 0.625
+    },
+    {
+     "asset": "rug_small",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "B2-RUG",
+     "level": "FF",
+     "position": [
+      7.535,
+      2.55,
+      -1.7
+     ],
+     "room": "FF-R06",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "pouffe",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "B2-POUFFE",
+     "level": "FF",
+     "position": [
+      7.565,
+      2.55,
+      -1.485
+     ],
+     "room": "FF-R06",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "shelf_floating",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "B2-SHELF",
+     "level": "FF",
+     "position": [
+      9.81,
+      3.65,
+      -0.86
+     ],
+     "room": "FF-R06",
+     "rotation_deg": 270,
+     "scale_x": 1.071429
     },
     {
      "asset": "radiator",
@@ -14356,6 +17427,21 @@
      "scale_x": 0.625
     },
     {
+     "asset": "window_bench",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "B3-BENCH",
+     "level": "FF",
+     "position": [
+      8.56,
+      2.55,
+      -5.17
+     ],
+     "room": "FF-R07",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
      "asset": "radiator",
      "authority": "auto_generated",
      "group": "styled",
@@ -14386,7 +17472,7 @@
      "scale_x": 1.0
     },
     {
-     "asset": "bed_double_upholstered",
+     "asset": "bed_single",
      "authority": "auto_generated",
      "group": "essential",
      "id": "L4-BED",
@@ -14394,22 +17480,7 @@
      "position": [
       3.255,
       5.1,
-      -2.15
-     ],
-     "room": "LF-R01",
-     "rotation_deg": 90,
-     "scale_x": 1.0
-    },
-    {
-     "asset": "bedside_table",
-     "authority": "auto_generated",
-     "group": "furnished",
-     "id": "L4-BEDSIDE",
-     "level": "LF",
-     "position": [
-      2.43,
-      5.1,
-      -3.18
+      -4.535
      ],
      "room": "LF-R01",
      "rotation_deg": 90,
@@ -14422,39 +17493,9 @@
      "id": "L4-SOCKET",
      "level": "LF",
      "position": [
-      2.29,
+      2.24,
       5.4,
-      -3.18
-     ],
-     "room": "LF-R01",
-     "rotation_deg": 90,
-     "scale_x": 1.0
-    },
-    {
-     "asset": "table_lamp",
-     "authority": "auto_generated",
-     "group": "styled",
-     "id": "L4-LAMP",
-     "level": "LF",
-     "position": [
-      2.43,
-      5.65,
-      -3.18
-     ],
-     "room": "LF-R01",
-     "rotation_deg": 0,
-     "scale_x": 1.0
-    },
-    {
-     "asset": "wall_light_reading",
-     "authority": "auto_generated",
-     "group": "furnished",
-     "id": "L4-WALLLIGHT",
-     "level": "LF",
-     "position": [
-      2.275,
-      6.35,
-      -2.15
+      -3.9
      ],
      "room": "LF-R01",
      "rotation_deg": 90,
@@ -14464,31 +17505,16 @@
      "asset": "wardrobe",
      "authority": "auto_generated",
      "group": "essential",
-     "id": "L4-WARDROBE-1",
+     "id": "L4-WARDROBE",
      "level": "LF",
      "position": [
       5.405,
       5.1,
-      -2.65
+      -2.63
      ],
      "room": "LF-R01",
      "rotation_deg": 270,
-     "scale_x": 1.0
-    },
-    {
-     "asset": "wardrobe",
-     "authority": "auto_generated",
-     "group": "essential",
-     "id": "L4-WARDROBE-2",
-     "level": "LF",
-     "position": [
-      5.405,
-      5.1,
-      -3.65
-     ],
-     "room": "LF-R01",
-     "rotation_deg": 270,
-     "scale_x": 1.0
+     "scale_x": 0.6
     },
     {
      "asset": "chest_drawers",
@@ -14497,69 +17523,99 @@
      "id": "L4-CHEST",
      "level": "LF",
      "position": [
-      3.0,
+      5.405,
       5.1,
-      -4.9
+      -2.03
      ],
      "room": "LF-R01",
-     "rotation_deg": 0,
-     "scale_x": 1.0
+     "rotation_deg": 270,
+     "scale_x": 0.666667
     },
     {
-     "asset": "floor_lamp",
+     "asset": "desk",
      "authority": "auto_generated",
-     "group": "styled",
-     "id": "L4-LAMP-FLOOR",
+     "group": "furnished",
+     "id": "L4-DESK",
      "level": "LF",
      "position": [
-      2.5,
+      2.53,
       5.1,
-      -4.8
+      -1.93
      ],
      "room": "LF-R01",
-     "rotation_deg": 0,
+     "rotation_deg": 90,
+     "scale_x": 0.916667
+    },
+    {
+     "asset": "monitor",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "L4-MONITOR",
+     "level": "LF",
+     "position": [
+      2.48,
+      5.86,
+      -1.93
+     ],
+     "room": "LF-R01",
+     "rotation_deg": 90,
      "scale_x": 1.0
     },
     {
-     "asset": "pot_plant_small",
+     "asset": "dining_chair",
      "authority": "auto_generated",
-     "group": "styled",
-     "id": "L4-PLANT",
+     "group": "furnished",
+     "id": "L4-CHAIR",
      "level": "LF",
      "position": [
-      3.0,
-      5.95,
-      -4.9
-     ],
-     "room": "LF-R01",
-     "rotation_deg": 0,
-     "scale_x": 1.0
-    },
-    {
-     "asset": "pouffe",
-     "authority": "auto_generated",
-     "group": "styled",
-     "id": "L4-POUFFE",
-     "level": "LF",
-     "position": [
-      4.2,
+      3.13,
       5.1,
-      -4.1
+      -2.03
+     ],
+     "room": "LF-R01",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "radiator",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "L4-RADIATOR",
+     "level": "LF",
+     "position": [
+      3.08,
+      5.3,
+      -5.14
      ],
      "room": "LF-R01",
      "rotation_deg": 0,
      "scale_x": 1.0
     },
     {
-     "asset": "mirror_round",
+     "asset": "curtain_pair",
      "authority": "auto_generated",
      "group": "styled",
-     "id": "L4-MIRROR",
+     "id": "L4-CURTAINS",
      "level": "LF",
      "position": [
-      3.6,
-      6.2,
-      -5.12
+      3.33,
+      5.1,
+      -5.11
+     ],
+     "room": "LF-R01",
+     "rotation_deg": 0,
+     "scale_x": 0.833333
+    },
+    {
+     "asset": "rug_round",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "L4-RUG",
+     "level": "LF",
+     "position": [
+      3.78,
+      5.1,
+      -2.58
      ],
      "room": "LF-R01",
      "rotation_deg": 0,
@@ -14574,55 +17630,55 @@
      "position": [
       3.255,
       7.1,
-      -1.5
+      -5.15
      ],
      "room": "LF-R01",
      "rotation_deg": 0,
      "scale_x": 1.0
     },
     {
-     "asset": "bed_double_upholstered",
+     "asset": "bed_single",
      "authority": "auto_generated",
      "group": "essential",
      "id": "L5-BED",
      "level": "LF",
      "position": [
-      8.885,
+      7.79,
       5.1,
-      -2.15
+      -2.13
      ],
      "room": "LF-R02",
-     "rotation_deg": 270,
+     "rotation_deg": 90,
      "scale_x": 1.0
     },
     {
      "asset": "bedside_table",
      "authority": "auto_generated",
      "group": "furnished",
-     "id": "L5-BEDSIDE",
+     "id": "L5-BEDSIDE-1",
      "level": "LF",
      "position": [
-      9.71,
+      6.965,
       5.1,
-      -3.18
+      -2.855
      ],
      "room": "LF-R02",
-     "rotation_deg": 270,
+     "rotation_deg": 90,
      "scale_x": 1.0
     },
     {
-     "asset": "socket_double",
+     "asset": "bedside_table",
      "authority": "auto_generated",
-     "group": "styled",
-     "id": "L5-SOCKET",
+     "group": "furnished",
+     "id": "L5-BEDSIDE-2",
      "level": "LF",
      "position": [
-      9.88,
-      5.4,
-      -3.18
+      6.965,
+      5.1,
+      -1.555
      ],
      "room": "LF-R02",
-     "rotation_deg": 270,
+     "rotation_deg": 90,
      "scale_x": 1.0
     },
     {
@@ -14632,117 +17688,72 @@
      "id": "L5-LAMP",
      "level": "LF",
      "position": [
-      9.71,
+      6.965,
       5.65,
-      -3.18
+      -2.855
      ],
      "room": "LF-R02",
      "rotation_deg": 0,
      "scale_x": 1.0
     },
     {
-     "asset": "wall_light_reading",
+     "asset": "socket_double",
      "authority": "auto_generated",
-     "group": "furnished",
-     "id": "L5-WALLLIGHT",
+     "group": "styled",
+     "id": "L5-SOCKET",
      "level": "LF",
      "position": [
-      9.865,
-      6.35,
-      -2.15
+      6.775,
+      5.4,
+      -3.1
+     ],
+     "room": "LF-R02",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "display_shelves",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "L5-LEGO",
+     "level": "LF",
+     "position": [
+      7.3,
+      5.1,
+      -4.705
+     ],
+     "room": "LF-R02",
+     "rotation_deg": 90,
+     "scale_x": 1.175
+    },
+    {
+     "asset": "wardrobe",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "L5-CUPBOARD-A",
+     "level": "LF",
+     "position": [
+      9.61,
+      5.1,
+      -4.835
      ],
      "room": "LF-R02",
      "rotation_deg": 270,
-     "scale_x": 1.0
+     "scale_x": 0.7
     },
     {
-     "asset": "wardrobe",
-     "authority": "auto_generated",
-     "group": "essential",
-     "id": "L5-WARDROBE-1",
-     "level": "LF",
-     "position": [
-      7.065,
-      5.1,
-      -2.65
-     ],
-     "room": "LF-R02",
-     "rotation_deg": 90,
-     "scale_x": 1.0
-    },
-    {
-     "asset": "wardrobe",
-     "authority": "auto_generated",
-     "group": "essential",
-     "id": "L5-WARDROBE-2",
-     "level": "LF",
-     "position": [
-      7.065,
-      5.1,
-      -3.65
-     ],
-     "room": "LF-R02",
-     "rotation_deg": 90,
-     "scale_x": 1.0
-    },
-    {
-     "asset": "chest_drawers",
+     "asset": "cabinet_low",
      "authority": "auto_generated",
      "group": "furnished",
-     "id": "L5-CHEST",
+     "id": "L5-VANITY",
      "level": "LF",
      "position": [
-      8.7,
+      9.71,
       5.1,
-      -4.9
+      -4.085
      ],
      "room": "LF-R02",
-     "rotation_deg": 0,
-     "scale_x": 1.0
-    },
-    {
-     "asset": "floor_lamp",
-     "authority": "auto_generated",
-     "group": "styled",
-     "id": "L5-LAMP-FLOOR",
-     "level": "LF",
-     "position": [
-      9.4,
-      5.1,
-      -4.8
-     ],
-     "room": "LF-R02",
-     "rotation_deg": 0,
-     "scale_x": 1.0
-    },
-    {
-     "asset": "pot_plant_small",
-     "authority": "auto_generated",
-     "group": "styled",
-     "id": "L5-PLANT",
-     "level": "LF",
-     "position": [
-      8.7,
-      5.95,
-      -4.9
-     ],
-     "room": "LF-R02",
-     "rotation_deg": 0,
-     "scale_x": 1.0
-    },
-    {
-     "asset": "pouffe",
-     "authority": "auto_generated",
-     "group": "styled",
-     "id": "L5-POUFFE",
-     "level": "LF",
-     "position": [
-      7.6,
-      5.1,
-      -4.3
-     ],
-     "room": "LF-R02",
-     "rotation_deg": 0,
+     "rotation_deg": 270,
      "scale_x": 1.0
     },
     {
@@ -14752,13 +17763,88 @@
      "id": "L5-MIRROR",
      "level": "LF",
      "position": [
-      8.3,
+      9.89,
       6.2,
-      -5.12
+      -4.085
+     ],
+     "room": "LF-R02",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "wardrobe",
+     "authority": "auto_generated",
+     "group": "essential",
+     "id": "L5-CUPBOARD-B",
+     "level": "LF",
+     "position": [
+      9.61,
+      5.1,
+      -3.355
+     ],
+     "room": "LF-R02",
+     "rotation_deg": 270,
+     "scale_x": 0.66
+    },
+    {
+     "asset": "shoe_rack",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "L5-SHOES",
+     "level": "LF",
+     "position": [
+      9.71,
+      5.1,
+      -1.99
+     ],
+     "room": "LF-R02",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "pouffe",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "L5-STOOL",
+     "level": "LF",
+     "position": [
+      9.01,
+      5.1,
+      -4.135
      ],
      "room": "LF-R02",
      "rotation_deg": 0,
      "scale_x": 1.0
+    },
+    {
+     "asset": "radiator",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "L5-RADIATOR",
+     "level": "LF",
+     "position": [
+      8.46,
+      5.3,
+      -5.14
+     ],
+     "room": "LF-R02",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "curtain_pair",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "L5-CURTAINS",
+     "level": "LF",
+     "position": [
+      8.46,
+      5.1,
+      -5.11
+     ],
+     "room": "LF-R02",
+     "rotation_deg": 0,
+     "scale_x": 0.708333
     },
     {
      "asset": "fairy_lights",
@@ -14767,9 +17853,9 @@
      "id": "L5-FAIRY",
      "level": "LF",
      "position": [
-      8.885,
+      8.2,
       7.1,
-      -1.5
+      -5.15
      ],
      "room": "LF-R02",
      "rotation_deg": 0,
