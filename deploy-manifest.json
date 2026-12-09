@@ -1,7 +1,7 @@
 {
  "base_path": "/ali-property-demo/",
- "build": "proposed-69dd8c491fb8dbfe-preliminary",
- "file_count": 119,
+ "build": "proposed-fe20b49741dcd5e4-preliminary",
+ "file_count": 120,
  "files": [
   {
    "bytes": 0,
@@ -259,9 +259,9 @@
    "sha256": "36782bfdfcff23241d1fba11f2baeb5ec3345ea65d54b3a15722b338e51b7572"
   },
   {
-   "bytes": 245643,
+   "bytes": 251345,
    "path": "model/viewer.json",
-   "sha256": "2909061423a1f387331628893a93d5aeb69c35edbb51e29c4df874e8694e40e8"
+   "sha256": "f697d80658b6ed6611fe796d53a4d0ab325f0807303ac8dd6e24b2963078c9ac"
   },
   {
    "bytes": 6070,
@@ -369,9 +369,9 @@
    "sha256": "7b87e4e67ef4f8b0d3fe5d6f250f5a29737a380f49fba32c2a806e4e6c974981"
   },
   {
-   "bytes": 29141,
+   "bytes": 29071,
    "path": "photos/views.json",
-   "sha256": "3f3f51300464445c6dc3cdb0d116e3d529c6267dc8cb001ae6ab8216a05340ce"
+   "sha256": "4419af29012a3497611e0554bee46299fc756e9d6c5842011eeb290cd7512bd3"
   },
   {
    "bytes": 146546,
@@ -484,14 +484,19 @@
    "sha256": "17b7e600883badaf4fe8b5f599da442f18a8fb087d0dd16c8aa09acd714e5b1c"
   },
   {
-   "bytes": 3216,
+   "bytes": 4214,
    "path": "src/batch.js",
-   "sha256": "fb001c5d8fb622a96c997239e7bc072c6941a4021748f72404f6e9621691dfcb"
+   "sha256": "3982d5cbdf5b7ec75a137749d0915f3b0951dc6bea741622e5ab8462312703df"
   },
   {
    "bytes": 1400,
    "path": "src/design.js",
    "sha256": "9ff7a59eee2674d16f1e38ddab6a4a844d5d46e232b4870fa453149987f3574d"
+  },
+  {
+   "bytes": 4583,
+   "path": "src/dollhouse.js",
+   "sha256": "7481986f17155e5539d602f41958dd41cb55ca5dd17d5e81f970dbb1fe4998ae"
   },
   {
    "bytes": 21932,
@@ -509,14 +514,14 @@
    "sha256": "ac98536a69706513e3d6e46a178c35ace688e389cd82f5eab068af263eae3d2c"
   },
   {
-   "bytes": 11502,
+   "bytes": 11918,
    "path": "src/leds.js",
-   "sha256": "2db7b8fde29fffef90aab7dec498ccd2a24e958a24118f36cffd68d1fa215bce"
+   "sha256": "e78594f2976eb33321a6f890211b1b143cf272de7f8df80dc7ed0f54a89fe938"
   },
   {
-   "bytes": 13502,
+   "bytes": 17877,
    "path": "src/lighting.js",
-   "sha256": "0974ba252ee52bca78234e96b856286053de5dd0312a265a8e973c6281b2f826"
+   "sha256": "d8285233855d1c9c2bfd9ee59a4665ed1c7c79e7388c5ed2e999ac9ca211c5ee"
   },
   {
    "bytes": 1468,
@@ -524,9 +529,9 @@
    "sha256": "ec1e0899e3c1d799c5124ab01ea861dd282c7cabed9059d49e376c2eb6fa8519"
   },
   {
-   "bytes": 44567,
+   "bytes": 50438,
    "path": "src/main.js",
-   "sha256": "e0f0386da1e1970cfc4ae6ca109a9f4b83dbabe535b5125374121eaf2124893e"
+   "sha256": "e915766f515fc9e49caa5020f2523adac193c220868c8dbabac70784d0942bb9"
   },
   {
    "bytes": 26932,

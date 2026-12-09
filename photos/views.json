@@ -1,5 +1,5 @@
 {
- "build": "proposed-69dd8c491fb8dbfe-preliminary",
+ "build": "proposed-fe20b49741dcd5e4-preliminary",
  "format": "dsg-room-photos-index/1",
  "property": "cousin-property",
  "status": "ILLUSTRATIVE",
@@ -557,10 +557,10 @@
     ]
    },
    "room": "FF-R02",
-   "room_name": "Master bedroom",
+   "room_name": "Bedroom 1",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Master bedroom · View 1"
+   "title": "Bedroom 1 · View 1"
   },
   {
    "camera": {
@@ -607,10 +607,10 @@
     ]
    },
    "room": "FF-R02",
-   "room_name": "Master bedroom",
+   "room_name": "Bedroom 1",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Master bedroom · View 2"
+   "title": "Bedroom 1 · View 2"
   },
   {
    "camera": {
@@ -657,10 +657,10 @@
     ]
    },
    "room": "FF-R02",
-   "room_name": "Master bedroom",
+   "room_name": "Bedroom 1",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Master bedroom · View 3"
+   "title": "Bedroom 1 · View 3"
   },
   {
    "camera": {
@@ -861,10 +861,10 @@
     ]
    },
    "room": "LF-R01",
-   "room_name": "Loft bedroom 4",
+   "room_name": "Bedroom 4",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Loft bedroom 4 · View 1"
+   "title": "Bedroom 4 · View 1"
   },
   {
    "camera": {
@@ -911,10 +911,10 @@
     ]
    },
    "room": "LF-R01",
-   "room_name": "Loft bedroom 4",
+   "room_name": "Bedroom 4",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Loft bedroom 4 · View 2"
+   "title": "Bedroom 4 · View 2"
   },
   {
    "camera": {
@@ -961,10 +961,10 @@
     ]
    },
    "room": "LF-R02",
-   "room_name": "Loft bedroom 5",
+   "room_name": "Bedroom 5",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Loft bedroom 5 · View 1"
+   "title": "Bedroom 5 · View 1"
   },
   {
    "camera": {
@@ -1011,10 +1011,10 @@
     ]
    },
    "room": "LF-R02",
-   "room_name": "Loft bedroom 5",
+   "room_name": "Bedroom 5",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Loft bedroom 5 · View 2"
+   "title": "Bedroom 5 · View 2"
   },
   {
    "camera": {

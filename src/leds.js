@@ -129,10 +129,11 @@ export function buildLeds(lighting, scene, { tier = 'high', levelOf = () => null
     glowMeshes.push(mesh);
   }
 
-  // ---- limited realtime lights: a fixed pool (no shader recompiles), assigned to the nearest emitters
+  // ---- limited realtime lights: a small pool assigned to the nearest emitters. A light costs on every surface even at
+  // intensity 0, so the pool is only in the scene (visible) while the lighting scene uses LEDs (ADR 0036)
   const pool = [];
   const size = POOL[tier] ?? POOL.performance;
-  for (let i = 0; i < 4; i++) {          // the pool is always 4 lights; unused ones sit at intensity 0 (no recompiles)
+  for (let i = 0; i < 4; i++) {          // 4 pool lights exist; how many are visible changes only with the scene or the tier
     const l = new THREE.PointLight(0xffd9a8, 0, 4, 2);
     l.castShadow = false;
     l.userData.led = true;
@@ -149,7 +150,13 @@ export function buildLeds(lighting, scene, { tier = 'high', levelOf = () => null
     const k = it.reduce((a, e) => a + (e.on ? e.brightness * e.emissive : 0), 0) / it.length;
     return k * lvl;
   };
+  // visibility never follows the camera (that would recompile shaders while walking), only the scene and tier
+  const showPool = () => {
+    const lit = Object.values(state.levels).some((v) => v > 0.001);
+    pool.forEach((l, i) => { l.visible = lit && i < active; });
+  };
   const apply = () => {
+    showPool();
     for (const m of glowMeshes) m.material.emissiveIntensity = emissiveOf(m);
     state.dirty = true;
   };
@@ -167,7 +174,7 @@ export function buildLeds(lighting, scene, { tier = 'high', levelOf = () => null
     }
     scored.sort((a, b) => b.score - a.score);
     const key = scored.slice(0, active).map((s) => `${s.e.id}:${s.level}`).join('|');
-    if (key === state.lastAssign && !state.dirty) return;
+    if (key === state.lastAssign && !state.dirty) return false;
     state.lastAssign = key;
     state.dirty = false;
     pool.forEach((l, i) => {
@@ -178,6 +185,7 @@ export function buildLeds(lighting, scene, { tier = 'high', levelOf = () => null
       l.distance = s.e.radius_m;
       l.intensity = s.e.lumens * s.level * LIGHT_GAIN * 4 * (state.baked ? BAKED_GAIN : 1);
     });
+    return true;
   };
 
   return {
@@ -187,7 +195,7 @@ export function buildLeds(lighting, scene, { tier = 'high', levelOf = () => null
     scenes: lighting.scenes,
     /** A baked LED lightmap lights the architecture: the live pool is reduced to a gentle fill for furniture. */
     setBaked(on) { state.baked = on; state.dirty = true; },
-    setTier(t) { active = POOL[t] ?? POOL.performance; state.dirty = true; },
+    setTier(t) { active = POOL[t] ?? POOL.performance; showPool(); state.dirty = true; },
     setScene(name) {
       const sc = lighting.scenes[name];
       if (!sc) return false;
@@ -207,13 +215,12 @@ export function buildLeds(lighting, scene, { tier = 'high', levelOf = () => null
       for (const m of [...glowMeshes, ...trimMeshes]) {
         m.visible = (!ids || ids.includes(m.userData.level)) && !(m.userData.plane === 'ceiling' && m.userData.level === cutLevel);
       }
-      for (const l of pool) l.visible = true;
       state.visibleLevels = ids;
       state.dirty = true;
     },
     /** Current dimmer level of a group in the active scene. */
     level(group) { return state.levels[group] ?? 0; },
-    update(camPos) { assign(camPos); },
+    update(camPos) { return assign(camPos); },
     dispose() { scene.remove(root); root.traverse((o) => { o.geometry?.dispose(); o.material?.dispose?.(); }); },
   };
 }
