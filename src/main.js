@@ -335,6 +335,7 @@ async function main() {
     // furniture and every decorative / imported asset follow their level id (never their height): an isolated
     // floor shows its own furniture only, so nothing from a hidden floor floats above it (ADR 0016)
     furn.setLevels(cut === null ? null : m.levels.filter((l) => l.order === cut).map((l) => l.id));
+    parts?.showLevels(cut === null ? null : m.levels.filter((l) => l.order === cut).map((l) => l.id));
     light?.invalidate();
     leds?.showLevels(cut === null ? null : m.levels.filter((l) => l.order === cut).map((l) => l.id), cut === null ? null : m.levels.find((l) => l.order === cut)?.id);
   };
@@ -391,9 +392,20 @@ async function main() {
     const pos = target.clone().add(new THREE.Vector3(dir.x * Math.cos(el), Math.sin(el), dir.z * Math.cos(el)).multiplyScalar(dist));
     return { target, pos };
   };
+  // furniture, curtains, stair rails and lamps are not part of the batcher's cut: one global clip plane trims everything else at the same
+  // height, and furniture is drawn double-sided so a trimmed wardrobe reads as an open box (ADR 0038)
+  const dollPlane = new THREE.Plane(new THREE.Vector3(0, -1, 0), 0);
+  const furnSides = (open) => furn.root.traverse((o) => {
+    if (!o.isMesh || !o.userData.furniture || Array.isArray(o.material)) return;
+    const side = open ? THREE.DoubleSide : THREE.FrontSide;
+    if (o.material.side !== side) { o.material.side = side; o.material.needsUpdate = true; }
+  });
   const setDollhouse = (on, ord) => {
     if (on) {
       const lv = m.levels.find((l) => l.order === ord);
+      dollPlane.constant = lv.ffl_m + DOLL.cutM + 0.004;
+      renderer.clippingPlanes = [dollPlane];
+      furnSides(true);
       batcher.setClip({ y: lv.ffl_m + DOLL.cutM, kinds: DOLL_CLIP_KINDS, capKinds: new Set(['wall', 'stair', 'stair_structure']), capMaterial: dollCapMat });
       if (!dollhouse) {
         dollSaved = { pos: camera.position.clone(), target: orbit.target.clone(), bg: scene.background, fog: scene.fog,
@@ -411,6 +423,8 @@ async function main() {
     } else if (dollhouse) {
       dollhouse = false;
       batcher.setClip(null);
+      renderer.clippingPlanes = [];
+      furnSides(false);
       const s = dollSaved; dollSaved = null;
       scene.background = s.bg; scene.fog = s.fog;
       s.vis.forEach(([o, v]) => { o.visible = v; });

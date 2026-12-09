@@ -529,9 +529,9 @@
    "sha256": "ec1e0899e3c1d799c5124ab01ea861dd282c7cabed9059d49e376c2eb6fa8519"
   },
   {
-   "bytes": 50438,
+   "bytes": 51335,
    "path": "src/main.js",
-   "sha256": "e915766f515fc9e49caa5020f2523adac193c220868c8dbabac70784d0942bb9"
+   "sha256": "a4f42ee16adbbed26da23fef87a75f0173fc4e97893a1ef6dc78e1d3dbe54ba9"
   },
   {
    "bytes": 27271,
@@ -549,9 +549,9 @@
    "sha256": "62cb536525b196aa9454bd560cd590de8552c2d64484bff867caa50de62033c2"
   },
   {
-   "bytes": 2993,
+   "bytes": 3290,
    "path": "src/partitions.js",
-   "sha256": "feeffebf5cc166c574d510a524b3beb95da6a05ad05b614b394905b536ef842c"
+   "sha256": "9c5b525b9b975deb9de7363c56942e4b87fa6c4ed8d601bfa01cc88b090d6631"
   },
   {
    "bytes": 7187,

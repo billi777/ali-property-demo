@@ -42,11 +42,13 @@ export function buildPartitions(list, scene, mats) {
     items.push({ pa, group, colliders });
   }
   const state = new Map(items.map((i) => [i.pa.id, i.pa.default_on !== false]));
-  const apply = () => { for (const i of items) { const on = state.get(i.pa.id); i.group.visible = on; for (const m of i.colliders) m.visible = on; } };
+  const hiddenLevels = new Set();   // floors hidden by a level cut / the dollhouse: their partitions go with them
+  const apply = () => { for (const i of items) { const on = state.get(i.pa.id); i.group.visible = on && !hiddenLevels.has(i.pa.level); for (const m of i.colliders) m.visible = on; } };
   apply();
   return {
     items, hasAny: items.length > 0,
     isOn: (id) => state.get(id) ?? false,
+    showLevels(ids) { hiddenLevels.clear(); if (ids) for (const i of items) if (!ids.includes(i.pa.level)) hiddenLevels.add(i.pa.level); apply(); },
     setOn(id, v) { if (state.has(id)) { state.set(id, !!v); apply(); } },
     toggle(id) { this.setOn(id, !state.get(id)); return state.get(id); },
     reset() { for (const i of items) state.set(i.pa.id, i.pa.default_on !== false); apply(); },
