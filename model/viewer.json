@@ -7340,6 +7340,49 @@
         110,
         24
        ]
+      },
+      {
+       "at": [
+        0,
+        -181,
+        480
+       ],
+       "material": "metal_brass",
+       "shape": "box",
+       "size": [
+        300,
+        10,
+        12
+       ]
+      },
+      {
+       "at": [
+        0,
+        -181,
+        420
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        460,
+        4,
+        6
+       ]
+      },
+      {
+       "at": [
+        0,
+        185,
+        880
+       ],
+       "material": "ceramic_white",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        500,
+        20,
+        300
+       ]
       }
      ],
      "under_stair": null
@@ -7493,60 +7536,180 @@
       {
        "at": [
         0,
-        990,
+        975,
         0
        ],
-       "material": "fabric_oatmeal",
-       "radius": 45,
+       "material": "fabric_light_grey",
+       "radius": 40,
        "shape": "rounded_box",
        "size": [
         1620,
-        120,
+        110,
         1050
        ]
       },
       {
        "at": [
-        -480,
-        925,
-        330
+        -770,
+        920,
+        200
        ],
        "material": "fabric_light_grey",
-       "radius": 18,
+       "radius": 30,
        "shape": "rounded_box",
        "size": [
-        300,
-        40,
+        70,
+        70,
+        720
+       ]
+      },
+      {
+       "at": [
+        770,
+        920,
+        200
+       ],
+       "material": "fabric_light_grey",
+       "radius": 30,
+       "shape": "rounded_box",
+       "size": [
+        70,
+        70,
+        720
+       ]
+      },
+      {
+       "at": [
+        -700.0,
+        917,
+        260
+       ],
+       "material": "fabric_light_grey",
+       "radius": 20,
+       "shape": "rounded_box",
+       "size": [
+        157.0,
+        46,
         640
        ]
       },
       {
        "at": [
-        0,
-        925,
-        330
+        -525.0,
+        917,
+        260
        ],
-       "material": "fabric_light_grey",
-       "radius": 18,
+       "material": "fabric_oatmeal",
+       "radius": 20,
        "shape": "rounded_box",
        "size": [
-        300,
-        40,
+        157.0,
+        46,
         640
        ]
       },
       {
        "at": [
-        480,
-        925,
-        330
+        -350.0,
+        917,
+        260
        ],
        "material": "fabric_light_grey",
-       "radius": 18,
+       "radius": 20,
        "shape": "rounded_box",
        "size": [
-        300,
-        40,
+        157.0,
+        46,
+        640
+       ]
+      },
+      {
+       "at": [
+        -175.0,
+        917,
+        260
+       ],
+       "material": "fabric_oatmeal",
+       "radius": 20,
+       "shape": "rounded_box",
+       "size": [
+        157.0,
+        46,
+        640
+       ]
+      },
+      {
+       "at": [
+        0.0,
+        917,
+        260
+       ],
+       "material": "fabric_light_grey",
+       "radius": 20,
+       "shape": "rounded_box",
+       "size": [
+        157.0,
+        46,
+        640
+       ]
+      },
+      {
+       "at": [
+        175.0,
+        917,
+        260
+       ],
+       "material": "fabric_oatmeal",
+       "radius": 20,
+       "shape": "rounded_box",
+       "size": [
+        157.0,
+        46,
+        640
+       ]
+      },
+      {
+       "at": [
+        350.0,
+        917,
+        260
+       ],
+       "material": "fabric_light_grey",
+       "radius": 20,
+       "shape": "rounded_box",
+       "size": [
+        157.0,
+        46,
+        640
+       ]
+      },
+      {
+       "at": [
+        525.0,
+        917,
+        260
+       ],
+       "material": "fabric_oatmeal",
+       "radius": 20,
+       "shape": "rounded_box",
+       "size": [
+        157.0,
+        46,
+        640
+       ]
+      },
+      {
+       "at": [
+        700.0,
+        917,
+        260
+       ],
+       "material": "fabric_light_grey",
+       "radius": 20,
+       "shape": "rounded_box",
+       "size": [
+        157.0,
+        46,
         640
        ]
       },
@@ -7567,8 +7730,8 @@
       },
       {
        "at": [
-        -700,
-        -905,
+        -720.0,
+        -905.0,
         0
        ],
        "material": "metal_black",
@@ -7581,8 +7744,8 @@
       },
       {
        "at": [
-        700,
-        -905,
+        720.0,
+        -905.0,
         0
        ],
        "material": "metal_black",
@@ -7600,7 +7763,7 @@
         300
        ],
        "material": "linen_white",
-       "radius": 55,
+       "radius": 50,
        "shape": "rounded_box",
        "size": [
         1480,
@@ -7611,136 +7774,151 @@
       {
        "at": [
         0,
-        -260,
+        -255,
         480
        ],
        "material": "linen_white",
-       "radius": 34.0,
+       "radius": 32,
        "shape": "rounded_box",
        "size": [
         1520,
-        1500,
-        70
+        1476.0,
+        64
        ]
       },
       {
        "at": [
         0,
-        -790,
-        420
+        -922.5,
+        505
        ],
-       "material": "linen_white",
-       "radius": 50,
+       "material": "linen_natural",
+       "radius": 22,
        "shape": "rounded_box",
        "size": [
-        1560,
-        260,
-        120
-       ]
-      },
-      {
-       "at": [
-        0,
-        -560,
-        545
-       ],
-       "material": "wool_throw_oat",
-       "radius": 14,
-       "shape": "rounded_box",
-       "size": [
-        1500,
+        1530,
         420,
-        36
+        50
        ]
       },
       {
        "at": [
-        -380,
-        760,
+        0,
+        -676.5,
+        548
+       ],
+       "material": "fabric_cushion_rust",
+       "radius": 12,
+       "shape": "rounded_box",
+       "size": [
+        1500,
+        360,
+        30
+       ]
+      },
+      {
+       "at": [
+        -265.0,
+        815,
         500
        ],
        "material": "linen_white",
        "radius": 70,
        "shape": "rounded_box",
        "size": [
-        640,
+        520,
         170,
         400
        ]
       },
       {
        "at": [
-        380,
-        760,
+        265.0,
+        815,
         500
        ],
        "material": "linen_white",
        "radius": 70,
        "shape": "rounded_box",
        "size": [
-        640,
+        520,
         170,
         400
        ]
       },
       {
        "at": [
-        -380,
-        640,
-        590
+        -265.0,
+        715,
+        585
        ],
        "material": "linen_natural",
        "radius": 65,
        "shape": "rounded_box",
        "size": [
-        560,
+        460,
         150,
-        360
+        340
        ]
       },
       {
        "at": [
-        380,
-        640,
-        590
+        265.0,
+        715,
+        585
        ],
        "material": "linen_natural",
        "radius": 65,
        "shape": "rounded_box",
        "size": [
-        560,
+        460,
         150,
-        360
+        340
        ]
       },
       {
        "at": [
-        -170,
-        560,
-        640
+        -265.20000000000005,
+        620,
+        625
        ],
        "material": "fabric_cushion_sage",
-       "radius": 50,
+       "radius": 48,
        "shape": "rounded_box",
        "size": [
-        400,
-        110,
-        300
+        360,
+        100,
+        280
        ]
       },
       {
        "at": [
-        170,
-        560,
-        640
+        265.20000000000005,
+        620,
+        625
        ],
        "material": "fabric_oatmeal",
-       "radius": 50,
+       "radius": 48,
        "shape": "rounded_box",
        "size": [
-        400,
-        110,
-        300
+        360,
+        100,
+        280
+       ]
+      },
+      {
+       "at": [
+        0,
+        590,
+        600
+       ],
+       "material": "fabric_cushion_rust",
+       "radius": 44,
+       "shape": "rounded_box",
+       "size": [
+        655.1999999999999,
+        95,
+        150
        ]
       }
      ],
@@ -7751,7 +7929,7 @@
      "dims": [
       950,
       2050,
-      900
+      1000
      ],
      "fitted": null,
      "fixed": false,
@@ -7763,57 +7941,299 @@
       {
        "at": [
         0,
-        0,
+        975,
         0
        ],
-       "material": "fabric_oatmeal",
-       "shape": "box",
+       "material": "fabric_light_grey",
+       "radius": 40,
+       "shape": "rounded_box",
        "size": [
-        950,
-        2050,
-        300
+        1010,
+        110,
+        1050
        ]
       },
       {
        "at": [
-        0,
-        0,
-        300
+        -465,
+        920,
+        200
        ],
-       "material": "linen_white",
-       "shape": "box",
+       "material": "fabric_cushion_sage",
+       "radius": 30,
+       "shape": "rounded_box",
        "size": [
-        900,
-        1950,
-        220
-       ]
-      },
-      {
-       "at": [
-        0,
-        990,
-        0
-       ],
-       "material": "fabric_oatmeal",
-       "shape": "box",
-       "size": [
-        950,
         70,
-        900
+        70,
+        720
+       ]
+      },
+      {
+       "at": [
+        465,
+        920,
+        200
+       ],
+       "material": "fabric_cushion_sage",
+       "radius": 30,
+       "shape": "rounded_box",
+       "size": [
+        70,
+        70,
+        720
+       ]
+      },
+      {
+       "at": [
+        -395.0,
+        917,
+        260
+       ],
+       "material": "fabric_cushion_sage",
+       "radius": 20,
+       "shape": "rounded_box",
+       "size": [
+        179.5,
+        46,
+        640
+       ]
+      },
+      {
+       "at": [
+        -197.5,
+        917,
+        260
+       ],
+       "material": "fabric_oatmeal",
+       "radius": 20,
+       "shape": "rounded_box",
+       "size": [
+        179.5,
+        46,
+        640
+       ]
+      },
+      {
+       "at": [
+        0.0,
+        917,
+        260
+       ],
+       "material": "fabric_cushion_sage",
+       "radius": 20,
+       "shape": "rounded_box",
+       "size": [
+        179.5,
+        46,
+        640
+       ]
+      },
+      {
+       "at": [
+        197.5,
+        917,
+        260
+       ],
+       "material": "fabric_oatmeal",
+       "radius": 20,
+       "shape": "rounded_box",
+       "size": [
+        179.5,
+        46,
+        640
+       ]
+      },
+      {
+       "at": [
+        395.0,
+        917,
+        260
+       ],
+       "material": "fabric_cushion_sage",
+       "radius": 20,
+       "shape": "rounded_box",
+       "size": [
+        179.5,
+        46,
+        640
        ]
       },
       {
        "at": [
         0,
-        800,
-        520
+        -25,
+        70
        ],
-       "material": "linen_white",
+       "material": "fabric_oatmeal",
+       "radius": 40,
+       "shape": "rounded_box",
+       "size": [
+        930,
+        1980,
+        230
+       ]
+      },
+      {
+       "at": [
+        -415.0,
+        -905.0,
+        0
+       ],
+       "material": "metal_black",
        "shape": "box",
        "size": [
-        600,
-        330,
-        110
+        60,
+        60,
+        70
+       ]
+      },
+      {
+       "at": [
+        415.0,
+        -905.0,
+        0
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        60,
+        60,
+        70
+       ]
+      },
+      {
+       "at": [
+        0,
+        -30,
+        300
+       ],
+       "material": "linen_white",
+       "radius": 50,
+       "shape": "rounded_box",
+       "size": [
+        870,
+        1920,
+        200
+       ]
+      },
+      {
+       "at": [
+        0,
+        -255,
+        480
+       ],
+       "material": "linen_white",
+       "radius": 32,
+       "shape": "rounded_box",
+       "size": [
+        910,
+        1476.0,
+        64
+       ]
+      },
+      {
+       "at": [
+        0,
+        -922.5,
+        505
+       ],
+       "material": "linen_natural",
+       "radius": 22,
+       "shape": "rounded_box",
+       "size": [
+        920,
+        420,
+        50
+       ]
+      },
+      {
+       "at": [
+        0,
+        -676.5,
+        548
+       ],
+       "material": "fabric_cushion_rust",
+       "radius": 12,
+       "shape": "rounded_box",
+       "size": [
+        890,
+        360,
+        30
+       ]
+      },
+      {
+       "at": [
+        0.0,
+        815,
+        500
+       ],
+       "material": "linen_white",
+       "radius": 70,
+       "shape": "rounded_box",
+       "size": [
+        520,
+        170,
+        400
+       ]
+      },
+      {
+       "at": [
+        0.0,
+        715,
+        585
+       ],
+       "material": "linen_natural",
+       "radius": 65,
+       "shape": "rounded_box",
+       "size": [
+        460,
+        150,
+        340
+       ]
+      },
+      {
+       "at": [
+        -161.5,
+        620,
+        625
+       ],
+       "material": "fabric_cushion_sage",
+       "radius": 48,
+       "shape": "rounded_box",
+       "size": [
+        360,
+        100,
+        280
+       ]
+      },
+      {
+       "at": [
+        161.5,
+        620,
+        625
+       ],
+       "material": "fabric_oatmeal",
+       "radius": 48,
+       "shape": "rounded_box",
+       "size": [
+        360,
+        100,
+        280
+       ]
+      },
+      {
+       "at": [
+        0,
+        590,
+        600
+       ],
+       "material": "fabric_cushion_rust",
+       "radius": 44,
+       "shape": "rounded_box",
+       "size": [
+        399.0,
+        95,
+        150
        ]
       }
      ],
@@ -14371,6 +14791,20 @@
       {
        "at": [
         0,
+        0,
+        45
+       ],
+       "material": "metal_brushed",
+       "shape": "cylinder",
+       "size": [
+        90,
+        90,
+        3
+       ]
+      },
+      {
+       "at": [
+        0,
         -396,
         45
        ],
@@ -14398,6 +14832,34 @@
       },
       {
        "at": [
+        0,
+        -396,
+        1995
+       ],
+       "material": "metal_chrome",
+       "shape": "box",
+       "size": [
+        1100,
+        14,
+        10
+       ]
+      },
+      {
+       "at": [
+        546,
+        0,
+        1995
+       ],
+       "material": "metal_chrome",
+       "shape": "box",
+       "size": [
+        14,
+        800,
+        10
+       ]
+      },
+      {
+       "at": [
         540,
         -390,
         45
@@ -14408,6 +14870,34 @@
         22,
         22,
         1950
+       ]
+      },
+      {
+       "at": [
+        -540,
+        -396,
+        45
+       ],
+       "material": "metal_chrome",
+       "shape": "box",
+       "size": [
+        16,
+        16,
+        1950
+       ]
+      },
+      {
+       "at": [
+        -180,
+        -410,
+        900
+       ],
+       "material": "metal_chrome",
+       "shape": "box",
+       "size": [
+        16,
+        16,
+        420
        ]
       },
       {
@@ -14427,30 +14917,72 @@
       {
        "at": [
         -400,
-        300,
-        1880
+        330,
+        1900
        ],
        "material": "metal_chrome",
-       "radius": 6,
-       "shape": "rounded_box",
+       "shape": "cylinder",
        "size": [
-        180,
-        180,
-        14
+        210,
+        210,
+        12
        ]
       },
       {
        "at": [
-        0,
-        0,
-        45
+        -400,
+        355,
+        1890
        ],
-       "material": "metal_brushed",
+       "axis": "y",
+       "material": "metal_chrome",
        "shape": "cylinder",
        "size": [
-        90,
-        90,
-        2
+        20,
+        60,
+        16
+       ]
+      },
+      {
+       "at": [
+        -400,
+        360,
+        1100
+       ],
+       "material": "metal_chrome",
+       "shape": "cylinder",
+       "size": [
+        60,
+        60,
+        25
+       ]
+      },
+      {
+       "at": [
+        -400,
+        372,
+        1020
+       ],
+       "material": "metal_chrome",
+       "shape": "box",
+       "size": [
+        26,
+        40,
+        120
+       ]
+      },
+      {
+       "at": [
+        -400,
+        395,
+        600
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        260,
+        10,
+        260
        ]
       }
      ],
@@ -14762,26 +15294,85 @@
         0,
         0
        ],
-       "material": "ceramic_white",
+       "material": "metal_brass",
        "shape": "cylinder",
        "size": [
-        140,
-        140,
-        280
+        120,
+        120,
+        8
        ]
       },
       {
        "at": [
         0,
         0,
-        280
+        8
+       ],
+       "material": "ceramic_glaze_cream",
+       "shape": "cylinder",
+       "size": [
+        110,
+        110,
+        120
+       ],
+       "taper": 1.45
+      },
+      {
+       "at": [
+        0,
+        0,
+        128
+       ],
+       "material": "ceramic_glaze_cream",
+       "shape": "cylinder",
+       "size": [
+        160,
+        160,
+        70
+       ],
+       "taper": 0.5
+      },
+      {
+       "at": [
+        0,
+        0,
+        198
+       ],
+       "material": "metal_brass",
+       "shape": "cylinder",
+       "size": [
+        40,
+        40,
+        60
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        258
        ],
        "material": "lamp_shade_warm",
        "shape": "cylinder",
        "size": [
-        240,
-        240,
-        170
+        250,
+        250,
+        190
+       ],
+       "taper": 0.82
+      },
+      {
+       "at": [
+        0,
+        0,
+        446
+       ],
+       "material": "metal_brass",
+       "shape": "cylinder",
+       "size": [
+        16,
+        16,
+        4
        ]
       }
      ],
@@ -14940,29 +15531,160 @@
       {
        "at": [
         0,
-        0,
+        10,
         0
        ],
-       "material": "timber_oak_furniture",
+       "material": "metal_black",
        "shape": "box",
        "size": [
-        800,
-        460,
-        820
+        740,
+        400,
+        130
        ]
       },
       {
        "at": [
         0,
-        -20,
-        820
+        0,
+        130
        ],
-       "material": "ceramic_white",
+       "material": "timber_oak_furniture",
+       "radius": 10,
+       "shape": "rounded_box",
+       "size": [
+        800,
+        460,
+        570
+       ]
+      },
+      {
+       "at": [
+        0,
+        -232,
+        420
+       ],
+       "material": "metal_black",
        "shape": "box",
        "size": [
-        600,
-        380,
-        40
+        760,
+        5,
+        6
+       ]
+      },
+      {
+       "at": [
+        0,
+        -232,
+        170
+       ],
+       "material": "metal_black",
+       "shape": "box",
+       "size": [
+        760,
+        5,
+        6
+       ]
+      },
+      {
+       "at": [
+        0,
+        -234,
+        540
+       ],
+       "material": "metal_brass",
+       "shape": "box",
+       "size": [
+        200,
+        10,
+        12
+       ]
+      },
+      {
+       "at": [
+        0,
+        -234,
+        290
+       ],
+       "material": "metal_brass",
+       "shape": "box",
+       "size": [
+        200,
+        10,
+        12
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        700
+       ],
+       "material": "worktop_quartz_white",
+       "radius": 6,
+       "shape": "rounded_box",
+       "size": [
+        820,
+        480,
+        30
+       ]
+      },
+      {
+       "at": [
+        0,
+        -25,
+        730
+       ],
+       "material": "ceramic_white",
+       "radius": 42,
+       "shape": "rounded_box",
+       "size": [
+        430,
+        330,
+        90
+       ]
+      },
+      {
+       "at": [
+        0,
+        140,
+        730
+       ],
+       "material": "metal_chrome",
+       "shape": "cylinder",
+       "size": [
+        26,
+        26,
+        125
+       ]
+      },
+      {
+       "at": [
+        0,
+        85,
+        845
+       ],
+       "axis": "y",
+       "material": "metal_chrome",
+       "shape": "cylinder",
+       "size": [
+        22,
+        110,
+        16
+       ]
+      },
+      {
+       "at": [
+        0,
+        0,
+        760
+       ],
+       "material": "glass_clear",
+       "radius": 2,
+       "shape": "rounded_box",
+       "size": [
+        300,
+        210,
+        4
        ]
       }
      ],
