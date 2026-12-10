@@ -213,7 +213,7 @@
   "GF-R02": {
    "bytes": {
     "glb": 51368,
-    "lightmap": 140612
+    "lightmap": 140628
    },
    "elements": [
     "GF-D03.leaf",
@@ -233,7 +233,7 @@
    "hemi_scale": 0.0,
    "lightmap": "bake/GF-R02/lightmap.webp",
    "room": "GF-R02",
-   "scale": 0.9894506397061338,
+   "scale": 0.9894505273540254,
    "scene": null,
    "size": 1024
   },
@@ -285,7 +285,7 @@
    "hemi_scale": 0.0,
    "lightmap": "bake/GF-R04/lightmap.webp",
    "room": "GF-R04",
-   "scale": 0.43269309231319264,
+   "scale": 0.4326930933316973,
    "scene": null,
    "size": 1024
   },
@@ -361,7 +361,7 @@
    "hemi_scale": 0.0,
    "lightmap": "bake/GF-R07/lightmap.webp",
    "room": "GF-R07",
-   "scale": 1.2858776677089532,
+   "scale": 1.285877886982014,
    "scene": null,
    "size": 1024
   },

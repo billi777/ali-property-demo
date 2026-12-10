@@ -1,7 +1,7 @@
 {
  "base_path": "/ali-property-demo/",
  "build": "proposed-fe20b49741dcd5e4-preliminary",
- "file_count": 157,
+ "file_count": 141,
  "files": [
   {
    "bytes": 0,
@@ -14,66 +14,6 @@
    "sha256": "024f95f3fc9a4f23add0dfddb2c8cea2cd577feb195cc36ae037c8ffa25b1ab5"
   },
   {
-   "bytes": 2696312,
-   "path": "model/assets/furniture/ph_modern_arm_chair_01/desktop.glb",
-   "sha256": "5c3f7469206fb05ac1af96650d9d764fd2e201f1b64b86cda5fc9a29bed8f16d"
-  },
-  {
-   "bytes": 464816,
-   "path": "model/assets/furniture/ph_modern_arm_chair_01/mobile.glb",
-   "sha256": "2401f7ca7318a7ef6b364b7df93b9dfc0f7cd582b369b47893dfa2657c2bc8ed"
-  },
-  {
-   "bytes": 1330412,
-   "path": "model/assets/furniture/ph_modern_coffee_table_01/desktop.glb",
-   "sha256": "701a3397a077054cc93c253ce0584eb523a98e7710ac386e54815dfdbc8adad1"
-  },
-  {
-   "bytes": 247852,
-   "path": "model/assets/furniture/ph_modern_coffee_table_01/mobile.glb",
-   "sha256": "5db01cfd2372a299d3ed0222c700a5bbf7749dd81be9a9b1760406f4129f3b0d"
-  },
-  {
-   "bytes": 1778584,
-   "path": "model/assets/furniture/ph_painted_wooden_table/desktop.glb",
-   "sha256": "2bf7aa944554309f2988f05277e4cbbaa73fa2318fc60777f3dc269640a23af8"
-  },
-  {
-   "bytes": 155604,
-   "path": "model/assets/furniture/ph_painted_wooden_table/mobile.glb",
-   "sha256": "7882959899c22fe1e69e02c5a159d8f631bb528c6ff28ff02b42ec67f184afc6"
-  },
-  {
-   "bytes": 2119940,
-   "path": "model/assets/furniture/ph_potted_plant_04/desktop.glb",
-   "sha256": "514f5ff7554e7e00386a5bac8aa33b76ee4dd3f2f9725a0b288406b880b906f1"
-  },
-  {
-   "bytes": 438476,
-   "path": "model/assets/furniture/ph_potted_plant_04/mobile.glb",
-   "sha256": "16918ffc252cd0b7428f5735b0346d343efa781dd38d226338a5b549933ef236"
-  },
-  {
-   "bytes": 10684,
-   "path": "model/assets/furniture/q_bathtub/desktop.glb",
-   "sha256": "aa6614e3447bd31d180dde21b6f00be7949d4fb7052999d6d59d8c03f4c70c40"
-  },
-  {
-   "bytes": 10684,
-   "path": "model/assets/furniture/q_bathtub/mobile.glb",
-   "sha256": "aa6614e3447bd31d180dde21b6f00be7949d4fb7052999d6d59d8c03f4c70c40"
-  },
-  {
-   "bytes": 13248,
-   "path": "model/assets/furniture/q_chair_a/desktop.glb",
-   "sha256": "64e5c900e767b00a33de3990888e00387c8b8456230b9c6aeaf8673cbae4d2cb"
-  },
-  {
-   "bytes": 13248,
-   "path": "model/assets/furniture/q_chair_a/mobile.glb",
-   "sha256": "64e5c900e767b00a33de3990888e00387c8b8456230b9c6aeaf8673cbae4d2cb"
-  },
-  {
    "bytes": 16288,
    "path": "model/assets/furniture/q_houseplant_monstera/desktop.glb",
    "sha256": "66dd9fbca74f5e10883a5b6a7d2cf5c552268213d6982c09dfc34bbabfa75f8d"
@@ -82,26 +22,6 @@
    "bytes": 16288,
    "path": "model/assets/furniture/q_houseplant_monstera/mobile.glb",
    "sha256": "66dd9fbca74f5e10883a5b6a7d2cf5c552268213d6982c09dfc34bbabfa75f8d"
-  },
-  {
-   "bytes": 10000,
-   "path": "model/assets/furniture/q_light_ceiling_single/desktop.glb",
-   "sha256": "281a66be64d67f5afeba08eb8725edd262d698eb4747c97dcfd5c356402e9ea5"
-  },
-  {
-   "bytes": 10000,
-   "path": "model/assets/furniture/q_light_ceiling_single/mobile.glb",
-   "sha256": "281a66be64d67f5afeba08eb8725edd262d698eb4747c97dcfd5c356402e9ea5"
-  },
-  {
-   "bytes": 14232,
-   "path": "model/assets/furniture/q_toilet/desktop.glb",
-   "sha256": "e461c365f1626c775a846a2ac10fa90ab68c6d4a1e89945168eb6ae7a6bcd995"
-  },
-  {
-   "bytes": 14232,
-   "path": "model/assets/furniture/q_toilet/mobile.glb",
-   "sha256": "e461c365f1626c775a846a2ac10fa90ab68c6d4a1e89945168eb6ae7a6bcd995"
   },
   {
    "bytes": 154448,
@@ -339,9 +259,9 @@
    "sha256": "7581c641e3f34150b0760524392b7cae55f4aaa2cc663294690688b06a29cc46"
   },
   {
-   "bytes": 140612,
+   "bytes": 140628,
    "path": "model/bake/GF-R02/lightmap.webp",
-   "sha256": "a0862d3ba5a32765867c3c0c92c69714ae62be221805a4a755780edbda3dd132"
+   "sha256": "9b8b58d64e994078424ba9779d43dff21e962dd1d50cc3f69eb86b3c3c234547"
   },
   {
    "bytes": 38580,
@@ -394,9 +314,9 @@
    "sha256": "8e7ab3dc8cd814ba68956a0dddc58ab2ed13045bc1c74a41da21df4e1edd5a47"
   },
   {
-   "bytes": 8766,
+   "bytes": 8764,
    "path": "model/bake/index.json",
-   "sha256": "4b1563bc24bed769acc66ad35a87f2e11a8e220bbb7044fa3ed22781d033fbb0"
+   "sha256": "d3effa10ddbceb3dbf71b25c6deec967dcbb1390b5b117fbf7f1b8bed7d9777b"
   },
   {
    "bytes": 43096,
@@ -444,9 +364,9 @@
    "sha256": "36782bfdfcff23241d1fba11f2baeb5ec3345ea65d54b3a15722b338e51b7572"
   },
   {
-   "bytes": 329303,
+   "bytes": 346834,
    "path": "model/viewer.json",
-   "sha256": "41139a7163d4d5687c031894dd77a8d13745295ad09d8488a79433d20650a3c4"
+   "sha256": "6a44aa9c439d9f38135e2e20d3cfd27b9c04f57e3b378b2ed8ab56c7d9cfb7cc"
   },
   {
    "bytes": 6070,
