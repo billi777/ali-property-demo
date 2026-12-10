@@ -97,18 +97,24 @@
    "GF-D05"
   ],
   "internal_doors": "hidden",
+  "lighting_scene": "on",
   "look": {
+   "ao": 0.4,
    "backdrop": 1.5,
    "backdrop_color": "#d9d3cc",
+   "ceiling_env": 0.25,
+   "ceiling_lift": 0.6,
    "exposure": 0.7,
    "hemi": 0.6,
-   "hemi_ground": "#8a6a4a",
+   "hemi_ground": "#8b8d92",
    "hemi_inside": 0.3,
-   "hemi_sky": "#fff1df",
+   "hemi_sky": "#f3f6fb",
+   "lamp_glow": 0.9,
    "probe": 0.7,
    "sky": 0.55,
+   "smooth_paint": 1,
    "sun": 3.4,
-   "sun_color": "#ffd2a0"
+   "sun_color": "#ffe3c4"
   },
   "quality": "desktop",
   "render_scale": "native",
@@ -1205,6 +1211,581 @@
    "order": 2
   }
  ],
+ "lighting": {
+  "default_scene": "on",
+  "elements": [
+   {
+    "brightness": 0.8,
+    "cct_k": 2700,
+    "collision": false,
+    "diffuser": "opal_slim",
+    "emissive": 2.4,
+    "group": "cove",
+    "id": "GF-FAM-COVE",
+    "kind": "strip",
+    "length_m": 4.8,
+    "level": "GF",
+    "lumens": 2160.0,
+    "mount": "recessed",
+    "n": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "on": true,
+    "p0": [
+     9.22,
+     2.345,
+     -6.15
+    ],
+    "p1": [
+     9.22,
+     2.345,
+     -10.95
+    ],
+    "plane": "ceiling",
+    "property": "cousin-property",
+    "protrusion_m": 0.0,
+    "rgb": [
+     1.0,
+     0.6538,
+     0.3428
+    ],
+    "room": "GF-R06",
+    "style": "cove",
+    "width_m": 0.02
+   },
+   {
+    "brightness": 0.8,
+    "cct_k": 2700,
+    "collision": false,
+    "diffuser": "opal_slim",
+    "emissive": 2.4,
+    "group": "cove",
+    "id": "GF-R1-COVE",
+    "kind": "strip",
+    "length_m": 4.0,
+    "level": "GF",
+    "lumens": 1800.0,
+    "mount": "recessed",
+    "n": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "on": true,
+    "p0": [
+     9.556,
+     2.345,
+     -0.87
+    ],
+    "p1": [
+     9.556,
+     2.345,
+     -4.87
+    ],
+    "plane": "ceiling",
+    "property": "cousin-property",
+    "protrusion_m": 0.0,
+    "rgb": [
+     1.0,
+     0.6538,
+     0.3428
+    ],
+    "room": "GF-R03",
+    "style": "cove",
+    "width_m": 0.02
+   },
+   {
+    "brightness": 0.8,
+    "cct_k": 2700,
+    "collision": false,
+    "diffuser": "opal_slim",
+    "emissive": 2.4,
+    "group": "cove",
+    "id": "GF-R2-COVE",
+    "kind": "strip",
+    "length_m": 2.2,
+    "level": "GF",
+    "lumens": 990.0,
+    "mount": "recessed",
+    "n": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "on": true,
+    "p0": [
+     0.73,
+     2.345,
+     -1.725
+    ],
+    "p1": [
+     0.73,
+     2.345,
+     -3.925
+    ],
+    "plane": "ceiling",
+    "property": "cousin-property",
+    "protrusion_m": 0.0,
+    "rgb": [
+     1.0,
+     0.6538,
+     0.3428
+    ],
+    "room": "GF-R04",
+    "style": "cove",
+    "width_m": 0.02
+   },
+   {
+    "brightness": 0.8,
+    "cct_k": 2700,
+    "collision": false,
+    "diffuser": "opal_slim",
+    "emissive": 2.4,
+    "group": "cove",
+    "id": "GF-HALL-COVE",
+    "kind": "strip",
+    "length_m": 4.4,
+    "level": "GF",
+    "lumens": 1980.0,
+    "mount": "recessed",
+    "n": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "on": true,
+    "p0": [
+     5.07,
+     2.345,
+     -0.7
+    ],
+    "p1": [
+     5.07,
+     2.345,
+     -5.1
+    ],
+    "plane": "ceiling",
+    "property": "cousin-property",
+    "protrusion_m": 0.0,
+    "rgb": [
+     1.0,
+     0.6538,
+     0.3428
+    ],
+    "room": "GF-R02",
+    "style": "cove",
+    "width_m": 0.02
+   },
+   {
+    "brightness": 0.85,
+    "cct_k": 3000,
+    "collision": false,
+    "diffuser": "opal_slim",
+    "emissive": 2.0,
+    "group": "mirror",
+    "id": "GF-WC-MIRROR",
+    "kind": "strip",
+    "length_m": 0.52,
+    "level": "GF",
+    "lumens": 218.4,
+    "mount": "recessed",
+    "n": [
+     -0.0,
+     0.0,
+     1.0
+    ],
+    "on": true,
+    "p0": [
+     3.24,
+     1.8,
+     -1.48
+    ],
+    "p1": [
+     3.76,
+     1.8,
+     -1.48
+    ],
+    "plane": "wall",
+    "property": "cousin-property",
+    "protrusion_m": 0.0,
+    "rgb": [
+     1.0,
+     0.6949,
+     0.431
+    ],
+    "room": "GF-R01",
+    "style": "wall_wash",
+    "width_m": 0.016
+   },
+   {
+    "brightness": 0.8,
+    "cct_k": 2700,
+    "collision": false,
+    "diffuser": "opal_slim",
+    "emissive": 2.4,
+    "group": "cove",
+    "id": "FF-B1-COVE",
+    "kind": "strip",
+    "length_m": 2.6,
+    "level": "FF",
+    "lumens": 1170.0,
+    "mount": "recessed",
+    "n": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "on": true,
+    "p0": [
+     1.0,
+     4.895,
+     -2.58
+    ],
+    "p1": [
+     1.0,
+     4.895,
+     -5.18
+    ],
+    "plane": "ceiling",
+    "property": "cousin-property",
+    "protrusion_m": 0.0,
+    "rgb": [
+     1.0,
+     0.6538,
+     0.3428
+    ],
+    "room": "FF-R02",
+    "style": "cove",
+    "width_m": 0.02
+   },
+   {
+    "brightness": 0.8,
+    "cct_k": 2700,
+    "collision": false,
+    "diffuser": "opal_slim",
+    "emissive": 2.4,
+    "group": "cove",
+    "id": "FF-B3-COVE",
+    "kind": "strip",
+    "length_m": 2.2,
+    "level": "FF",
+    "lumens": 990.0,
+    "mount": "recessed",
+    "n": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "on": true,
+    "p0": [
+     7.4,
+     4.895,
+     -2.805
+    ],
+    "p1": [
+     9.6,
+     4.895,
+     -2.805
+    ],
+    "plane": "ceiling",
+    "property": "cousin-property",
+    "protrusion_m": 0.0,
+    "rgb": [
+     1.0,
+     0.6538,
+     0.3428
+    ],
+    "room": "FF-R07",
+    "style": "cove",
+    "width_m": 0.02
+   },
+   {
+    "brightness": 0.8,
+    "cct_k": 2700,
+    "collision": false,
+    "diffuser": "opal_slim",
+    "emissive": 2.4,
+    "group": "cove",
+    "id": "FF-LAND-COVE",
+    "kind": "strip",
+    "length_m": 3.0,
+    "level": "FF",
+    "lumens": 1350.0,
+    "mount": "recessed",
+    "n": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "on": true,
+    "p0": [
+     5.07,
+     4.895,
+     -0.7
+    ],
+    "p1": [
+     5.07,
+     4.895,
+     -3.7
+    ],
+    "plane": "ceiling",
+    "property": "cousin-property",
+    "protrusion_m": 0.0,
+    "rgb": [
+     1.0,
+     0.6538,
+     0.3428
+    ],
+    "room": "FF-R04",
+    "style": "cove",
+    "width_m": 0.02
+   },
+   {
+    "brightness": 0.85,
+    "cct_k": 3000,
+    "collision": false,
+    "diffuser": "opal_slim",
+    "emissive": 2.0,
+    "group": "mirror",
+    "id": "FF-BATH-MIRROR",
+    "kind": "strip",
+    "length_m": 0.52,
+    "level": "FF",
+    "lumens": 218.4,
+    "mount": "recessed",
+    "n": [
+     1.0,
+     0.0,
+     -0.0
+    ],
+    "on": true,
+    "p0": [
+     2.235,
+     4.35,
+     -0.89
+    ],
+    "p1": [
+     2.235,
+     4.35,
+     -1.41
+    ],
+    "plane": "wall",
+    "property": "cousin-property",
+    "protrusion_m": 0.0,
+    "rgb": [
+     1.0,
+     0.6949,
+     0.431
+    ],
+    "room": "FF-R01",
+    "style": "wall_wash",
+    "width_m": 0.016
+   }
+  ],
+  "emitters": [
+   {
+    "group": "mirror",
+    "id": "FF-R01:mirror",
+    "level": "FF",
+    "lumens": 185.6,
+    "position": [
+     3.235,
+     4.35,
+     -1.15
+    ],
+    "radius_m": 2.5,
+    "rgb": [
+     1.0,
+     0.6949,
+     0.431
+    ],
+    "room": "FF-R01"
+   },
+   {
+    "group": "cove",
+    "id": "FF-R02:cove",
+    "level": "FF",
+    "lumens": 936.0,
+    "position": [
+     1.0,
+     4.145,
+     -3.88
+    ],
+    "radius_m": 2.5,
+    "rgb": [
+     1.0,
+     0.6538,
+     0.3428
+    ],
+    "room": "FF-R02"
+   },
+   {
+    "group": "cove",
+    "id": "FF-R04:cove",
+    "level": "FF",
+    "lumens": 1080.0,
+    "position": [
+     5.07,
+     4.145,
+     -2.2
+    ],
+    "radius_m": 2.7,
+    "rgb": [
+     1.0,
+     0.6538,
+     0.3428
+    ],
+    "room": "FF-R04"
+   },
+   {
+    "group": "cove",
+    "id": "FF-R07:cove",
+    "level": "FF",
+    "lumens": 792.0,
+    "position": [
+     8.5,
+     4.145,
+     -2.805
+    ],
+    "radius_m": 2.5,
+    "rgb": [
+     1.0,
+     0.6538,
+     0.3428
+    ],
+    "room": "FF-R07"
+   },
+   {
+    "group": "mirror",
+    "id": "GF-R01:mirror",
+    "level": "GF",
+    "lumens": 185.6,
+    "position": [
+     3.5,
+     1.8,
+     -0.48
+    ],
+    "radius_m": 2.5,
+    "rgb": [
+     1.0,
+     0.6949,
+     0.431
+    ],
+    "room": "GF-R01"
+   },
+   {
+    "group": "cove",
+    "id": "GF-R02:cove",
+    "level": "GF",
+    "lumens": 1584.0,
+    "position": [
+     5.07,
+     1.595,
+     -2.9
+    ],
+    "radius_m": 3.96,
+    "rgb": [
+     1.0,
+     0.6538,
+     0.3428
+    ],
+    "room": "GF-R02"
+   },
+   {
+    "group": "cove",
+    "id": "GF-R03:cove",
+    "level": "GF",
+    "lumens": 1440.0,
+    "position": [
+     9.556,
+     1.595,
+     -2.87
+    ],
+    "radius_m": 3.6,
+    "rgb": [
+     1.0,
+     0.6538,
+     0.3428
+    ],
+    "room": "GF-R03"
+   },
+   {
+    "group": "cove",
+    "id": "GF-R04:cove",
+    "level": "GF",
+    "lumens": 792.0,
+    "position": [
+     0.73,
+     1.595,
+     -2.825
+    ],
+    "radius_m": 2.5,
+    "rgb": [
+     1.0,
+     0.6538,
+     0.3428
+    ],
+    "room": "GF-R04"
+   },
+   {
+    "group": "cove",
+    "id": "GF-R06:cove",
+    "level": "GF",
+    "lumens": 1728.0,
+    "position": [
+     9.22,
+     1.595,
+     -8.55
+    ],
+    "radius_m": 4.32,
+    "rgb": [
+     1.0,
+     0.6538,
+     0.3428
+    ],
+    "room": "GF-R06"
+   }
+  ],
+  "format": "dsg-lighting/1",
+  "groups": {
+   "cove": {
+    "label": "Ceiling coves"
+   },
+   "mirror": {
+    "label": "Mirror lights"
+   }
+  },
+  "property": "cousin-property",
+  "scenes": {
+   "evening": {
+    "daylight": 0.1,
+    "label": "Warm evening",
+    "levels": {
+     "cove": 0.9,
+     "mirror": 0.9
+    }
+   },
+   "off": {
+    "daylight": 1.0,
+    "label": "Lights off",
+    "levels": {
+     "cove": 0,
+     "mirror": 0
+    }
+   },
+   "on": {
+    "daylight": 1.0,
+    "label": "Lights on",
+    "levels": {
+     "cove": 0.4,
+     "mirror": 0.8
+    }
+   }
+  },
+  "warnings": []
+ },
  "minimap": {
   "bounds": [
    0.0,
@@ -13972,6 +14553,51 @@
      ],
      "under_stair": null
     },
+    "light_switch": {
+     "category": "electrical",
+     "dims": [
+      86,
+      16,
+      86
+     ],
+     "fitted": null,
+     "fixed": false,
+     "id": "light_switch",
+     "label": "Light switch",
+     "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
+     "mount": null,
+     "parts": [
+      {
+       "at": [
+        0,
+        0,
+        0
+       ],
+       "material": "ceramic_white",
+       "shape": "box",
+       "size": [
+        86,
+        12,
+        86
+       ]
+      },
+      {
+       "at": [
+        0,
+        -8,
+        25
+       ],
+       "material": "ceramic_white",
+       "shape": "box",
+       "size": [
+        26,
+        4,
+        36
+       ]
+      }
+     ],
+     "under_stair": null
+    },
     "media_unit_low_hero": {
      "category": "living",
      "dims": [
@@ -14784,7 +15410,7 @@
      "fitted": null,
      "fixed": false,
      "id": "mirror_round",
-     "label": "Round brass mirror",
+     "label": "Round brass-framed mirror",
      "license": "original - authored for this project (procedural parameters / primitive geometry); no third-party asset",
      "mount": null,
      "parts": [
@@ -14792,30 +15418,30 @@
        "at": [
         0,
         0,
-        0
+        300
        ],
        "axis": "y",
        "material": "metal_brass",
        "shape": "cylinder",
        "size": [
         600,
-        600,
-        30
+        30,
+        600
        ]
       },
       {
        "at": [
         0,
         -14,
-        0
+        300
        ],
        "axis": "y",
-       "material": "glass_clear",
+       "material": "metal_chrome",
        "shape": "cylinder",
        "size": [
         550,
-        550,
-        12
+        12,
+        550
        ]
       }
      ],
@@ -17855,6 +18481,21 @@
      "scale_x": 1.0
     },
     {
+     "asset": "artwork_large",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "DIN-ART",
+     "level": "GF",
+     "position": [
+      0.42,
+      1.3,
+      -8.3
+     ],
+     "room": "GF-R06",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
      "asset": "sofa_3_seat_upholstered_hero",
      "authority": "auto_generated",
      "group": "essential",
@@ -18081,6 +18722,36 @@
      "scale_x": 1.0
     },
     {
+     "asset": "artwork_large",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "R1-ART",
+     "level": "GF",
+     "position": [
+      6.79,
+      1.3,
+      -2.37
+     ],
+     "room": "GF-R03",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "mirror_round",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "R1-MIRROR",
+     "level": "GF",
+     "position": [
+      8.6,
+      1.25,
+      -5.435
+     ],
+     "room": "GF-R03",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
      "asset": "media_unit_low_hero",
      "authority": "auto_generated",
      "group": "essential",
@@ -18262,6 +18933,36 @@
      "scale_x": 0.625
     },
     {
+     "asset": "artwork_large",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "R2-ART",
+     "level": "GF",
+     "position": [
+      3.2,
+      1.3,
+      -4.062
+     ],
+     "room": "GF-R04",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "mirror_round",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "R2-MIRROR",
+     "level": "GF",
+     "position": [
+      1.5,
+      1.25,
+      -4.062
+     ],
+     "room": "GF-R04",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
      "asset": "washer_dryer_stack",
      "authority": "auto_generated",
      "group": "essential",
@@ -18376,6 +19077,21 @@
       3.4,
       0.02,
       -0.8
+     ],
+     "room": "GF-R01",
+     "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "mirror_round",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "WC-MIRROR",
+     "level": "GF",
+     "position": [
+      3.5,
+      1.15,
+      -1.458
      ],
      "room": "GF-R01",
      "rotation_deg": 0,
@@ -18500,6 +19216,21 @@
      ],
      "room": "GF-R02",
      "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "mirror_round",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "HALL-MIRROR",
+     "level": "GF",
+     "position": [
+      4.832,
+      1.25,
+      -2.2
+     ],
+     "room": "GF-R02",
+     "rotation_deg": 90,
      "scale_x": 1.0
     },
     {
@@ -19011,6 +19742,21 @@
      ],
      "room": "FF-R01",
      "rotation_deg": 0,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "mirror_round",
+     "authority": "auto_generated",
+     "group": "styled",
+     "id": "FB-MIRROR",
+     "level": "FF",
+     "position": [
+      2.258,
+      3.7,
+      -1.15
+     ],
+     "room": "FF-R01",
+     "rotation_deg": 90,
      "scale_x": 1.0
     },
     {
@@ -19915,6 +20661,126 @@
      "scale_x": 0.818182
     },
     {
+     "asset": "light_switch",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "SW-GF-D03",
+     "level": "GF",
+     "position": [
+      4.685,
+      1.2,
+      -1.21
+     ],
+     "room": "GF-R01",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "light_switch",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "SW-GF-D04",
+     "level": "GF",
+     "position": [
+      4.685,
+      1.2,
+      -3.038
+     ],
+     "room": "GF-R04",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "light_switch",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "SW-GF-D05",
+     "level": "GF",
+     "position": [
+      6.775,
+      1.2,
+      -3.816
+     ],
+     "room": "GF-R03",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "light_switch",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "SW-FF-D01",
+     "level": "FF",
+     "position": [
+      4.693,
+      3.75,
+      -1.273
+     ],
+     "room": "FF-R01",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "light_switch",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "SW-FF-D02",
+     "level": "FF",
+     "position": [
+      4.693,
+      3.75,
+      -3.323
+     ],
+     "room": "FF-R02",
+     "rotation_deg": 270,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "light_switch",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "SW-FF-D03",
+     "level": "FF",
+     "position": [
+      6.78,
+      3.75,
+      -1.273
+     ],
+     "room": "FF-R06",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "light_switch",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "SW-FF-D04",
+     "level": "FF",
+     "position": [
+      6.78,
+      3.75,
+      -4.293
+     ],
+     "room": "FF-R07",
+     "rotation_deg": 90,
+     "scale_x": 1.0
+    },
+    {
+     "asset": "light_switch",
+     "authority": "auto_generated",
+     "group": "furnished",
+     "id": "SW-FF-OP01",
+     "level": "FF",
+     "position": [
+      2.11,
+      3.75,
+      -5.745
+     ],
+     "room": "FF-R03",
+     "rotation_deg": 180,
+     "scale_x": 1.0
+    },
+    {
      "asset": "kitchen_end_panel",
      "authority": "auto_generated",
      "group": "essential",
@@ -20751,22 +21617,22 @@
      "height_mm": 2100,
      "width_mm": 900
     },
-    "evidence": "Proposed design option, NOT on the architect's drawings and not architect-approved. Position chosen from the room geometry (L2 assumed): two candidates were scored for circulation (sum of shortest walkable paths from the hall and utility openings to the kitchen worktop, dining table, family seating and garden doors, with 250 mm body clearance): A cost 60154 mm; B cost 51857 mm. Selected: B.",
+    "evidence": "Proposed design option, NOT on the architect's drawings and not architect-approved. Position chosen from the room geometry (L2 assumed): two candidates were scored for circulation (sum of shortest walkable paths from the hall and utility openings to the kitchen worktop, dining table, family seating and garden doors, with 250 mm body clearance): A cost 60154 mm; B cost 52091 mm. Selected: A.",
     "footprint_mm": [
      [
-      5275.0,
+      4860.0,
       11360.0
      ],
      [
-      5275.0,
-      7300.0
+      4860.0,
+      5735.0
      ],
      [
-      5225.0,
-      7300.0
+      4810.0,
+      5735.0
      ],
      [
-      5225.0,
+      4810.0,
       11360.0
      ]
     ],
@@ -20777,19 +21643,19 @@
     "level": "GF",
     "line_mm": [
      [
-      5250,
+      4835,
       11360
      ],
      [
-      5250,
-      7300
+      4835,
+      5735
      ]
     ],
     "note": "Divides the kitchen / dining zone (left) from the family / sitting zone (right, with the garden doors). Full-height clear glazing in slim anthracite frames, one mullion per 1200 mm, a 900 mm glazed access door. No wall is altered; switch it OFF to see the open-plan space.",
     "parts": [
      {
       "centre": [
-       5.25,
+       4.835,
        1.175,
        -11.34
       ],
@@ -20804,7 +21670,7 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
        1.175,
        -10.61
       ],
@@ -20819,7 +21685,7 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
        1.175,
        -9.86
       ],
@@ -20834,7 +21700,7 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
        1.175,
        -8.96
       ],
@@ -20849,9 +21715,9 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
        1.175,
-       -8.13
+       -7.885
       ],
       "finish": "frame_anthracite",
       "kind": "frame",
@@ -20864,9 +21730,9 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
        1.175,
-       -7.32
+       -6.81
       ],
       "finish": "frame_anthracite",
       "kind": "frame",
@@ -20879,7 +21745,22 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
+       1.175,
+       -5.755
+      ],
+      "finish": "frame_anthracite",
+      "kind": "frame",
+      "size": [
+       0.04,
+       2.35,
+       0.05
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       4.835,
        0.03,
        -10.61
       ],
@@ -20894,7 +21775,7 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
        2.32,
        -10.61
       ],
@@ -20909,14 +21790,14 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
        0.03,
-       -8.13
+       -7.3475
       ],
       "finish": "frame_anthracite",
       "kind": "frame",
       "size": [
-       1.66,
+       3.225,
        0.06,
        0.05
       ],
@@ -20924,14 +21805,14 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
        2.32,
-       -8.13
+       -7.3475
       ],
       "finish": "frame_anthracite",
       "kind": "frame",
       "size": [
-       1.66,
+       3.225,
        0.06,
        0.05
       ],
@@ -20939,7 +21820,7 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
        1.175,
        -10.985
       ],
@@ -20954,7 +21835,7 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
        1.175,
        -10.235
       ],
@@ -20969,14 +21850,14 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
        1.175,
-       -8.545
+       -8.4225
       ],
       "finish": "glass_clear",
       "kind": "glass",
       "size": [
-       0.79,
+       1.035,
        2.23,
        0.01
       ],
@@ -20984,14 +21865,14 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
        1.175,
-       -7.715
+       -7.3475
       ],
       "finish": "glass_clear",
       "kind": "glass",
       "size": [
-       0.79,
+       1.035,
        2.23,
        0.01
       ],
@@ -20999,7 +21880,22 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
+       1.175,
+       -6.2725
+      ],
+      "finish": "glass_clear",
+      "kind": "glass",
+      "size": [
+       1.035,
+       2.23,
+       0.01
+      ],
+      "yaw_deg": -90.0
+     },
+     {
+      "centre": [
+       4.835,
        2.1,
        -9.41
       ],
@@ -21014,7 +21910,7 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
        2.32,
        -9.41
       ],
@@ -21029,7 +21925,7 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
        2.205,
        -9.41
       ],
@@ -21044,7 +21940,7 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
        1.045,
        -9.41
       ],
@@ -21059,7 +21955,7 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
        1.05,
        -9.821
       ],
@@ -21074,7 +21970,7 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
        1.05,
        -8.999
       ],
@@ -21089,7 +21985,7 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
        0.04,
        -9.41
       ],
@@ -21104,7 +22000,7 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
        2.065,
        -9.41
       ],
@@ -21119,7 +22015,7 @@
      },
      {
       "centre": [
-       5.25,
+       4.835,
        1.05,
        -9.089
       ],

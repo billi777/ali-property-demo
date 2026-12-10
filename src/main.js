@@ -110,7 +110,7 @@ async function main() {
   const qualityParam = q.get('quality') ? LEGACY_ID[tierOf(q.get('quality'))] : null;
   const deviceQuality = touch ? 'mobile' : 'desktop';
   const startQuality = qualityParam ?? defs.quality ?? deviceQuality;
-  const mats = new MaterialSystem(m.visual, { mobile: startQuality === 'mobile', base: new URL('.', url).href });
+  const mats = new MaterialSystem(m.visual, { mobile: startQuality === 'mobile', base: new URL('.', url).href, smoothPaint: !!defs.look?.smooth_paint });
   const ghostMat = new THREE.MeshStandardMaterial({ color: 0xd04040, transparent: true, opacity: 0.3,
     side: THREE.DoubleSide, depthWrite: false });
   const floorMeshes = [];
@@ -138,6 +138,16 @@ async function main() {
     const origin = lay?.tiles?.[finish]?.origin ?? null;
     o.material = mats.material(finish, under ? THREE.FrontSide : THREE.DoubleSide,
       { offset: d?.kind === 'floor', origin, axis: lay?.axis ?? null, bake: o.userData.bake ?? null });
+    // ceilings read white: the room probe sees mostly the warm floor, so a down-facing ceiling would pick up its colour. A property can
+    // damp the probe on ceilings and add a neutral lift (look.ceiling_env / look.ceiling_lift, ADR 0040); absent = unchanged
+    const liftCeiling = (cm) => {
+      if (defs.look?.ceiling_lift == null || cm.userData.ceilingLift) return;
+      cm.userData.ceilingLift = true;
+      cm.envMapIntensity *= defs.look.ceiling_env ?? 1;
+      cm.emissive = cm.color.clone().multiplyScalar(defs.look.ceiling_lift);
+      cm.emissiveIntensity = 1;
+    };
+    if (cat === 'ceiling') liftCeiling(o.material);
     if (under) {   // one-sided roof/gable/cheek surfaces: inside finish on the back face
       if (!o.userData.back) {
         const back = new THREE.Mesh(o.geometry, ghostMat);
@@ -150,6 +160,7 @@ async function main() {
       const bf = chosen(under, mats.surfaceFinish(under));
       o.userData.back.userData.finish = bf;
       o.userData.back.material = mats.material(bf, THREE.BackSide);
+      if (under === 'ceiling') liftCeiling(o.userData.back.material);
     }
   };
   const gltfMeshes = [];
@@ -296,7 +307,14 @@ async function main() {
     });
     const sceneName = m.lighting.scenes[q.get('lighting')] ? q.get('lighting') : (m.lighting.scenes[defs.lighting_scene] ? defs.lighting_scene : m.lighting.default_scene);
     const syncBake = (n) => { if (bake?.hasScenes?.()) { bake.setScene(meshes, n); leds.setBaked(true); } };
+    // lit fittings (ceiling lights, lamp shades) follow the lighting scene when the property asks for it (look.lamp_glow)
+    const lampGlow = (n) => {
+      if (defs.look?.lamp_glow == null) return;
+      const peak = Math.max(0, ...Object.values(m.lighting.scenes[n]?.levels ?? {}));
+      mats.setGlow('lamp_shade_warm', '#ffd9a0', peak > 0.05 ? defs.look.lamp_glow : 0);
+    };
     leds.setScene(sceneName);
+    lampGlow(sceneName);
     syncBake(sceneName);
     const body = $('lighting-body');
     body.hidden = false;
@@ -304,7 +322,7 @@ async function main() {
     const sel = body.querySelector('select');
     for (const [id, sc] of Object.entries(m.lighting.scenes)) sel.add(new Option(sc.label, id));
     sel.value = sceneName;
-    sel.onchange = () => { leds.setScene(sel.value); syncBake(sel.value); light.invalidate(); };
+    sel.onchange = () => { leds.setScene(sel.value); lampGlow(sel.value); syncBake(sel.value); light.invalidate(); };
   }
 
   // ---- ordinary internal door LEAVES (ADR 0030): a per-property presentation setting (viewer-config defaults.internal_doors).
@@ -386,11 +404,43 @@ async function main() {
     const target = new THREE.Vector3(c.x, lv.ffl_m + 0.3, c.z);
     const vf = THREE.MathUtils.degToRad(camCfg.orbit_fov_deg);
     const hf = 2 * Math.atan(Math.tan(vf / 2) * camera.aspect);
-    const dist = Math.max(6, (r / Math.tan(Math.min(vf, hf) / 2)) * 0.82);
+    let dist = Math.max(6, (r / Math.tan(Math.min(vf, hf) / 2)) * 0.82);   // starting guess (bounding sphere)
     const el = THREE.MathUtils.degToRad(DOLL.elevDeg);
     const dir = new THREE.Vector3(0.3, 0, 1).normalize();                // from the street side, slightly right
-    const pos = target.clone().add(new THREE.Vector3(dir.x * Math.cos(el), Math.sin(el), dir.z * Math.cos(el)).multiplyScalar(dist));
-    return { target, pos };
+    const at = (d) => target.clone().add(new THREE.Vector3(dir.x * Math.cos(el), Math.sin(el), dir.z * Math.cos(el)).multiplyScalar(d));
+    // tight fit: the closest distance at which the cut floor's footprint (down to its floor, up to the cut height) still sits inside
+    // FILL of the screen, so the picked floor fills most of the view (ADR 0040)
+    const FILL = 0.93;
+    const top = lv.ffl_m + DOLL.cutM;
+    // the real wall/floor vertices (not the bounding box, which wastes the empty corners of an L-shaped plan), clamped to the cut height
+    const pts = [];
+    const v3 = new THREE.Vector3();
+    for (const o of meshes) {
+      const d = o.userData.dsg;
+      if (!(d && d.level === lv.id && (d.kind === 'wall' || d.kind === 'floor')) || !o.geometry?.attributes?.position) continue;
+      o.updateWorldMatrix(true, false);
+      const pa = o.geometry.attributes.position;
+      const stride = Math.max(1, Math.floor(pa.count / 400));
+      for (let i = 0; i < pa.count; i += stride) { v3.fromBufferAttribute(pa, i).applyMatrix4(o.matrixWorld); pts.push(new THREE.Vector3(v3.x, Math.min(v3.y, top), v3.z)); }
+    }
+    if (!pts.length) pts.push(c.clone());
+    const cam = new THREE.PerspectiveCamera(camCfg.orbit_fov_deg, camera.aspect, 0.1, 500);
+    const proj = (d) => { cam.position.copy(at(d)); cam.lookAt(target); cam.updateMatrixWorld(true); cam.updateProjectionMatrix(); return pts.map((p) => p.clone().project(cam)); };
+    const fits = (d) => proj(d).every((q) => Math.abs(q.x) <= FILL && Math.abs(q.y) <= FILL && q.z < 1);
+    for (let pass = 0; pass < 3; pass++) {
+      let lo = 2, hi = Math.max(dist * 2, 40);
+      if (!fits(hi)) break;
+      for (let i = 0; i < 22; i++) { const mid = (lo + hi) / 2; if (fits(mid)) hi = mid; else lo = mid; }
+      dist = hi;
+      // re-centre the footprint on the screen: shift the target sideways/up by the offset of the projected bounds' centre
+      const q = proj(dist);
+      let x0 = 9, x1 = -9, y0 = 9, y1 = -9;
+      for (const p of q) { x0 = Math.min(x0, p.x); x1 = Math.max(x1, p.x); y0 = Math.min(y0, p.y); y1 = Math.max(y1, p.y); }
+      const right = new THREE.Vector3().setFromMatrixColumn(cam.matrixWorld, 0), up = new THREE.Vector3().setFromMatrixColumn(cam.matrixWorld, 1);
+      const th = Math.tan(vf / 2) * dist;
+      target.addScaledVector(right, ((x0 + x1) / 2) * th * camera.aspect).addScaledVector(up, ((y0 + y1) / 2) * th);
+    }
+    return { target, pos: at(dist) };
   };
   // furniture, curtains, stair rails and lamps are not part of the batcher's cut: one global clip plane trims everything else at the same
   // height, and furniture is drawn double-sided so a trimmed wardrobe reads as an open box (ADR 0038)
@@ -881,7 +931,7 @@ async function main() {
   });
   window.__dsgViewer = {
     getRenders: () => renders,
-    manifest: m, camera, walk, setMode, setCut, goToRoom, goToStart, flyToRoom, droneClick, meshes, ground,
+    manifest: m, dollFraming, camera, walk, setMode, setCut, goToRoom, goToStart, flyToRoom, droneClick, meshes, ground,
     walkFovDefault, getWalkFov: () => walkFov, setWalkFov, getMode: () => mode, getCut: () => cut,
     getFly: () => fly, isDollhouse: () => dollhouse, orbit, camCfg, canvas, reset: () => $('reset').onclick(),
     mats, floorMeshes, renderer, scene, setChoice, getExterior: () => exterior, localModels, getChoices: () => ({ ...choices }), furn, light,

@@ -332,8 +332,10 @@ function meanLinear(image) {
 }
 
 export class MaterialSystem {
-  constructor(visual, { mobile = false, base = location.href } = {}) {
+  constructor(visual, { mobile = false, base = location.href, smoothPaint = false } = {}) {
     this.base = base;
+    this.glow = new Map();            // finish id -> { color, intensity }: lit fittings (look.lamp_glow, ADR 0041)
+    this.smoothPaint = smoothPaint;   // look.smooth_paint (ADR 0041): painted walls/ceilings are plain smooth plaster, no photographic grain
     this.visual = visual || { finishes: {}, surfaces: {}, floors: {}, underside: {}, options: [] };
     this.mobile = mobile;
     this.cache = new Map();
@@ -448,18 +450,26 @@ export class MaterialSystem {
     m.userData.dress = () => this.dress(m, id, f, axis);
     m.userData.dress();
     if (bake && !glass) bakeMaterial(m, bake);     // baked room: lightmap irradiance, live finish colour (ADR 0013)
+    const gl = this.glow.get(m.userData.finish);
+    if (gl) { m.emissive = new THREE.Color(gl.color); m.emissiveIntensity = gl.intensity; }
     this.cache.set(key, m);
     return m;
+  }
+
+  /** Make every material of a finish glow (lit lamp shades) or stop (intensity 0); materials built later pick it up too. */
+  setGlow(id, color, intensity) {
+    this.glow.set(id, { color, intensity });
+    for (const m of this.cache.values()) if (m.userData.finish === id) { m.emissive = new THREE.Color(color); m.emissiveIntensity = intensity; }
   }
 
   /** (Re)apply textures for the current quality: external photographic maps when available (procedural pattern
    *  only if they fail), the procedural pattern otherwise. Called again when quality switches. */
   dress(m, id, f, axis) {
-    const ext = f.external?.available ? f.external : null;
+    const ext = f.external?.available && !(this.smoothPaint && f.family === 'paint') ? f.external : null;
     const grainSwap = (grain) => (axis && grain ? ((grain === 'u') !== (axis === 'x') ? 1 : 0) : 0);
     m.clearcoat !== undefined && (m.clearcoat = this.clearcoat(f));
     const procedural = () => {
-      const tex = f.pattern ? this.maps(id, f) : null;
+      const tex = f.pattern && !(this.smoothPaint && f.family === 'paint') ? this.maps(id, f) : null;
       m.map = tex?.map ?? null;
       m.normalMap = tex?.normalMap ?? null;
       m.roughnessMap = null;

@@ -565,7 +565,8 @@ export async function runSelfTest({ viewer, manifest, walk, meshes, camera, walk
       await viewer.setChoice(opt, null);
     }
     // external material maps (requested when their finish is first used, e.g. by the floor switches above)
-    const matFins = Object.entries(vis.finishes).filter(([, x]) => x.external?.available);
+    const smoothPaint = !!manifest.defaults?.look?.smooth_paint;   // ADR 0041: painted surfaces are plain smooth plaster, no photographic map
+    const matFins = Object.entries(vis.finishes).filter(([, x]) => x.external?.available && !(smoothPaint && x.family === 'paint'));
     const matRoles = matFins.map(([, x]) => x.external.role);
     for (const [fid] of matFins) mats.material(fid, THREE.FrontSide);
     await mats.ready();
@@ -592,7 +593,8 @@ export async function runSelfTest({ viewer, manifest, walk, meshes, camera, walk
     const mats = viewer.mats;
     await mats.ready();
     const live = meshes.filter((o) => o.userData.dsg && !o.userData.dsg.ghost && o.userData.finish);
-    const photo = live.filter((o) => mats.finish(o.userData.finish).external?.available);
+    const smoothPaint = !!manifest.defaults?.look?.smooth_paint;
+    const photo = live.filter((o) => { const fin = mats.finish(o.userData.finish); return fin.external?.available && !(smoothPaint && fin.family === 'paint'); });
     const shown = photo.filter((o) => o.material.userData.external).length;
     const photoOk = shown === photo.length;
     const walnut = vis.finishes.walnut;

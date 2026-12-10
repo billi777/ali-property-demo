@@ -125,7 +125,7 @@ export function setupLighting(renderer, scene, camera, box, { shadows = true, gr
       composer.addPass(new RenderPass(scene, camera));
       aoPass = new GTAOPass(scene, camera, size.x, size.y);
       aoPass.updateGtaoMaterial({ radius: 0.5, distanceExponent: 1.6, thickness: 1.2, scale: 1.15, samples: AO_SAMPLES });
-      aoPass.blendIntensity = TUNE.ao ?? 0.9;
+      aoPass.blendIntensity = TUNE.ao ?? LOOK.ao ?? 0.9;
       const aoSize = aoPass.setSize.bind(aoPass);
       aoPass.setSize = (w, h) => aoSize(Math.max(1, Math.round(w * AO_SCALE)), Math.max(1, Math.round(h * AO_SCALE)));
       composer.addPass(aoPass);
@@ -305,7 +305,7 @@ export function setupLighting(renderer, scene, camera, box, { shadows = true, gr
       redraw(3);
     },
     render(moving = false) {
-      const ao = !!aoPass && (TUNE.ao ?? 0.9) > 0 && (!moving || !!AO_WHILE_MOVING);
+      const ao = !!aoPass && (TUNE.ao ?? LOOK.ao ?? 0.9) > 0 && (!moving || !!AO_WHILE_MOVING);
       if (aoPass) aoPass.enabled = ao;
       // the composer is needed for AO or bloom; otherwise the antialiased canvas is drawn directly (about half the cost)
       if (tier === 'high' && composer && (ao || bloomPass.enabled)) composer.render();

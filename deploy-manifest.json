@@ -1,6 +1,6 @@
 {
  "base_path": "/ali-property-demo/",
- "build": "proposed-fe20b49741dcd5e4-preliminary",
+ "build": "proposed-7433c3c42109ef14-preliminary",
  "file_count": 141,
  "files": [
   {
@@ -364,9 +364,9 @@
    "sha256": "36782bfdfcff23241d1fba11f2baeb5ec3345ea65d54b3a15722b338e51b7572"
   },
   {
-   "bytes": 346834,
+   "bytes": 361573,
    "path": "model/viewer.json",
-   "sha256": "6a44aa9c439d9f38135e2e20d3cfd27b9c04f57e3b378b2ed8ab56c7d9cfb7cc"
+   "sha256": "9b46085081c9e309e6b57b8204a2dc28e50d11e814a31cd6547acf63cc794584"
   },
   {
    "bytes": 6070,
@@ -476,7 +476,7 @@
   {
    "bytes": 29071,
    "path": "photos/views.json",
-   "sha256": "4419af29012a3497611e0554bee46299fc756e9d6c5842011eeb290cd7512bd3"
+   "sha256": "976395286f476ec37a554c800b2aacf8bc9dc3ab277d1245535b397bb9519bf6"
   },
   {
    "bytes": 146546,
@@ -624,9 +624,9 @@
    "sha256": "e78594f2976eb33321a6f890211b1b143cf272de7f8df80dc7ed0f54a89fe938"
   },
   {
-   "bytes": 17877,
+   "bytes": 18215,
    "path": "src/lighting.js",
-   "sha256": "d8285233855d1c9c2bfd9ee59a4665ed1c7c79e7388c5ed2e999ac9ca211c5ee"
+   "sha256": "dee55cd43bbe838e079d849eebbfeb28001fd42bc19d85cefeae0dc6934deb5f"
   },
   {
    "bytes": 1468,
@@ -634,14 +634,14 @@
    "sha256": "ec1e0899e3c1d799c5124ab01ea861dd282c7cabed9059d49e376c2eb6fa8519"
   },
   {
-   "bytes": 51335,
+   "bytes": 55840,
    "path": "src/main.js",
-   "sha256": "a4f42ee16adbbed26da23fef87a75f0173fc4e97893a1ef6dc78e1d3dbe54ba9"
+   "sha256": "41dd8ec6bbab29e5a75f97e8197576c4b848a094010732ca2c3a6ad8c6b309ad"
   },
   {
-   "bytes": 27271,
+   "bytes": 28678,
    "path": "src/materials.js",
-   "sha256": "500191c024ff6990578763a35aafe049194ba9066f236c98eb9d44a789df9950"
+   "sha256": "5dd0915f0392e3d2021e3ad282abc3c2fe9562c18f8e4f251b568e2636ebd2ec"
   },
   {
    "bytes": 12151,
@@ -679,9 +679,9 @@
    "sha256": "48e286710764e6f53733632fc9d670e72094e79e1fdd5b4b1a974e00dea389a6"
   },
   {
-   "bytes": 45112,
+   "bytes": 45437,
    "path": "src/selftest.js",
-   "sha256": "ee39d6c241042185a1e6075af53e9726b9602a09848a10bca50fd683c9eea0d6"
+   "sha256": "8bafb6de75903bc23f1c2239a9271682f7a3a1cf45addad48a4263a42979cdc6"
   },
   {
    "bytes": 3068,
