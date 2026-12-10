@@ -624,9 +624,9 @@
    "sha256": "e78594f2976eb33321a6f890211b1b143cf272de7f8df80dc7ed0f54a89fe938"
   },
   {
-   "bytes": 18215,
+   "bytes": 17899,
    "path": "src/lighting.js",
-   "sha256": "dee55cd43bbe838e079d849eebbfeb28001fd42bc19d85cefeae0dc6934deb5f"
+   "sha256": "41cb57aedb22f98b77e9aeea4ba7d9c48b603c71a7f5621dce4d1c574a6a09fb"
   },
   {
    "bytes": 1468,
@@ -634,14 +634,14 @@
    "sha256": "ec1e0899e3c1d799c5124ab01ea861dd282c7cabed9059d49e376c2eb6fa8519"
   },
   {
-   "bytes": 55840,
+   "bytes": 55106,
    "path": "src/main.js",
-   "sha256": "41dd8ec6bbab29e5a75f97e8197576c4b848a094010732ca2c3a6ad8c6b309ad"
+   "sha256": "1397e393611c993f7b616322c178713dcc072fad11bf12bc90d26272f105ce88"
   },
   {
-   "bytes": 28678,
+   "bytes": 28139,
    "path": "src/materials.js",
-   "sha256": "5dd0915f0392e3d2021e3ad282abc3c2fe9562c18f8e4f251b568e2636ebd2ec"
+   "sha256": "9f6755a9b230c13f48764729b6bd22a3c686d0a947e2c0dcec3e3e5bf5e07778"
   },
   {
    "bytes": 12151,
@@ -679,9 +679,9 @@
    "sha256": "48e286710764e6f53733632fc9d670e72094e79e1fdd5b4b1a974e00dea389a6"
   },
   {
-   "bytes": 45437,
+   "bytes": 44698,
    "path": "src/selftest.js",
-   "sha256": "8bafb6de75903bc23f1c2239a9271682f7a3a1cf45addad48a4263a42979cdc6"
+   "sha256": "896aed3d90fde63d809a100715b6c121899e925998f6ea38dc988379ee1cef1d"
   },
   {
    "bytes": 3068,

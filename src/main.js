@@ -348,7 +348,9 @@ async function main() {
       const d = o.userData.dsg;
       if (!d || cut === null) { o.visible = !o.userData.leafHidden; continue; }
       const ord = levelOrder[d.cut_level ?? d.level] ?? 0;
-      o.visible = !o.userData.leafHidden && ((ord < cut && !dollView) || (ord === cut && !CUT_HIDDEN_KINDS.has(d.kind)));
+      // dollhouse: an external door leaf stands open and full height above the cut walls, so it is hidden there (the frame is cut with the wall)
+      const dollOpenLeaf = dollView && d.kind === 'door_leaf' && !leafIds.has(d.id);
+      o.visible = !o.userData.leafHidden && !dollOpenLeaf && ((ord < cut && !dollView) || (ord === cut && !CUT_HIDDEN_KINDS.has(d.kind)));
     }
     // furniture and every decorative / imported asset follow their level id (never their height): an isolated
     // floor shows its own furniture only, so nothing from a hidden floor floats above it (ADR 0016)
