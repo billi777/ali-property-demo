@@ -1767,6 +1767,15 @@
      "mirror": 0.9
     }
    },
+   "night": {
+    "daylight": 0.0,
+    "label": "Night",
+    "levels": {
+     "cove": 0.9,
+     "mirror": 0.9
+    },
+    "night": true
+   },
    "off": {
     "daylight": 1.0,
     "label": "Lights off",

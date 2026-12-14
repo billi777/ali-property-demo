@@ -11,6 +11,7 @@ import * as THREE from 'three';
 const POOL = { high: 4, performance: 2 };
 const LIGHT_GAIN = 0.0004;          // candela per emitter lumen at scene level 1 (calibrated against the Cycles reference)
 const TRIM = new THREE.Color(0xb9bcbe);          // anodised aluminium profile
+const EXTERIOR_GAIN = 0.45;          // facade strips wash the wall gently: the strip itself is the feature (ADR 0042)
 const BAKED_GAIN = 0.3;              // with a baked LED lightmap the live lights only add light to furniture
 
 const v3 = (a) => new THREE.Vector3(a[0], a[1], a[2]);
@@ -78,7 +79,7 @@ function toGeometry(parts) {
  * @param {THREE.Scene} scene
  * @param {object} opts { tier: 'high'|'performance', levelOf: (y) => levelId, onDaylight: (f) => void }
  */
-export function buildLeds(lighting, scene, { tier = 'high', levelOf = () => null, onDaylight = () => {}, onBloom = () => {} } = {}) {
+export function buildLeds(lighting, scene, { tier = 'high', levelOf = () => null, onDaylight = () => {}, onBloom = () => {}, indoors = () => false, onNight = () => {} } = {}) {
   const root = new THREE.Group();
   root.name = 'led-lighting';
   root.userData.noCollide = true;
@@ -143,12 +144,12 @@ export function buildLeds(lighting, scene, { tier = 'high', levelOf = () => null
   let active = size;
   const emitters = lighting.emitters.map((e) => ({ ...e, pos: v3(e.position), color: new THREE.Color(...e.rgb) }));
 
-  const state = { scene: null, levels: {}, daylight: 1, dirty: true, lastAssign: '', visibleLevels: null, baked: false };
+  const state = { scene: null, levels: {}, daylight: 1, night: false, dirty: true, lastAssign: '', visibleLevels: null, baked: false };
   const emissiveOf = (mesh) => {                  // brightness x scene level x style emissive, averaged over the bucket
     const lvl = state.levels[mesh.userData.group] ?? 0;
     const it = mesh.userData.items;
     const k = it.reduce((a, e) => a + (e.on ? e.brightness * e.emissive : 0), 0) / it.length;
-    return k * lvl;
+    return k * lvl * (state.night && it[0].exterior ? 0.6 : 1);   // against a night sky less keeps the warm colour
   };
   // visibility never follows the camera (that would recompile shaders while walking), only the scene and tier
   const showPool = () => {
@@ -157,23 +158,30 @@ export function buildLeds(lighting, scene, { tier = 'high', levelOf = () => null
   };
   const apply = () => {
     showPool();
-    for (const m of glowMeshes) m.material.emissiveIntensity = emissiveOf(m);
+    for (const m of glowMeshes) {
+      m.material.emissiveIntensity = emissiveOf(m);
+      if (m.userData.plane !== 'exterior') continue;
+      m.material.emissive.setRGB(...m.userData.items[0].rgb);
+      if (state.night) m.material.emissive.g *= 0.74, m.material.emissive.b *= 0.36;
+    }
     state.dirty = true;
   };
 
   /** Pick the nearest emitters (same level as the camera) and give them to the pool. */
   const assign = (camPos) => {
     const lvl = levelOf(camPos);
+    const inside = indoors(camPos);
     const scored = [];
     for (const e of emitters) {
-      if (e.level !== lvl || (state.visibleLevels && !state.visibleLevels.includes(e.level))) continue;
+      // facade lights (ADR 0042) serve a viewer outside the house, whatever the camera height; never an isolated floor
+      if (e.exterior) { if (inside || state.visibleLevels) continue; } else if (e.level !== lvl || (state.visibleLevels && !state.visibleLevels.includes(e.level))) continue;
       const level = state.levels[e.group] ?? 0;
       if (level <= 0.001) continue;
       const d2 = e.pos.distanceToSquared(camPos) + 1;
-      scored.push({ e, level, score: (e.lumens * level) / d2 });
+      scored.push({ e, level, score: ((e.lumens * level) / d2) * (e.exterior ? 100 : 1) });
     }
     scored.sort((a, b) => b.score - a.score);
-    const key = scored.slice(0, active).map((s) => `${s.e.id}:${s.level}`).join('|');
+    const key = `${inside ? 'in' : 'out'}|` + scored.slice(0, active).map((s) => `${s.e.id}:${s.level}`).join('|');
     if (key === state.lastAssign && !state.dirty) return false;
     state.lastAssign = key;
     state.dirty = false;
@@ -182,8 +190,9 @@ export function buildLeds(lighting, scene, { tier = 'high', levelOf = () => null
       if (!s) { l.intensity = 0; return; }
       l.position.copy(s.e.pos);
       l.color.copy(s.e.color);
+      if (state.night && s.e.exterior) l.color.g *= 0.76, l.color.b *= 0.45;     // the amber of the reference photograph
       l.distance = s.e.radius_m;
-      l.intensity = s.e.lumens * s.level * LIGHT_GAIN * 4 * (state.baked ? BAKED_GAIN : 1);
+      l.intensity = s.e.lumens * s.level * LIGHT_GAIN * 4 * (s.e.exterior ? EXTERIOR_GAIN * (state.night ? 0.7 : 1) : state.baked ? BAKED_GAIN : 1);
     });
     return true;
   };
@@ -202,17 +211,20 @@ export function buildLeds(lighting, scene, { tier = 'high', levelOf = () => null
       state.scene = name;
       state.levels = { ...sc.levels };
       state.daylight = sc.daylight ?? 1;
+      state.night = !!sc.night;
       apply();
+      onNight(state.night);
       onDaylight(state.daylight);
       // restrained glow: scales with how much the LEDs matter in this scene (off = none)
       const peak = Math.max(0, ...Object.values(state.levels));
-      onBloom(peak > 0.05 ? Math.min(0.34, 0.06 + 0.3 * peak) : 0);
+      onBloom(state.night ? 0.42 : peak > 0.05 ? Math.min(0.34, 0.06 + 0.3 * peak) : 0);
       return true;
     },
     /** Floor cut: show only the LEDs of these level ids (null = all), like the rest of an isolated floor. */
     showLevels(ids, cutLevel = null) {
       // the cut floor has no ceiling in the view: its ceiling LEDs would float, so they go with it
       for (const m of [...glowMeshes, ...trimMeshes]) {
+        if (m.userData.plane === 'exterior') { m.visible = !ids; continue; }
         m.visible = (!ids || ids.includes(m.userData.level)) && !(m.userData.plane === 'ceiling' && m.userData.level === cutLevel);
       }
       state.visibleLevels = ids;
