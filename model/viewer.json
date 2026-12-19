@@ -4926,6 +4926,10 @@
   "units": "m",
   "up_axis": "Y"
  },
+ "north": {
+  "deg": 0.0,
+  "known": false
+ },
  "openings": [
   {
    "center": [
@@ -5115,6 +5119,7 @@
    "width_m": 0.765
   }
  ],
+ "price_list": "price-list.json",
  "profile": "uk-residential-preliminary",
  "property": {
   "id": "cousin-property",
