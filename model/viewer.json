@@ -117,11 +117,7 @@
    "sun_color": "#ffe3c4"
   },
   "quality": "desktop",
-  "render_scale": "native",
-  "touch": {
-   "quality": "mobile",
-   "render_scale": "performance"
-  }
+  "render_scale": "native"
  },
  "elements": {
   "DM01.cheeks": {
