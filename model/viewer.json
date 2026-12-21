@@ -1186,6 +1186,102 @@
  },
  "engine_version": "0.1.0",
  "format": "dsg-viewer-manifest/1",
+ "hotspots": {
+  "examples": 7,
+  "items": [
+   {
+    "example": true,
+    "id": "kitchen-worktop",
+    "level": "GF",
+    "position": [
+     1.05,
+     0.95,
+     -9.54
+    ],
+    "room": "GF-R06",
+    "text": "A note about the worktop: the material, thickness, edge and colour, and who supplies it.",
+    "title": "Quartz worktop"
+   },
+   {
+    "example": true,
+    "id": "rear-doors",
+    "level": "GF",
+    "position": [
+     7.17,
+     1.5,
+     -11.1
+    ],
+    "room": "GF-R06",
+    "text": "Wide doors from the kitchen to the garden (about 3.5 m on the drawings). Say whether they are bifold or sliding, and the frame colour.",
+    "title": "Rear doors, about 3.5 m"
+   },
+   {
+    "example": true,
+    "id": "underfloor-heating",
+    "level": "GF",
+    "position": [
+     3.443,
+     0.15,
+     -7.61
+    ],
+    "room": "GF-R06",
+    "text": "Say which rooms have underfloor heating, whether it is wet or electric, and how it is controlled.",
+    "title": "Underfloor heating"
+   },
+   {
+    "example": true,
+    "id": "reception-1",
+    "level": "GF",
+    "position": [
+     8.335,
+     1.1,
+     -2.87
+    ],
+    "room": "GF-R03",
+    "text": "A note about the front room: the bay window, fireplace, flooring or lighting.",
+    "title": "Reception 1"
+   },
+   {
+    "example": true,
+    "id": "utility",
+    "level": "GF",
+    "position": [
+     2.538,
+     1.1,
+     -4.819
+    ],
+    "room": "GF-R05",
+    "text": "Space for the washing machine and dryer. Add the worktop, sink and storage you plan.",
+    "title": "Utility room"
+   },
+   {
+    "example": true,
+    "id": "family-bathroom",
+    "level": "FF",
+    "position": [
+     3.056,
+     3.35,
+     -1.242
+    ],
+    "room": "FF-R01",
+    "text": "A note about the bathroom: bath, shower, tiles and the towel radiator.",
+    "title": "Family bathroom"
+   },
+   {
+    "example": true,
+    "id": "loft-bedroom",
+    "level": "LF",
+    "position": [
+     4.732,
+     6.2,
+     -2.82
+    ],
+    "room": "LF-R01",
+    "text": "Bedroom 4 in the loft. Add the roof windows, head height and storage.",
+    "title": "Loft bedroom"
+   }
+  ]
+ },
  "label": "PRELIMINARY",
  "levels": [
   {
@@ -4921,6 +5017,29 @@
   "sha256": "36782bfdfcff23241d1fba11f2baeb5ec3345ea65d54b3a15722b338e51b7572",
   "units": "m",
   "up_axis": "Y"
+ },
+ "narration": {
+  "captions": {
+   "FF-R01": "Family bathroom, about 5 square metres.",
+   "FF-R02": "Bedroom 1, about 15 square metres.",
+   "FF-R03": "Wardrobe, about 3 square metres.",
+   "FF-R04": "Landing, about 5 square metres.",
+   "FF-R05": "Cupboard, about 2 square metres.",
+   "FF-R06": "Bedroom 2, about 6 square metres.",
+   "FF-R07": "Bedroom 3, about 9 square metres.",
+   "GF-R01": "WC, about 3 square metres.",
+   "GF-R02": "Hall, about 10 square metres.",
+   "GF-R03": "Reception 1, about 16 square metres.",
+   "GF-R04": "Reception 2, about 11 square metres.",
+   "GF-R05": "Utility, about 6 square metres.",
+   "GF-R06": "Kitchen and dining and family, about 52 square metres.",
+   "GF-R07": "Entrance porch, about 2 square metres.",
+   "LF-R01": "Bedroom 4, about 12 square metres.",
+   "LF-R02": "Bedroom 5, about 12 square metres.",
+   "LF-R03": "Loft landing.",
+   "LF-R04": "Loft WC and shower, about 2 square metres."
+  },
+  "own": []
  },
  "north": {
   "deg": 0,

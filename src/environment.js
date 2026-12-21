@@ -6,6 +6,7 @@
 // procedural textures (no downloads), seeded so the same build always looks the same, never collides and never
 // changes the building. Quality tier: Performance = smaller textures, fewer plants, no foliage shadows.
 import * as THREE from 'three';
+import { buildFrontGarden, onFrontGarden } from './frontgarden.js';
 
 const rng = (seed) => () => {                       // mulberry32: deterministic
   seed |= 0; seed = (seed + 0x6D2B79F5) | 0;
@@ -113,7 +114,7 @@ function blobGeometry(detail, seed, [sx, sy, sz]) {
   return geo;
 }
 
-export function buildExterior({ scene, ground, box, manifest, tier = 'high' }) {
+export function buildExterior({ scene, ground, box, manifest, tier = 'high', siteMaterial = null }) {
   const root = new THREE.Group();
   root.name = 'exterior';
   scene.add(root);
@@ -123,10 +124,11 @@ export function buildExterior({ scene, ground, box, manifest, tier = 'high' }) {
   const gy = ground.position.y;
   const floorY = manifest.levels?.[0]?.ffl_m ?? 0;
   const size = box.getSize(new THREE.Vector3()), centre = box.getCenter(new THREE.Vector3());
-  // "front": the side the walk start faces towards the house from (the entrance side)
-  const ws = manifest.walk_start?.position;
+  // "front": the side the property's front garden is on; without one, the side the walk start faces towards the house from (a state whose
+  // walk starts at a back door would otherwise get its patio in front of the house)
+  const ws = manifest.walk_start?.position, side = manifest.site?.front_garden?.front?.normal;
   let fx = 0, fz = 1;
-  if (ws) {
+  if (side) { fx = side[0]; fz = side[2]; } else if (ws) {
     const dx = ws[0] - centre.x, dz = ws[2] - centre.z;
     if (Math.abs(dx) > Math.abs(dz)) { fx = Math.sign(dx); fz = 0; } else { fx = 0; fz = Math.sign(dz) || 1; }
   }
@@ -139,6 +141,7 @@ export function buildExterior({ scene, ground, box, manifest, tier = 'high' }) {
   const plot = { u0: -halfU - cfg.plot_margin_m, u1: halfU + cfg.plot_margin_m, vRear: -halfV - cfg.rear_m, vFront: halfV + cfg.front_m };
   const r = rng(20261202);
   const bnd = manifest.site?.boundary ?? null;
+  const fg = manifest.site?.front_garden ?? null;      // the property's own front (ADR 0069) replaces the generic path to the door
   const disposables = [];
   const keep = (x) => { disposables.push(x); return x; };
 
@@ -186,7 +189,9 @@ export function buildExterior({ scene, ground, box, manifest, tier = 'high' }) {
   slab(-halfU, halfU, -halfV - 3.4, -halfV + 0.6, patioTop);
   // path from the entrance to the front boundary (1.0 m wide), centred on the walk start
   const lateral = ws ? (ws[0] - centre.x) * fz - (ws[2] - centre.z) * fx : 0;
-  if (ws) slab(lateral - 0.5, lateral + 0.5, halfV - 0.2, plot.vFront, Math.min(gy + 0.1, floorY - 0.1));
+  if (ws && !fg) slab(lateral - 0.5, lateral + 0.5, halfV - 0.2, plot.vFront, Math.min(gy + 0.1, floorY - 0.1));
+
+  if (fg) buildFrontGarden(fg, { root, gy, high, rng, canvasTexture, keep, siteMaterial });
 
   // garden paths from the site data (outbuilding patio to the house patio): oriented paved strips in world space
   for (const p of manifest.site?.paths ?? []) {
@@ -374,6 +379,9 @@ export function buildExterior({ scene, ground, box, manifest, tier = 'high' }) {
       const v = side === 0 ? plot.vRear - 4 - r() * 8 : plot.vRear + (plot.vFront - plot.vRear) * (0.2 + 0.7 * r());
       trees.push({ u, v, y: 3.7, s: 1.7 + r() * 1.0, sy: 1.2, rot: r() * 6 });
     }
+    // a tree never stands on the front garden, the pavement or the road
+    const clear = (t) => { const a = frame.rotation.y, x = centre.x + t.u * Math.cos(a) + t.v * Math.sin(a), z = centre.z - t.u * Math.sin(a) + t.v * Math.cos(a); return !onFrontGarden(fg, x, z, 1.5); };
+    if (fg) trees.splice(0, trees.length, ...trees.filter(clear));
     blobs(trees, 64, [1, 1, 1], high);
     const trunks = keep(new THREE.InstancedMesh(new THREE.CylinderGeometry(0.12, 0.2, 4.6, 7), trunkMat, trees.length));
     trees.forEach((tr, i) => trunks.setMatrixAt(i, mat4.compose(pos.set(tr.u, gy + 2.3, tr.v), q.identity(), sc.set(0.7 + tr.s / 6, 1, 0.7 + tr.s / 6))));
