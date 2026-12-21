@@ -964,9 +964,9 @@
    "sha256": "c88c59d3058ffc05b1d7ea3051599a99b9d8cc8692d19883e427f713f12c132e"
   },
   {
-   "bytes": 8232,
+   "bytes": 8440,
    "path": "src/sungarden.js",
-   "sha256": "6736a302321ef2d23a13b187a1c0046972ef3c8ae957b0ef73dc0a12e086cadf"
+   "sha256": "61da8a6589ad387265a2a3fc7d108831677b9bb993c9826dafc1f95a514d2960"
   },
   {
    "bytes": 3852,
@@ -974,9 +974,9 @@
    "sha256": "cc3b6116500ec58accda04aade24f8021fc19331f83f6e297d23168c642de0b2"
   },
   {
-   "bytes": 4165,
+   "bytes": 4224,
    "path": "src/sunpath.js",
-   "sha256": "9623ead6f860ca8bf0053cca88bd9cf7e76ea25f16db842d193120755a0549ed"
+   "sha256": "ccc6d581990f6e1025e87b3f8bcb70b12c157040221ea16823906a3d271b307c"
   },
   {
    "bytes": 3171,
@@ -989,14 +989,14 @@
    "sha256": "46a75072ecd2e9fe9b9f7a1ba0addbae1ad23d69cde73f01837d0c759defa70c"
   },
   {
-   "bytes": 12591,
+   "bytes": 13530,
    "path": "src/tour.js",
-   "sha256": "63cac8894ef21e5af80f550b2a349002c0989bb63c67d6278909f88906a8f63b"
+   "sha256": "7c13f7bbe88f913772113b3b42be408d2602ce0740440b014c88388f35ccf2d0"
   },
   {
-   "bytes": 4216,
+   "bytes": 4636,
    "path": "src/ui.js",
-   "sha256": "745b8d5e1ebeb1642931efed279489d305b37f4200da35921a4664b418c32102"
+   "sha256": "d8dfc6a3805e8ff8f555a229b904759961ae3f3b9e18537f7cc8e5ed8d84730a"
   },
   {
    "bytes": 2552,
@@ -1019,9 +1019,9 @@
    "sha256": "c63299a33578892296bf6f10fbbbe238dd548c97893587f743866b4312bde22d"
   },
   {
-   "bytes": 43770,
+   "bytes": 44101,
    "path": "style.css",
-   "sha256": "847b1eb1d5b77b82a5551b0aca8698ca6f4d92ea0499edb6bb520bb8fb528711"
+   "sha256": "3bb6ac4693d1e573751dca04eabb2dcd723145346e093a5da4001bc589ece9e3"
   }
  ],
  "format": "dsg-deploy-package/1",
