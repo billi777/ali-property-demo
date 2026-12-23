@@ -1,5 +1,5 @@
 {
- "build": "proposed-347d5b57b9d2b4ad-preliminary",
+ "build": "proposed-2f98a00241476ea6-preliminary",
  "format": "dsg-room-photos-index/1",
  "property": "cousin-property",
  "status": "ILLUSTRATIVE",
@@ -52,7 +52,7 @@
    "room_name": "Entrance porch",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Entrance porch · View 1"
+   "title": "Stairs, seen from the front door"
   },
   {
    "camera": {
@@ -104,7 +104,7 @@
    "room_name": "Reception 1",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Reception 1 · View 1"
+   "title": "From the bay window"
   },
   {
    "camera": {
@@ -154,7 +154,7 @@
    "room_name": "Reception 1",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Reception 1 · View 2"
+   "title": "Towards the bay window"
   },
   {
    "camera": {
@@ -206,7 +206,7 @@
    "room_name": "Reception 2",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Reception 2 · View 1"
+   "title": "Sofa and TV"
   },
   {
    "camera": {
@@ -258,7 +258,7 @@
    "room_name": "Kitchen / dining / family",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Kitchen / dining / family · View 1"
+   "title": "Family area and garden doors"
   },
   {
    "camera": {
@@ -308,7 +308,7 @@
    "room_name": "Kitchen / dining / family",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Kitchen / dining / family · View 2"
+   "title": "Dining table and kitchen"
   },
   {
    "camera": {
@@ -358,7 +358,7 @@
    "room_name": "Kitchen / dining / family",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Kitchen / dining / family · View 3"
+   "title": "Family area, towards the stairs"
   },
   {
    "camera": {
@@ -408,7 +408,7 @@
    "room_name": "Kitchen / dining / family",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Kitchen / dining / family · View 4"
+   "title": "Dining table, from the worktop"
   },
   {
    "camera": {
@@ -460,7 +460,7 @@
    "room_name": "WC",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "WC · View 1"
+   "title": "Basin and WC"
   },
   {
    "camera": {
@@ -510,7 +510,7 @@
    "room_name": "Landing",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Landing · View 1"
+   "title": "Stairs to the loft"
   },
   {
    "camera": {
@@ -560,7 +560,7 @@
    "room_name": "Bedroom 1",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Bedroom 1 · View 1"
+   "title": "Bed, from the door"
   },
   {
    "camera": {
@@ -610,7 +610,7 @@
    "room_name": "Bedroom 1",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Bedroom 1 · View 2"
+   "title": "Bed and chest of drawers"
   },
   {
    "camera": {
@@ -660,7 +660,7 @@
    "room_name": "Bedroom 1",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Bedroom 1 · View 3"
+   "title": "Bed and bedside lamps"
   },
   {
    "camera": {
@@ -712,7 +712,7 @@
    "room_name": "Bedroom 2",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Bedroom 2 · View 1"
+   "title": "Bed, from the door"
   },
   {
    "camera": {
@@ -762,7 +762,7 @@
    "room_name": "Bedroom 3",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Bedroom 3 · View 1"
+   "title": "Bed, towards the landing"
   },
   {
    "camera": {
@@ -814,7 +814,7 @@
    "room_name": "Family bathroom",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Family bathroom · View 1"
+   "title": "Bath, basin and WC"
   },
   {
    "camera": {
@@ -864,7 +864,7 @@
    "room_name": "Bedroom 4",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Bedroom 4 · View 1"
+   "title": "Wardrobes and window"
   },
   {
    "camera": {
@@ -914,7 +914,7 @@
    "room_name": "Bedroom 4",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Bedroom 4 · View 2"
+   "title": "Bed under the sloping ceiling"
   },
   {
    "camera": {
@@ -964,7 +964,7 @@
    "room_name": "Bedroom 5",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Bedroom 5 · View 1"
+   "title": "Bed and window"
   },
   {
    "camera": {
@@ -1014,7 +1014,7 @@
    "room_name": "Bedroom 5",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Bedroom 5 · View 2"
+   "title": "Bed under the sloping ceiling"
   },
   {
    "camera": {
@@ -1064,7 +1064,7 @@
    "room_name": "Garden and exterior",
    "source": "imported",
    "status": "ILLUSTRATIVE — not a render of the model; not measured/approved",
-   "title": "Garden and exterior · View 1"
+   "title": "The garden doors, open"
   }
  ]
 }

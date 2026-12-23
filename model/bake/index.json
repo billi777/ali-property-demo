@@ -4,8 +4,8 @@
   "FF-R01": {
    "bytes": {
     "glb": 50956,
-    "lightmap": 282032,
-    "lightmap_small": 57278
+    "lightmap": 259402,
+    "lightmap_small": 50092
    },
    "elements": [
     "FF-D01.leaf",
@@ -27,7 +27,7 @@
    "lightmap": "bake/FF-R01/lightmap.webp",
    "lightmap_small": "bake/FF-R01/lightmap_512.webp",
    "room": "FF-R01",
-   "scale": 0.2940738635830887,
+   "scale": 0.3317382507599959,
    "scene": null,
    "size": 1024,
    "size_small": 512
@@ -35,8 +35,8 @@
   "FF-R02": {
    "bytes": {
     "glb": 54816,
-    "lightmap": 174570,
-    "lightmap_small": 33788
+    "lightmap": 166944,
+    "lightmap_small": 31650
    },
    "elements": [
     "FF-D02.leaf",
@@ -59,7 +59,7 @@
    "lightmap": "bake/FF-R02/lightmap.webp",
    "lightmap_small": "bake/FF-R02/lightmap_512.webp",
    "room": "FF-R02",
-   "scale": 0.3094601196961291,
+   "scale": 0.32916937597547846,
    "scene": null,
    "size": 1024,
    "size_small": 512
@@ -67,8 +67,8 @@
   "FF-R03": {
    "bytes": {
     "glb": 26436,
-    "lightmap": 193864,
-    "lightmap_small": 34514
+    "lightmap": 191070,
+    "lightmap_small": 34036
    },
    "elements": [
     "FF-R03.ceiling",
@@ -85,7 +85,7 @@
    "lightmap": "bake/FF-R03/lightmap.webp",
    "lightmap_small": "bake/FF-R03/lightmap_512.webp",
    "room": "FF-R03",
-   "scale": 0.760679557283714,
+   "scale": 0.7632342195265077,
    "scene": null,
    "size": 1024,
    "size_small": 512
@@ -93,8 +93,8 @@
   "FF-R04": {
    "bytes": {
     "glb": 54496,
-    "lightmap": 157876,
-    "lightmap_small": 32312
+    "lightmap": 140288,
+    "lightmap_small": 29074
    },
    "elements": [
     "FF-D01.trim",
@@ -116,7 +116,7 @@
    "lightmap": "bake/FF-R04/lightmap.webp",
    "lightmap_small": "bake/FF-R04/lightmap_512.webp",
    "room": "FF-R04",
-   "scale": 0.3758593169955024,
+   "scale": 0.409544501458073,
    "scene": null,
    "size": 1024,
    "size_small": 512
@@ -124,8 +124,8 @@
   "FF-R05": {
    "bytes": {
     "glb": 31696,
-    "lightmap": 216916,
-    "lightmap_small": 42422
+    "lightmap": 219992,
+    "lightmap_small": 42760
    },
    "elements": [
     "FF-D04.trim",
@@ -143,7 +143,7 @@
    "lightmap": "bake/FF-R05/lightmap.webp",
    "lightmap_small": "bake/FF-R05/lightmap_512.webp",
    "room": "FF-R05",
-   "scale": 0.3905783139362342,
+   "scale": 0.39638396870220144,
    "scene": null,
    "size": 1024,
    "size_small": 512
@@ -151,8 +151,8 @@
   "FF-R06": {
    "bytes": {
     "glb": 49736,
-    "lightmap": 190450,
-    "lightmap_small": 37948
+    "lightmap": 187118,
+    "lightmap_small": 37038
    },
    "elements": [
     "FF-D03.leaf",
@@ -172,7 +172,7 @@
    "lightmap": "bake/FF-R06/lightmap.webp",
    "lightmap_small": "bake/FF-R06/lightmap_512.webp",
    "room": "FF-R06",
-   "scale": 0.4486918522029367,
+   "scale": 0.45272178189425555,
    "scene": null,
    "size": 1024,
    "size_small": 512
@@ -180,8 +180,8 @@
   "FF-R07": {
    "bytes": {
     "glb": 51500,
-    "lightmap": 164510,
-    "lightmap_small": 32782
+    "lightmap": 149632,
+    "lightmap_small": 29122
    },
    "elements": [
     "FF-D04.leaf",
@@ -201,7 +201,7 @@
    "lightmap": "bake/FF-R07/lightmap.webp",
    "lightmap_small": "bake/FF-R07/lightmap_512.webp",
    "room": "FF-R07",
-   "scale": 0.3245235601134571,
+   "scale": 0.3703906623789441,
    "scene": null,
    "size": 1024,
    "size_small": 512
@@ -209,8 +209,8 @@
   "GF-R01": {
    "bytes": {
     "glb": 29784,
-    "lightmap": 184980,
-    "lightmap_small": 35178
+    "lightmap": 176366,
+    "lightmap_small": 33182
    },
    "elements": [
     "GF-D03.trim",
@@ -229,7 +229,7 @@
    "lightmap": "bake/GF-R01/lightmap.webp",
    "lightmap_small": "bake/GF-R01/lightmap_512.webp",
    "room": "GF-R01",
-   "scale": 0.7926993464421711,
+   "scale": 0.8218142156596241,
    "scene": null,
    "size": 1024,
    "size_small": 512
@@ -237,8 +237,8 @@
   "GF-R02": {
    "bytes": {
     "glb": 51368,
-    "lightmap": 140628,
-    "lightmap_small": 26712
+    "lightmap": 132710,
+    "lightmap_small": 25432
    },
    "elements": [
     "GF-D03.leaf",
@@ -259,16 +259,16 @@
    "lightmap": "bake/GF-R02/lightmap.webp",
    "lightmap_small": "bake/GF-R02/lightmap_512.webp",
    "room": "GF-R02",
-   "scale": 0.9894505273540254,
+   "scale": 0.9926553712486375,
    "scene": null,
    "size": 1024,
    "size_small": 512
   },
   "GF-R03": {
    "bytes": {
-    "glb": 38580,
-    "lightmap": 190956,
-    "lightmap_small": 37044
+    "glb": 61804,
+    "lightmap": 197492,
+    "lightmap_small": 38158
    },
    "elements": [
     "GF-D05.leaf",
@@ -276,11 +276,17 @@
     "GF-R03.ceiling",
     "GF-R03.floor",
     "GF-R03.skirting",
+    "GF-W04",
+    "GF-W05",
+    "GF-W06",
     "GF-W07",
     "GF-W08",
     "GF-W16",
     "GF-W20",
-    "GF-W22"
+    "GF-W22",
+    "GF-WN01.sill",
+    "GF-WN02.sill",
+    "GF-WN03.sill"
    ],
    "env_intensity": 0.3,
    "glb": "bake/GF-R03/lightmap.glb",
@@ -288,7 +294,7 @@
    "lightmap": "bake/GF-R03/lightmap.webp",
    "lightmap_small": "bake/GF-R03/lightmap_512.webp",
    "room": "GF-R03",
-   "scale": 0.5588534878075238,
+   "scale": 0.646848501815918,
    "scene": null,
    "size": 1024,
    "size_small": 512
@@ -296,8 +302,8 @@
   "GF-R04": {
    "bytes": {
     "glb": 33768,
-    "lightmap": 199376,
-    "lightmap_small": 38680
+    "lightmap": 181394,
+    "lightmap_small": 33820
    },
    "elements": [
     "GF-D04.trim",
@@ -317,7 +323,7 @@
    "lightmap": "bake/GF-R04/lightmap.webp",
    "lightmap_small": "bake/GF-R04/lightmap_512.webp",
    "room": "GF-R04",
-   "scale": 0.4326930933316973,
+   "scale": 0.4642930659875412,
    "scene": null,
    "size": 1024,
    "size_small": 512
@@ -325,8 +331,8 @@
   "GF-R05": {
    "bytes": {
     "glb": 19396,
-    "lightmap": 264194,
-    "lightmap_small": 51194
+    "lightmap": 257022,
+    "lightmap_small": 48780
    },
    "elements": [
     "GF-R05.ceiling",
@@ -344,7 +350,7 @@
    "lightmap": "bake/GF-R05/lightmap.webp",
    "lightmap_small": "bake/GF-R05/lightmap_512.webp",
    "room": "GF-R05",
-   "scale": 0.2967879815558536,
+   "scale": 0.3716847058764785,
    "scene": null,
    "size": 1024,
    "size_small": 512
@@ -352,8 +358,8 @@
   "GF-R06": {
    "bytes": {
     "glb": 43416,
-    "lightmap": 165312,
-    "lightmap_small": 30326
+    "lightmap": 162904,
+    "lightmap_small": 29586
    },
    "elements": [
     "GF-D02.leaf",
@@ -375,7 +381,7 @@
    "lightmap": "bake/GF-R06/lightmap.webp",
    "lightmap_small": "bake/GF-R06/lightmap_512.webp",
    "room": "GF-R06",
-   "scale": 1.0218769187930996,
+   "scale": 1.031007887002005,
    "scene": null,
    "size": 1024,
    "size_small": 512
@@ -383,8 +389,8 @@
   "GF-R07": {
    "bytes": {
     "glb": 21800,
-    "lightmap": 117694,
-    "lightmap_small": 20296
+    "lightmap": 118056,
+    "lightmap_small": 20324
    },
    "elements": [
     "GF-D01.trim",
@@ -402,7 +408,7 @@
    "lightmap": "bake/GF-R07/lightmap.webp",
    "lightmap_small": "bake/GF-R07/lightmap_512.webp",
    "room": "GF-R07",
-   "scale": 1.285877886982014,
+   "scale": 1.2931086440243804,
    "scene": null,
    "size": 1024,
    "size_small": 512
@@ -410,8 +416,8 @@
   "LF-R01": {
    "bytes": {
     "glb": 43096,
-    "lightmap": 158398,
-    "lightmap_small": 28936
+    "lightmap": 161268,
+    "lightmap_small": 30024
    },
    "elements": [
     "LF-R01.floor",
@@ -430,7 +436,7 @@
    "lightmap": "bake/LF-R01/lightmap.webp",
    "lightmap_small": "bake/LF-R01/lightmap_512.webp",
    "room": "LF-R01",
-   "scale": 0.735326517538701,
+   "scale": 0.7360764116868023,
    "scene": null,
    "size": 1024,
    "size_small": 512
@@ -438,8 +444,8 @@
   "LF-R02": {
    "bytes": {
     "glb": 55844,
-    "lightmap": 162538,
-    "lightmap_small": 31024
+    "lightmap": 164452,
+    "lightmap_small": 31742
    },
    "elements": [
     "FF-W04",
@@ -459,7 +465,7 @@
    "lightmap": "bake/LF-R02/lightmap.webp",
    "lightmap_small": "bake/LF-R02/lightmap_512.webp",
    "room": "LF-R02",
-   "scale": 0.609454349547951,
+   "scale": 0.6086627165915465,
    "scene": null,
    "size": 1024,
    "size_small": 512
@@ -467,8 +473,8 @@
   "LF-R03": {
    "bytes": {
     "glb": 2852,
-    "lightmap": 342102,
-    "lightmap_small": 60924
+    "lightmap": 347554,
+    "lightmap_small": 62834
    },
    "elements": [
     "LF-R03.floor",
@@ -480,7 +486,7 @@
    "lightmap": "bake/LF-R03/lightmap.webp",
    "lightmap_small": "bake/LF-R03/lightmap_512.webp",
    "room": "LF-R03",
-   "scale": 0.23432975916590396,
+   "scale": 0.242221315090027,
    "scene": null,
    "size": 1024,
    "size_small": 512
@@ -488,8 +494,8 @@
   "LF-R04": {
    "bytes": {
     "glb": 28668,
-    "lightmap": 166498,
-    "lightmap_small": 31834
+    "lightmap": 170464,
+    "lightmap_small": 33108
    },
    "elements": [
     "LF-R04.floor",
@@ -508,7 +514,7 @@
    "lightmap": "bake/LF-R04/lightmap.webp",
    "lightmap_small": "bake/LF-R04/lightmap_512.webp",
    "room": "LF-R04",
-   "scale": 0.623709472720764,
+   "scale": 0.6260202313664646,
    "scene": null,
    "size": 1024,
    "size_small": 512

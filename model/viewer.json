@@ -117,6 +117,7 @@
    "sun": 3.4,
    "sun_color": "#ffe3c4"
   },
+  "plants": true,
   "quality": "desktop",
   "realistic": true,
   "render_scale": "native"
@@ -1235,9 +1236,9 @@
     "id": "reception-1",
     "level": "GF",
     "position": [
-     8.335,
+     8.336,
      1.1,
-     -2.87
+     -2.66
     ],
     "room": "GF-R03",
     "text": "A note about the front room: the bay window, fireplace, flooring or lighting.",
@@ -3238,29 +3239,81 @@
      {
       "id": "GF-R03",
       "label": [
-       8.33,
-       -2.87
+       8.34,
+       -2.66
       ],
       "polys": [
        [
         [
-         6.76,
-         -5.46
-        ],
-        [
-         6.76,
+         7.2,
          -0.28
         ],
         [
-         9.91,
+         7.59,
+         0.39
+        ],
+        [
+         9.09,
+         0.39
+        ]
+       ],
+       [
+        [
+         7.2,
+         -0.28
+        ],
+        [
+         9.09,
+         0.39
+        ],
+        [
+         9.48,
          -0.28
         ]
        ],
        [
         [
+         9.48,
+         -0.28
+        ],
+        [
          9.91,
          -0.28
         ],
+        [
+         9.91,
+         -5.46
+        ]
+       ],
+       [
+        [
+         7.2,
+         -0.28
+        ],
+        [
+         9.48,
+         -0.28
+        ],
+        [
+         9.91,
+         -5.46
+        ]
+       ],
+       [
+        [
+         6.76,
+         -0.28
+        ],
+        [
+         7.2,
+         -0.28
+        ],
+        [
+         9.91,
+         -5.46
+        ]
+       ],
+       [
         [
          9.91,
          -5.46
@@ -3268,6 +3321,10 @@
         [
          6.76,
          -5.46
+        ],
+        [
+         6.76,
+         -0.28
         ]
        ]
       ]
@@ -5025,7 +5082,7 @@
  "model": {
   "file": "model.glb",
   "mapping": "glTF (x, y, z) = plan (X, Z, -Y)",
-  "sha256": "1c8aee789ce5158774e7005a888877699815fcef9a75079023b6790830bafefe",
+  "sha256": "2f633acee16e8eec5e5a5afc7158c0c7e1b03aa16c40aef3222a0303e4018524",
   "units": "m",
   "up_axis": "Y"
  },
@@ -5040,7 +5097,7 @@
    "FF-R07": "Bedroom 3, about 9 square metres.",
    "GF-R01": "WC, about 3 square metres.",
    "GF-R02": "Hall, about 10 square metres.",
-   "GF-R03": "Reception 1, about 16 square metres.",
+   "GF-R03": "Reception 1, about 18 square metres.",
    "GF-R04": "Reception 2, about 11 square metres.",
    "GF-R05": "Utility, about 6 square metres.",
    "GF-R06": "Kitchen and dining and family, about 52 square metres.",
@@ -5245,6 +5302,31 @@
    "width_m": 0.765
   }
  ],
+ "photos": {
+  "first": [
+   "pv-gf-r03-20261204213450"
+  ],
+  "rooms": [
+   "front",
+   "GF-R07",
+   "GF-R02",
+   "GF-R03",
+   "GF-R04",
+   "GF-R06",
+   "GF-R05",
+   "GF-R01",
+   "FF-R04",
+   "FF-R02",
+   "FF-R06",
+   "FF-R07",
+   "FF-R01",
+   "LF-R03",
+   "LF-R01",
+   "LF-R02",
+   "LF-R04",
+   "garden"
+  ]
+ },
  "price_list": "price-list.json",
  "profile": "uk-residential-preliminary",
  "property": {
@@ -5556,7 +5638,7 @@
    "spawn_kind": "entrance"
   },
   {
-   "area_m2": 16.27,
+   "area_m2": 17.54,
    "id": "GF-R03",
    "level": "GF",
    "name": "Reception 1",
@@ -7596,24 +7678,24 @@
    "GF-R03": {
     "axis": "z",
     "bbox": [
-     6.765,
+     6.7645,
      -5.459,
      9.906,
-     -0.28
+     0.393
     ],
     "tiles": {
      "tile_greige_porcelain_600x1200": {
       "min_cut_mm": 367,
       "origin": [
-       8.3355,
-       -2.2685
+       8.3353,
+       -1.932
       ]
      },
      "tile_light_porcelain_600": {
       "min_cut_mm": 367,
       "origin": [
-       8.3355,
-       -2.5685
+       8.3353,
+       -2.533
       ]
      }
     }
@@ -29469,7 +29551,7 @@
   "meshopt": true,
   "ktx2": true,
   "bytes": {
-   "model.glb": 558224
+   "model.glb": 560724
   }
  }
 }
