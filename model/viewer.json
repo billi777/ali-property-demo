@@ -120,7 +120,8 @@
   "plants": true,
   "quality": "desktop",
   "realistic": true,
-  "render_scale": "native"
+  "render_scale": "native",
+  "swap": true
  },
  "elements": {
   "DM01.cheeks": {
@@ -6057,6 +6058,13 @@
      "line": "Calathea Orbifolia 01 by Rico Cilliers, Rob Tuytel (CC0 1.0)",
      "source_url": "https://polyhaven.com/a/calathea_orbifolia_01",
      "title": "Calathea Orbifolia 01"
+    },
+    {
+     "creator": "Jenelle van Heerden",
+     "licence": "CC0-1.0",
+     "line": "Oak Veneer 01 by Jenelle van Heerden (CC0 1.0)",
+     "source_url": "https://polyhaven.com/a/oak_veneer_01",
+     "title": "Oak Veneer 01"
     }
    ],
    "files": [
@@ -29503,6 +29511,16 @@
  },
  "whats_new": {
   "items": [
+   {
+    "date": "2026-12-26",
+    "see": "room:GF-R03",
+    "text": "Tap a wall to change its colour: this wall or the whole room, or timber slats. More > Change it > Wall colours."
+   },
+   {
+    "date": "2026-12-26",
+    "see": "room:GF-R03",
+    "text": "The menu is simpler, and you can tap a piece of furniture to try another one."
+   },
    {
     "after": "whats-new/outside-now.webp",
     "before": "whats-new/outside-before.webp",

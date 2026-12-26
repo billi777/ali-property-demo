@@ -139,9 +139,9 @@ export async function createRealistic({ url, renderer, scene, meshes, outbuildin
   /** Furniture was rebuilt: the joinery that is still the same piece gets its places back. */
   const replace = () => { if (!placed) return; furn.root.traverse((o) => { const f = o.userData.furniture, a = o.isMesh && f && (f.merged || (o.isInstancedMesh && o.count === 1)) && !o.geometry.attributes.aRl ? joints.get(nameOf(o)) : null; if (!a) return; const g = o.geometry.toNonIndexed(); if (g.attributes.position.count * 4 !== a.length) { g.dispose(); return; } g.setAttribute('aRl', new THREE.BufferAttribute(a, 4)); o.geometry = g; }); };
   const place = () => {
-    if (placed) return; placed = true;
     const lit = litMeshes(meshes, outbuildings, furn.root, manifest.visual.furniture.assets), map = unwrap(lit, index.density, index.width);
     if (map.height !== index.height) throw new Error(`the baked light belongs to another build (${map.height} rows, not ${index.height})`);
+    placed = true;
     lit.forEach((l, i) => { const own = l.o.userData.raw ?? l.o.geometry, g = own.index ? own.toNonIndexed() : own.clone(); let uv = map.uv[i]; if (l.list) { uv = new Float32Array(g.attributes.position.count * 4); l.list.forEach((c, k) => uv.set(map.uv[i].subarray(k * 4, k * 4 + 4), c * 4)); } g.setAttribute('aRl', new THREE.BufferAttribute(uv, 4)); if (l.o.userData.surface === 'stair_tread') grainSteps(l.o, g); if (l.o.userData.furniture) { joints.set(nameOf(l.o), uv); l.o.geometry = g; } else faces.set(l.o, { real: g, was: null }); });
   };
 
@@ -351,8 +351,14 @@ ${d.kind === 'render' ? `            { float old = texture2D(uRdMap, vec2(vRw.x 
   const mm = new THREE.ShaderMaterial({ uniforms: { t: { value: null } }, depthTest: false, depthWrite: false, vertexShader: 'varying vec2 vUv; void main() { vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }',
     fragmentShader: `uniform sampler2D t; varying vec2 vUv; void main() { float s = 0.0; for (int y = 0; y < 4; y++) for (int x = 0; x < 4; x++) s += log(max(1e-5, dot(min(vec3(1e4), texture2D(t, vUv + (vec2(x, y) - 1.5) / vec2(${MW * 4}.0, ${MH * 4}.0)).rgb), vec3(0.2126, 0.7152, 0.0722)))); gl_FragColor = vec4(s / 16.0); }` });
   const mq = new THREE.Mesh(quad.geometry, mm), msc = new THREE.Scene(); mq.frustumCulled = false; msc.add(mq); let reading = false;
+  // A wall in a visitor's colour (ADR 0123) must not make the meter brighten the rest of the room: then it looks at a small copy of the same view with the approved walls. null while no wall is painted.
+  let small = null; const approved = (r) => {
+    if (!state.cam || !light.asApproved?.(true)) return null; small ??= new THREE.WebGLRenderTarget(MW * 4, MH * 4, { type: THREE.HalfFloatType, minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter });
+    const was = r.getRenderTarget(), sh = r.shadowMap.autoUpdate, need = r.shadowMap.needsUpdate, auto = r.autoClear; r.shadowMap.autoUpdate = r.shadowMap.needsUpdate = false; r.autoClear = true; r.setRenderTarget(small); r.render(scene, state.cam);
+    r.setRenderTarget(was); r.shadowMap.autoUpdate = sh; r.shadowMap.needsUpdate = need; r.autoClear = auto; light.asApproved(false); return small.texture;
+  };
   const meter = { enabled: true, needsSwap: false, clear: false, renderToScreen: false, setSize() {}, dispose() {}, value: null, render(r, _w, read) {
-    if (reading || !state.on) return; reading = true; const inside = state.inside; mm.uniforms.t.value = read.texture; const was = r.getRenderTarget(); r.setRenderTarget(mt); r.render(msc, qc); r.setRenderTarget(was);
+    if (reading || !state.on) return; reading = true; const inside = state.inside; mm.uniforms.t.value = approved(r) ?? read.texture; const was = r.getRenderTarget(); r.setRenderTarget(mt); r.render(msc, qc); r.setRenderTarget(was);
     r.readRenderTargetPixelsAsync(mt, 0, 0, MW, MH, mpx).then(() => { const v = []; let s = 0, w = 0; for (let y = 0; y < MH; y++) for (let x = 0; x < MW; x++) { const l = mpx[(y * MW + x) * 4], k = 1 - 0.6 * Math.hypot((x + 0.5) / MW - 0.5, (y + 0.5) / MH - 0.45) * 1.4; v.push(l); s += l * k; w += k; } v.sort((a, b) => a - b); const avg = Math.exp(s / w), high = Math.exp(v[Math.floor(v.length * 0.93)]); if (avg > 0 && high > 0) meter.value = { inside, avg, high }; }).catch(() => {}).finally(() => { reading = false; });
   } };
 
@@ -366,18 +372,18 @@ ${d.kind === 'render' ? `            { float old = texture2D(uRdMap, vec2(vRw.x 
     index, mirror, mir, uniforms: u, state, target, attachAll, attach, lightAt, GAIN,
     get on() { return state.on; },
     set(on) {
-      if (on === state.on) return; if (on) place(); swap(on); state.on = on; state.fresh = true; for (const m of mats.cache.values()) if (m.side === THREE.FrontSide) m.shadowSide = on || m.userData.sheet ? THREE.DoubleSide : null;      // a roof is one sheet: it keeps the sun out from both sides
+      if (on === state.on) return; if (on && !placed) furn.asDesigned(place); swap(on); state.on = on; state.fresh = true; for (const m of mats.cache.values()) if (m.side === THREE.FrontSide) m.shadowSide = on || m.userData.sheet ? THREE.DoubleSide : null;      // a roof is one sheet: it keeps the sun out from both sides
       if (on) { state.tone = renderer.toneMapping; renderer.toneMapping = THREE.CineonToneMapping; } else renderer.toneMapping = state.tone; attachAll(); for (const m of patched) m.needsUpdate = true;
       setFront(); setRound(); setOutside(); setInner(); setAnnexes(); strips?.setGain(on ? GAIN.strips : 1); if (!on) setPanes(1); light.realLook(on); leds?.setPool(!on); for (const i of outbuildings?.items ?? []) i.group.traverse((o) => { if (o.userData.outbuildingLight) o.visible = !on; }); state.dirty = true;
     },
     changed() { state.dirty = true; state.rev = (state.rev ?? 0) + 1; },
     roomAt, captured(p) { const r = roomAt(p); api.setRoom(r?.box ?? null, p); },
     /** Every display frame: the exposure follows the light where the camera is, like a camera or an eye. Returns true while it is still settling. */
-    expose(camera, dt, dollhouse = false) {
-      if (!state.on || api.still?.state.on) return false;                 // the photograph being made keeps the exposure it began with
+    expose(camera, dt, dollhouse = false, allow = 1) {      // allow: a detailed room lifts its dim walls by day, and the meter must not answer by darkening everything else
+      state.cam = camera; if (!state.on || api.still?.state.on) return false;                 // the photograph being made keeps the exposure it began with
       const r = dollhouse ? null : roomAt(camera.position), L = r ? Math.max(0.004, Math.min(lightAt(camera.position) ?? 0.1, usualLight(r))) : null, out = light.outsideExposure();
       const v = meter.value, d = light.night ? 0 : light.daylight;            // by lamplight a photograph is kept lower and warmer than by day
-      state.inside = !!r; state.want = !r ? out * (1 + 0.24 * d) : v?.inside ? Math.min(state.most / L, Math.max(state.least / L, Math.min((0.215 + 0.05 * d) / v.avg, (0.74 + 0.28 * d) / v.high))) : 0.8 / L; const jump = state.fresh || dt > 0.4; state.fresh = false;
+      state.inside = !!r; state.want = !r ? out * (1 + 0.24 * d) : v?.inside ? Math.min(state.most / L, Math.max(state.least / L, allow * Math.min((0.215 + 0.05 * d) / v.avg, (0.74 + 0.28 * d) / v.high))) : 0.8 / L; const jump = state.fresh || dt > 0.4; state.fresh = false;
       const k = jump ? 1 : 1 - Math.exp(-dt * 3.2), was = state.exposure; state.exposure = Math.exp(Math.log(was) + (Math.log(state.want) - Math.log(was)) * k); if (Math.abs(state.exposure / state.want - 1) < 0.004) state.exposure = state.want;
       renderer.toneMappingExposure = state.exposure; setInner(); setPanes(r ? Math.max(0.02, Math.min(0.96, out * 2.7 / state.exposure)) : 0.9);
       state.outdoors = !r && !NEXT.some(([x, z]) => roomAt(near.set(camera.position.x + x, camera.position.y, camera.position.z + z))); const show = !state.outdoors || light.night ? 0 : light.daylight; state.show = jump ? show : Math.abs(show - state.show) < 0.02 ? show : state.show + (show - state.show) * (1 - Math.exp(-dt * 4)); if (state.show !== show) state.redraw = true;
