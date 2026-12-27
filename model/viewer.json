@@ -112,15 +112,21 @@
    "hemi_sky": "#f3f6fb",
    "lamp_glow": 0.9,
    "probe": 0.7,
+   "room_colours": {
+    "cabinet_sage_matt": "#6c7455",
+    "paint_warm_white": "#c8bdaa"
+   },
    "sky": 0.55,
    "smooth_paint": 1,
    "sun": 3.4,
-   "sun_color": "#ffe3c4"
+   "sun_color": "#ffe3c4",
+   "true_colour": 1
   },
   "plants": true,
   "quality": "desktop",
   "realistic": true,
   "render_scale": "native",
+  "rooms": true,
   "swap": true
  },
  "elements": {
@@ -6065,6 +6071,48 @@
      "line": "Oak Veneer 01 by Jenelle van Heerden (CC0 1.0)",
      "source_url": "https://polyhaven.com/a/oak_veneer_01",
      "title": "Oak Veneer 01"
+    },
+    {
+     "creator": "James Ray Cock",
+     "licence": "CC0-1.0",
+     "line": "Standing Picture Frame 02 by James Ray Cock (CC0 1.0)",
+     "source_url": "https://polyhaven.com/a/standing_picture_frame_02",
+     "title": "Standing Picture Frame 02"
+    },
+    {
+     "creator": "James Ray Cock",
+     "licence": "CC0-1.0",
+     "line": "Ceramic Vase 04 by James Ray Cock (CC0 1.0)",
+     "source_url": "https://polyhaven.com/a/ceramic_vase_04",
+     "title": "Ceramic Vase 04"
+    },
+    {
+     "creator": "James Ray Cock",
+     "licence": "CC0-1.0",
+     "line": "Ceramic Vase 01 by James Ray Cock (CC0 1.0)",
+     "source_url": "https://polyhaven.com/a/ceramic_vase_01",
+     "title": "Ceramic Vase 01"
+    },
+    {
+     "creator": "James Ray Cock, Rico Cilliers, Jurita Burger",
+     "licence": "CC0-1.0",
+     "line": "Tea Set 01 by James Ray Cock, Rico Cilliers, Jurita Burger (CC0 1.0)",
+     "source_url": "https://polyhaven.com/a/tea_set_01",
+     "title": "Tea Set 01"
+    },
+    {
+     "creator": "Kuutti Siitonen",
+     "licence": "CC0-1.0",
+     "line": "Lemon by Kuutti Siitonen (CC0 1.0)",
+     "source_url": "https://polyhaven.com/a/lemon",
+     "title": "Lemon"
+    },
+    {
+     "creator": "Kuutti Siitonen",
+     "licence": "CC0-1.0",
+     "line": "Wooden Cutting Board by Kuutti Siitonen (CC0 1.0)",
+     "source_url": "https://polyhaven.com/a/wooden_cutting_board",
+     "title": "Wooden Cutting Board"
     }
    ],
    "files": [
@@ -25874,7 +25922,7 @@
       -3.9
      ],
      "room": "GF-R03",
-     "rotation_deg": 180,
+     "rotation_deg": 15,
      "scale_x": 1
     },
     {
@@ -29511,6 +29559,11 @@
  },
  "whats_new": {
   "items": [
+   {
+    "date": "2026-12-27",
+    "see": "room:GF-R06",
+    "text": "Every room is finished in fine detail: real cloth and wood, soft light by day and in the evening, and your own colours."
+   },
    {
     "date": "2026-12-26",
     "see": "room:GF-R03",
