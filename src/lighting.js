@@ -17,6 +17,7 @@ import { createSky } from './sky.js';
 import { sway } from './noise.js';
 import { calm } from './a11y.js';
 import { acesFilmic } from './film.js';
+import { createCleanFace } from './cleanface.js';
 
 export const TIER_OF = { mobile: 'performance', performance: 'performance', desktop: 'high', high: 'high', realistic: 'high' };
 export const LEGACY_ID = { performance: 'mobile', high: 'desktop' };
@@ -196,8 +197,7 @@ export function setupLighting(renderer, scene, camera, box, { shadows = true, lo
       scene.environment = env;
       scene.environmentIntensity = intensity;
       hemi.intensity = 0;
-      renderer.setRenderTarget(probe.rt, i);
-      renderer.render(scene, probe.cam.children[i]); ctl.asApproved?.(false);
+      (probe.clean ??= createCleanFace(renderer)).take(probe.rt, i, () => renderer.render(scene, probe.cam.children[i])); ctl.asApproved?.(false);
       renderer.setRenderTarget(null);
       [scene.environment, scene.environmentIntensity, hemi.intensity] = keep;
     };
@@ -389,6 +389,7 @@ export function setupLighting(renderer, scene, camera, box, { shadows = true, lo
     get sunState() { return sunOv ? { elDeg: sunOv.el, strength: sunOv.strength } : null; },
     /** Bloom strength for emissive LEDs (High Quality only; 0 switches the pass off). */
     setBloom(v) { bloomStrength = v; if (bloomPass) { bloomPass.strength = v; bloomPass.enabled = v > 0.001; bloomPass.threshold = TUNE.bloomT ?? (night ? 0.75 : 1.7); } redraw(); },
+    get bloom() { return bloomStrength; },
     get bloomActive() { return !!bloomPass?.enabled && tier === 'high'; },
     /** The scene's lit content changed (finish, furniture, floor cut): the room probe must be recaptured. */
     invalidate() { probe.dirty = true; changed(); },
