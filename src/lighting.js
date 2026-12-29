@@ -293,6 +293,7 @@ export function setupLighting(renderer, scene, camera, box, { shadows = true, lo
     redraw();
   };
 
+  let asideRt = null;      // never drawn on: it only says which shaders are meant
   const ctl = {
     /** The sky's, the day sun's and the low sun's share of the baked light (ADR 0084), each as red, green, blue. */
     realisticSky() {
@@ -467,10 +468,11 @@ export function setupLighting(renderer, scene, camera, box, { shadows = true, lo
       redraw(3);
     },
     /** Compile the shaders of everything in the scene (or of some new materials) in the background, for both ways a frame is drawn: through the composer at rest and
-     *  straight to the canvas while moving. Resolves when the graphics driver has finished, so the next frame does not freeze the page (ADR 0062). */
-    async prepare(what = null) {
-      const before = renderer.getRenderTarget();
-      for (const target of tier === 'high' && composer ? [composer.renderTarget1, null] : [null]) {
+     *  straight to the canvas while moving. Resolves when the graphics driver has finished, so the next frame does not freeze the page (ADR 0062).
+     *  aside: for a picture that is not the canvas (a room looks all round for its reflections), which has shaders of its own; the composer's are the same ones (ADR 0139). */
+    async prepare(what = null, { aside = false } = {}) {
+      const before = renderer.getRenderTarget(), high = tier === 'high' && composer; if (aside && high) return;      // made with the rest already
+      for (const target of high ? [composer.renderTarget1, null] : aside ? [asideRt ??= new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType })] : [null]) {
         renderer.setRenderTarget(target);
         renderer.compile(what ?? scene, camera, what ? scene : null);
       }

@@ -4494,9 +4494,9 @@
    "sha256": "50753ee26df4a849369655f877ade2e015146749ac4fb1f84cb9c58bafc79281"
   },
   {
-   "bytes": 20944,
+   "bytes": 21619,
    "path": "src/lawn.js",
-   "sha256": "f9f6a61bb9a8108b1d2d9983d05fe50dab8b7ef203bcce45101c2c753acc61d2"
+   "sha256": "ba5566adc55a16fa69d833608e6ff6213cdf3f339752209af16c570fb472b436"
   },
   {
    "bytes": 11232,
@@ -4509,9 +4509,9 @@
    "sha256": "fc5c70db096d2392e3fb03ea0b6e8e5fe5ed1f6bd0c50170e685bae8dbb14f06"
   },
   {
-   "bytes": 21478,
+   "bytes": 21702,
    "path": "src/leds.js",
-   "sha256": "08e57f0d5a200d294ee0b2719937f48b9dff21a179ce4286030298a0e30207c9"
+   "sha256": "cf90b3bedc2be4c8fc23d792969f4ab6f3457b0df6c3b5879236447e4a6aa10f"
   },
   {
    "bytes": 4470,
@@ -4519,9 +4519,9 @@
    "sha256": "084328db4b94db459d311983a0279a7a711b8a2a7912ef5b95361d940fdcfe6b"
   },
   {
-   "bytes": 33128,
+   "bytes": 33572,
    "path": "src/lighting.js",
-   "sha256": "6010787cb4ce0122eca15e523c19912ed48d84e55281df106b6acc3363e80608"
+   "sha256": "1dc980ffffc3f79e698060793e3794bde8321b440664a53d6251cc7633e0304d"
   },
   {
    "bytes": 5331,
@@ -4539,9 +4539,9 @@
    "sha256": "ec1e0899e3c1d799c5124ab01ea861dd282c7cabed9059d49e376c2eb6fa8519"
   },
   {
-   "bytes": 139794,
+   "bytes": 139862,
    "path": "src/main.js",
-   "sha256": "fccfcc54359b1e27cf6155bc5337936d1a56552813846deac4ec91d170ab1f19"
+   "sha256": "c085cbf060706819c2806e8a794e778001535f20cee2710373688e2c460abb53"
   },
   {
    "bytes": 37137,
@@ -4709,14 +4709,14 @@
    "sha256": "218a80e05530b9c4c2e1ad6859ffdef8181f09725eb6f0342d31bf271906bb3d"
   },
   {
-   "bytes": 11601,
+   "bytes": 11777,
    "path": "src/roomplan.js",
-   "sha256": "42911953db4d2702fd0d32f1e129b7fd03ecff06bd4ce472ea084247a1a0c2f8"
+   "sha256": "3fb9d2b23aac7bf1f96c7faf320f099af143249848309c04c4efca9418f1a65c"
   },
   {
-   "bytes": 54731,
+   "bytes": 54820,
    "path": "src/roomset.js",
-   "sha256": "5c843e6ee6a68b2037afa9e0ef42dd192e623a6c42172a6f36b03c569a2a4f1f"
+   "sha256": "aa2f18c6157dfdc5c14dc8a1b453f8464e385c9aed7216d2268e378981571131"
   },
   {
    "bytes": 1939,

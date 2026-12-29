@@ -449,7 +449,7 @@ async function main() {
   if (m.lighting && q.get('leds') !== '0') {
     leds = buildLeds(m.lighting, scene, {
       tier: light.tier, levelOf: (p) => ledLevelOf(p),
-      indoors: (p) => indoorsAt(p),
+      indoors: (p) => indoorsAt(p), steady: q.get('rooms') !== '0' && !!(q.get('rooms') || defs.rooms),
       onNight: (on) => {
         nightOn = on;
         light.setNight(on);
