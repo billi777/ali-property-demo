@@ -1,7 +1,7 @@
 {
  "base_path": "/ali-property-demo/",
  "build": "proposed-25bacacaa1f6d2be-preliminary",
- "file_count": 986,
+ "file_count": 987,
  "files": [
   {
    "bytes": 0,
@@ -9,9 +9,9 @@
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "bytes": 45454,
+   "bytes": 45505,
    "path": "index.html",
-   "sha256": "39a51e97d3543c9125c4fe49f0c7930ab90e48803c70159720c0c0828cfea009"
+   "sha256": "dafbf18d5b09c5dbfac6ac7742f2e87624ba4df1db8b1100292000c3f958f473"
   },
   {
    "bytes": 612012,
@@ -4469,6 +4469,11 @@
    "sha256": "90e9ac16b625d85ca03f174d251f5ccc08121d94065799371c3b7f7929334873"
   },
   {
+   "bytes": 4599,
+   "path": "src/gamepad.js",
+   "sha256": "0296e56f7d42031dff4ecbe6baaf85dc78a38a0e8f32777e72e60a9b4363a741"
+  },
+  {
    "bytes": 2695,
    "path": "src/help.js",
    "sha256": "88e759fa5ddece94fe90108ac6a352bad4b8eb58ebe990d492f7856a64417821"
@@ -4539,9 +4544,9 @@
    "sha256": "ec1e0899e3c1d799c5124ab01ea861dd282c7cabed9059d49e376c2eb6fa8519"
   },
   {
-   "bytes": 139862,
+   "bytes": 140622,
    "path": "src/main.js",
-   "sha256": "c085cbf060706819c2806e8a794e778001535f20cee2710373688e2c460abb53"
+   "sha256": "8043f532dae2dd663fa8110de001c4bc5a319e2e45ab77fb54bbc342f5af0906"
   },
   {
    "bytes": 37137,
@@ -4899,9 +4904,9 @@
    "sha256": "7bc156c66549207765f96db64b0bb00eedc83d9b663e53cccf10a501d82f7915"
   },
   {
-   "bytes": 13013,
+   "bytes": 13264,
    "path": "src/walk.js",
-   "sha256": "8c3cedd7849f0cec7f64194c0c15de3e4aa1daac56618ef40248e646d20fb2a2"
+   "sha256": "0cfdac383d952ae603f10fc12b20f638fddcdeeea66b75bf80babfb604fbbade"
   },
   {
    "bytes": 3460,
